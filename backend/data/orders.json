@@ -1,0 +1,245 @@
+[
+  {
+    "id": "F48ACD86",
+    "createdAt": "2026-11-20T12:26:23.661Z",
+    "customer": {
+      "name": "Harshad Gillurkar",
+      "email": "harshadsph@gmail.com",
+      "address": "01-08, 50 Lakeside Drive\nCaspian"
+    },
+    "lines": [
+      {
+        "id": "rouge-wallet",
+        "name": "Rouge Continental Wallet",
+        "price": 165,
+        "qty": 1,
+        "subtotal": 165
+      }
+    ],
+    "subtotal": 165,
+    "shipping": 15,
+    "total": 180
+  },
+  {
+    "id": "D42CCE29",
+    "createdAt": "2026-11-20T12:29:22.603Z",
+    "customer": {
+      "name": "Harshad Gillurkar",
+      "email": "harshadsph@gmail.com",
+      "address": "01-08, 50 Lakeside Drive\nCaspian"
+    },
+    "lines": [
+      {
+        "id": "executive-briefcase",
+        "name": "Executive Briefcase",
+        "price": 640,
+        "qty": 1,
+        "subtotal": 640
+      },
+      {
+        "id": "voyager-backpack",
+        "name": "Voyager Backpack",
+        "price": 520,
+        "qty": 1,
+        "subtotal": 520
+      },
+      {
+        "id": "milano-top-handle",
+        "name": "Milano Top-Handle",
+        "price": 489,
+        "qty": 1,
+        "subtotal": 489
+      }
+    ],
+    "subtotal": 1649,
+    "shipping": 0,
+    "total": 1649
+  },
+  {
+    "id": "6B973958",
+    "createdAt": "2026-11-20T13:44:36.477Z",
+    "status": "new",
+    "currency": "SGD",
+    "customer": {
+      "name": "Harshad Gillurkar",
+      "email": "harshadsph@gmail.com",
+      "address": "01-08, 50 Lakeside Drive\nCaspian"
+    },
+    "lines": [
+      {
+        "id": "polene-10267748434253",
+        "name": "Mokki - Brume Grainé",
+        "brand": "Polène",
+        "price": 919,
+        "qty": 1,
+        "subtotal": 919,
+        "curated": true,
+        "retailer": "Polène Paris",
+        "sourceUrl": "https://www.polene-paris.com/products/mokki-textured-mist",
+        "sourcePrice": 540,
+        "sourceCurrency": "EUR"
+      }
+    ],
+    "subtotal": 919,
+    "shipping": 0,
+    "total": 919
+  },
+  {
+    "id": "6BE4106F",
+    "createdAt": "2026-11-20T15:43:05.767Z",
+    "status": "new",
+    "currency": "SGD",
+    "customer": {
+      "name": "Harshad Gillurkar",
+      "email": "harshadsph@gmail.com",
+      "address": "01-08, 50 Lakeside Drive\nCaspian"
+    },
+    "lines": [
+      {
+        "id": "saddleback-15897056313630",
+        "name": "Leather Organizer Bag",
+        "brand": "Saddleback",
+        "price": 76,
+        "qty": 1,
+        "subtotal": 76,
+        "curated": true,
+        "retailer": "Saddleback Leather",
+        "sourceUrl": "https://www.saddlebackleather.com/products/leather-organizer-bag",
+        "sourcePrice": 49,
+        "sourceCurrency": "USD"
+      }
+    ],
+    "subtotal": 76,
+    "shipping": 25,
+    "total": 101
+  },
+  {
+    "id": "EE9CAE72",
+    "createdAt": "2026-11-20T15:44:08.920Z",
+    "status": "new",
+    "currency": "SGD",
+    "customer": {
+      "name": "Harshad Gillurkar",
+      "email": "harshadsph@gmail.com",
+      "address": "01-08, 50 Lakeside Drive\nCaspian"
+    },
+    "lines": [
+      {
+        "id": "demellier-15442733072761",
+        "name": "The Siena Saddle",
+        "brand": "DeMellier",
+        "price": 1631,
+        "qty": 1,
+        "subtotal": 1631,
+        "curated": true,
+        "retailer": "DeMellier London",
+        "sourceUrl": "https://www.demellierlondon.com/products/the-siena-saddle-mocha-small-grain",
+        "sourcePrice": 802,
+        "sourceCurrency": "GBP"
+      }
+    ],
+    "subtotal": 1631,
+    "shipping": 0,
+    "total": 1631
+  },
+  {
+    "id": "698BA6A3",
+    "createdAt": "2026-11-21T16:10:15.315Z",
+    "status": "new",
+    "currency": "SGD",
+    "customer": {
+      "name": "Harshad Gillurkar",
+      "email": "harshadsph@gmail.com",
+      "address": "01-08, 50 Lakeside Drive\nCaspian"
+    },
+    "lines": [
+      {
+        "id": "mansur-gavriel-15558772293705",
+        "name": "Everyday Cabas Crossbody - Sabbia Nubuck",
+        "brand": "Mansur Gavriel",
+        "price": 612,
+        "qty": 1,
+        "subtotal": 612,
+        "curated": true,
+        "retailer": "Mansur Gavriel",
+        "sourceUrl": "https://www.mansurgavriel.com/products/everyday-cabas-crossbody-sabbia",
+        "sourcePrice": 395,
+        "sourceCurrency": "USD"
+      }
+    ],
+    "subtotal": 612,
+    "shipping": 0,
+    "total": 612
+  },
+  {
+    "id": "72F04763",
+    "createdAt": "2026-11-21T16:13:12.764Z",
+    "status": "new",
+    "currency": "SGD",
+    "customer": {
+      "name": "Harshad Gillurkar",
+      "email": "harshadsph@gmail.com",
+      "address": "01-08, 50 Lakeside Drive\nCaspian"
+    },
+    "lines": [
+      {
+        "id": "mahi-leather-4180235157597",
+        "name": "The City Backpack",
+        "brand": "MAHI Leather",
+        "price": 318,
+        "qty": 1,
+        "subtotal": 318,
+        "curated": true,
+        "retailer": "Mahi Leather",
+        "sourceUrl": "https://www.mahileather.com/products/city-backpack-brown",
+        "sourcePrice": 205,
+        "sourceCurrency": "USD"
+      }
+    ],
+    "subtotal": 318,
+    "shipping": 25,
+    "total": 343
+  },
+  {
+    "id": "908F0722",
+    "createdAt": "2026-11-21T16:16:49.021Z",
+    "status": "cancelled",
+    "currency": "SGD",
+    "customer": {
+      "name": "Harshad Gillurkar",
+      "email": "harshadsph@gmail.com",
+      "address": "01-08, 50 Lakeside Drive\nCaspian"
+    },
+    "lines": [
+      {
+        "id": "bennett-winch-10726447686",
+        "name": "Brief - Olive",
+        "brand": "Bennett Winch",
+        "price": 3151,
+        "qty": 1,
+        "subtotal": 3151,
+        "curated": true,
+        "retailer": "Bennett Winch",
+        "sourceUrl": "https://www.bennettwinch.com/products/the-briefcase-olive-for-men-designer-bennettwinch",
+        "sourcePrice": 1550,
+        "sourceCurrency": "GBP"
+      },
+      {
+        "id": "polene-10947824746829",
+        "name": "Mokki - Ébène Feutrée",
+        "brand": "Polène",
+        "price": 1089,
+        "qty": 1,
+        "subtotal": 1089,
+        "curated": true,
+        "retailer": "Polène Paris",
+        "sourceUrl": "https://www.polene-paris.com/products/mokki-felted-ebony",
+        "sourcePrice": 640,
+        "sourceCurrency": "EUR"
+      }
+    ],
+    "subtotal": 4240,
+    "shipping": 0,
+    "total": 4240
+  }
+]

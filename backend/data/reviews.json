@@ -1,0 +1,889 @@
+{
+  "scannedAt": "2026-11-21T11:53:17.165Z",
+  "report": [
+    {
+      "source": "Mansur Gavriel",
+      "products": 12,
+      "withReviews": 0,
+      "platform": null,
+      "errors": 9,
+      "lastError": "fetch failed"
+    },
+    {
+      "source": "DeMellier London",
+      "products": 12,
+      "withReviews": 0,
+      "platform": null,
+      "errors": 9,
+      "lastError": "fetch failed"
+    },
+    {
+      "source": "Polène Paris",
+      "products": 12,
+      "withReviews": 0,
+      "platform": null,
+      "errors": 10,
+      "lastError": "fetch failed"
+    },
+    {
+      "source": "Cuyana",
+      "products": 12,
+      "withReviews": 3,
+      "platform": "Judge.me",
+      "errors": 9,
+      "lastError": "fetch failed"
+    },
+    {
+      "source": "Von Baer",
+      "products": 12,
+      "withReviews": 3,
+      "platform": "Stamped",
+      "errors": 9,
+      "lastError": "fetch failed"
+    },
+    {
+      "source": "Portland Leather Goods",
+      "products": 12,
+      "withReviews": 2,
+      "platform": "Judge.me",
+      "errors": 10,
+      "lastError": "fetch failed"
+    },
+    {
+      "source": "Bennett Winch",
+      "products": 12,
+      "withReviews": 0,
+      "platform": null,
+      "errors": 10,
+      "lastError": "fetch failed"
+    },
+    {
+      "source": "Von Baer",
+      "products": 11,
+      "withReviews": 2,
+      "platform": "Stamped",
+      "errors": 9,
+      "lastError": "fetch failed"
+    },
+    {
+      "source": "Saddleback Leather",
+      "products": 12,
+      "withReviews": 2,
+      "platform": "Judge.me",
+      "errors": 10,
+      "lastError": "fetch failed"
+    },
+    {
+      "source": "Leatherology",
+      "products": 12,
+      "withReviews": 2,
+      "platform": "Brand website",
+      "errors": 10,
+      "lastError": "fetch failed"
+    },
+    {
+      "source": "Mahi Leather",
+      "products": 12,
+      "withReviews": 2,
+      "platform": "Stamped",
+      "errors": 10,
+      "lastError": "fetch failed"
+    },
+    {
+      "source": "Carl Friedrik",
+      "products": 2,
+      "withReviews": 2,
+      "platform": "Okendo",
+      "errors": 0
+    }
+  ],
+  "products": {
+    "cuyana-8213131395387": {
+      "platform": "Judge.me",
+      "summary": {
+        "rating": 4.6,
+        "count": 370
+      },
+      "reviews": [
+        {
+          "author": "Audrey T.",
+          "rating": 5,
+          "title": "Great quality and value",
+          "body": "High quality bag without the heavy price tag. Reasonably priced.",
+          "date": "2026-11-18T14:35:44Z",
+          "verified": true
+        },
+        {
+          "author": "Claire W.",
+          "rating": 5,
+          "title": "Stellar",
+          "body": "After a couple weeks of back and fourth waiting for my new bag to be shipped after a damaged bag I am the ecstatic new owner of a pristine replacement working work bag in a gorgeous hue of my choosing since my original\nColor no longer exists! Thank you!",
+          "date": "2026-11-13T20:51:57Z",
+          "verified": true
+        },
+        {
+          "author": "Emily T.",
+          "rating": 5,
+          "title": "Beautiful product",
+          "body": "I love my new Cuyana!!! It's very luxurious as well as large enough to hold all that I need! Straps are great and don't fall off my shoulder all the time. Really well made and beautifully constructed.",
+          "date": "2026-11-06T23:45:42Z",
+          "verified": true
+        },
+        {
+          "author": "allyson a.",
+          "rating": 5,
+          "title": "Perfect size !",
+          "body": "I bought this to be my travel personal item and it’s really the perfect size. Super happy with it. The leather is so soft but feels sturdy.",
+          "date": "2026-09-25T23:16:43Z",
+          "verified": true
+        }
+      ]
+    },
+    "von-baer-women-5545240035493": {
+      "platform": "Stamped",
+      "summary": {
+        "rating": 5,
+        "count": 29
+      },
+      "reviews": [
+        {
+          "author": "Laura K.",
+          "rating": 5,
+          "title": "Besser als auf den Fotos",
+          "body": "Bin nur aus Neugier auf die Seite gegangen, aber die Tasche hat mich echt überrascht – sieht in echt noch besser aus als auf den Fotos. Bin super zufrieden, daher von mir 5 Sterne!",
+          "date": "2026-03-27T19:41:59Z",
+          "location": "DE"
+        },
+        {
+          "author": "Anonymous",
+          "rating": 5,
+          "title": "The delight and pride my wife takes in it!",
+          "body": "Go for it!\nIt’s small but accommodating size and rich red color made it an instant hit!",
+          "date": "2026-02-25T20:37:47.157Z",
+          "location": "United States"
+        },
+        {
+          "author": "Pam",
+          "rating": 5,
+          "title": "Unexpected Gift",
+          "body": "Unexpected gift from co-workers when I got promotion that required me to leave the office I had worked in for over 15 years.\nThe person who organized the gift giving had been gifted remembered how much I liked the one she got in Brown for Mother's Day last year.\nThis is the nicest purse I've ever owned in my professional working years. Really love the color and leather the bag is made out of. I have the black.\nThis bag holds everything I need to survive a long work week-wallet, eyeglasses cases, makeup bag and my work and personal cell phones and a small pad of paper with numerous pens.\nBig fan of how the purse stays on my shoulder when I'm walking.\nHave had numerous compliments on the purse from co-workers and friends. Youngest daughter keeps asking to borrow it for date night with her…",
+          "date": "2024-10-28T02:05:40.107Z",
+          "location": "United States"
+        },
+        {
+          "author": "Samantha M.",
+          "rating": 5,
+          "title": "Something classy for my baby sis",
+          "body": "Got this red bag for my sis and will be giving it to her tomorrow. It’s her 18th birthday. I just know she’ll love it. It’s her kind of style. I also had it personalized with her name because why not. Aside from looking so chic classy, it also feels like something that’lll last a long time. This is the first time I’m touching leather that feels so sturdy. Shipping was fast too.",
+          "date": "2024-06-30T14:00:00Z",
+          "location": "United States"
+        },
+        {
+          "author": "Maya C.",
+          "rating": 5,
+          "title": "So Versatile!",
+          "body": "This bag is really versatile! I’ve taken it everywhere, from casual outings to semi-formal events. It’s spacious enough for my small things but compact enough to not be a hassle. I got the classic tan and it matches everything. Love it!",
+          "date": "2024-06-25T10:42:34Z",
+          "location": "Austria"
+        }
+      ]
+    },
+    "portland-leather-7415880220754": {
+      "platform": "Judge.me",
+      "summary": {
+        "rating": 4.8,
+        "count": 13633
+      },
+      "reviews": [
+        {
+          "author": "NGA_MTN_GAL",
+          "rating": 5,
+          "title": "Medium Sling Bag is a hit!",
+          "body": "I really like the medium Koala sling bag. So much so that I purchased 3! The Quesadilla Wallet fits beautifully inside, along with my inhailer and a few other daily necessities. The magnetic close is secure, while allowing quick access. This is a great feature for me as a disabled person. I find that I personally the Koala carried as a shoulder bag, but enjoy having the other possibilities available to me. Buy this purse, you will like it!",
+          "date": "2026-11-21T07:44:01.558Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Kristen H.",
+          "rating": 5,
+          "title": "Gorgeous color",
+          "body": "Gorgeous color, soft leather in a cute and practical style. My everyday bag!",
+          "date": "2026-11-21T06:02:17.068Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Kimberly",
+          "rating": 5,
+          "title": "",
+          "body": "Perfect size. Color is gorgeous.",
+          "date": "2026-11-21T04:27:05.000Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Becky B.",
+          "rating": 5,
+          "title": "My first plg purse",
+          "body": "This was my first plg purse and im hooked, this is a great bag!",
+          "date": "2026-11-21T03:46:36.093Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Anonymous",
+          "rating": 5,
+          "title": "It’s amazing product\ni love the leather and the finishing",
+          "body": "It’s amazing product\ni love the leather and the finishing. It’s really big has a big room fit everything.\nI just love it",
+          "date": "2026-11-21T02:13:11.575Z",
+          "verified": true,
+          "location": null
+        }
+      ]
+    },
+    "von-baer-men-754394005547": {
+      "platform": "Stamped",
+      "summary": {
+        "rating": 5,
+        "count": 76
+      },
+      "reviews": [
+        {
+          "author": "Steven T.",
+          "rating": 5,
+          "title": "No 1 & City Large",
+          "body": "Two of the finest quality briefcases I’ve owned in many years. I couldn’t be happier with the craftsmanship, premium leather, quality hardware and timeless, classic feel of both bags.\nThe service has also been exceptional. Their personal approach, genuine attention to detail and willingness to reach out make you feel valued. It’s a level of boutique service that is becoming increasingly rare, particularly when compared with the larger luxury brands.\nTruly second to none. Once you have these bags in your hands, you appreciate the quality and craftsmanship immediately. Both products are worth every cent. An outstanding experience from start to finish.",
+          "date": "2026-11-21T09:18:08.993Z",
+          "location": "Australia"
+        },
+        {
+          "author": "Steven T.",
+          "rating": 5,
+          "title": "The traditional and beautiful products of what leather bags should always look like.",
+          "body": "An exceptional product that delivers exactly as promised. The craftsmanship, quality of the leather and attention to detail are truly second to none. The standard of workmanship is outstanding, and the level of customer service is equally impressive.\nHaving purchased several of their products, including their wallets and Mouse Glide, I can confidently say the quality is consistently exceptional. As the proud owner of both the No. 1 and the City Large, I can honestly say nothing else compares.\nA genuine thank you for consistently delivering products and service of such an outstanding standard. You are absolute leaders in the market, and rightly so.\nKeep up the incredible work. It’s a pleasure to support a brand that takes such pride in quality, craftsmanship and customer experience.",
+          "date": "2026-11-14T23:52:32.617Z",
+          "location": "Australia"
+        },
+        {
+          "author": "Andrea",
+          "rating": 5,
+          "title": "",
+          "body": "The service was exceptional and I’m beyond impressed from the moment I began asking questions about the merchandise their response was immediate and the delivery details were Right on the dot on time with issues. I very impressed and I highly recommend.",
+          "date": "2026-11-12T21:51:59Z",
+          "location": "United States"
+        },
+        {
+          "author": "John Y.",
+          "rating": 5,
+          "title": "The quality of the Leather",
+          "body": "I have bought a few leather briefcases in my life, and they are either too soft or too hard.This case is the perfect match between soft and hard. Every time I use it I am impressed with the look and feel of the case. I am so impressed, I ordered another briefcase, different color. It is the best briefcase I have owned.",
+          "date": "2026-09-03T19:22:12.793Z",
+          "location": "United States"
+        },
+        {
+          "author": "Daniel H.",
+          "rating": 5,
+          "title": "Workmanship and leather quality",
+          "body": "Arguably the best classic briefcase available on the market. I dislike the handles of all modern types of briefcases. The No. 1 is an excellent piece of timeless elegance produced at outstanding quality.",
+          "date": "2026-08-03T09:39:59.667Z",
+          "location": "Germany"
+        }
+      ]
+    },
+    "saddleback-15897028657438": {
+      "platform": "Judge.me",
+      "summary": {
+        "rating": 5,
+        "count": 55
+      },
+      "reviews": [
+        {
+          "author": "Bryan",
+          "rating": 5,
+          "title": "Awesome Briefbag",
+          "body": "I absolutely love this bag. For the longest time, I carried a backpack because it was the only thing that could hold all my gear, but it looked incredibly unprofessional. I finally had enough and went searching online for a briefcase big enough to carry everything I need, and this one perfectly fits the bill. I will say that it is not for the faint of heart—it is quite heavy on its own—but you can tell it is built to last and made with exceptional quality.\nOne minor drawback: I initially thought the 'false bottom' meant there was a concealed compartment for my firearm. After watching the instructional video, I realized it's actually designed to prevent wearing through the bottom of the bag. It’s not a huge ding, but I did spend an unusual amount of time looking for a hidden compartment. I…",
+          "date": "2026-07-22T07:24:37.000Z",
+          "verified": false,
+          "location": null
+        },
+        {
+          "author": "Charlie",
+          "rating": 5,
+          "title": "Absolutely Perfect",
+          "body": "I own a flight bag and the barristers. I use the barristers when I need to extend that trip just a little. It will fit my safety shoes, laptop, safety vest, iPad, company iPad, multiple headphones, and all travel documents. It sits right on top of my sterling travel case and all is perfect. I can only extremely recommend this bag if you need to travel a little heavy. Or get the little brother flight bag for when those safety shoes aren’t needed and you don’t have as long a week.",
+          "date": "2026-05-18T17:41:59.000Z",
+          "verified": false,
+          "location": null
+        },
+        {
+          "author": "Chris",
+          "rating": 5,
+          "title": "Great for Baby and Travel too!",
+          "body": "I got this as a diaper bag that I use with some organizing inserts. It's a great size to fit all I needed when my guy was really little. I also use it for long weekend travel. This will be a lifetime use bag!",
+          "date": "2026-04-29T05:40:09.000Z",
+          "verified": false,
+          "location": null
+        },
+        {
+          "author": "Adam McNutt",
+          "rating": 5,
+          "title": "Wonderful Bag!",
+          "body": "I have had my bag for a little over a week and I love it! It is expertly made and of very high quality; I have no doubt it will last for generations. One note for a perspecitve buyer is that this bag is large and when full will have some weight to it. I knew it was going to be big, but it really is a bigger-sized bag, so keep that in mind!",
+          "date": "2026-04-14T06:06:15.000Z",
+          "verified": false,
+          "location": null
+        },
+        {
+          "author": "Joel Dansereau",
+          "rating": 5,
+          "title": "Barrister’s Breifcase",
+          "body": "Absolutely do it! It’s worth every penny!",
+          "date": "2025-03-18T07:38:15.000Z",
+          "verified": false,
+          "location": null
+        }
+      ]
+    },
+    "leatherology-8713547448568": {
+      "platform": "Brand website",
+      "summary": {
+        "rating": 4.8,
+        "count": 101
+      },
+      "reviews": []
+    },
+    "mahi-leather-9338372587733": {
+      "platform": "Stamped",
+      "summary": {
+        "rating": 4.7,
+        "count": 67
+      },
+      "reviews": []
+    },
+    "carl-friedrik-c21857bbff": {
+      "platform": "Okendo",
+      "summary": {
+        "rating": 4.9,
+        "count": 201
+      },
+      "reviews": [
+        {
+          "author": "Ilias T.",
+          "rating": 5,
+          "title": "Amazing bag. Bang for your buck.",
+          "body": "Best bag out there, the leather feels great and super classy",
+          "dateText": "1 year ago",
+          "verified": true
+        },
+        {
+          "author": "Abdoulaye N.",
+          "rating": 5,
+          "title": "A briefcase with a soul",
+          "body": "I love this bag 💼 ! From the design, the finishes to the feeling it provide me every time I use it. Carl Friedrik is doing an excellent job not only making great bags but also making greater relationships with their customers.",
+          "dateText": "1 year ago",
+          "verified": true
+        },
+        {
+          "author": "Neil B.",
+          "rating": 5,
+          "title": "Great Briefcase",
+          "body": "I love this briefcase. If you are looking for a larger minimalist bag look here first. Leather and craftsmanship are top notch. My needs don’t require a big bag so this briefcase is a tad larger than I’d normally go but it’s soooooooo gorgeous that made the exception. And I’ll probably make it again for the blue and brown variants.",
+          "dateText": "3 years ago",
+          "verified": false
+        },
+        {
+          "author": "Maxwell W.",
+          "rating": 5,
+          "title": "Beautiful bag!",
+          "body": "Looks less orange than the photo. More of a natural brown leather color. Gorgeous and sturdy",
+          "dateText": "1 month ago",
+          "verified": true
+        },
+        {
+          "author": "Claire H.",
+          "rating": 5,
+          "title": "Perfect accompaniment for work.",
+          "body": "This briefcase fuses a minimalist design, with good quality materials. The leather is of the type that will of course pick up character over the years with marks and scratches, but this is part of the charm of such quality, and a reminder that nothing remains unblemished forever. It develops its own story and will last for years. The cream I bought to go with it, will buff out small scratches, as it develops its patina over time.",
+          "dateText": "5 months ago",
+          "verified": true
+        }
+      ]
+    },
+    "cuyana-8213131460923": {
+      "platform": "Judge.me",
+      "summary": {
+        "rating": 4.6,
+        "count": 146
+      },
+      "reviews": [
+        {
+          "author": "Susan S.",
+          "rating": 5,
+          "title": "Beautiful tote",
+          "body": "I purchases this for a dear friend for her birthday.I got one for my birthday this year and she commented on it. She loves it!",
+          "date": "2026-11-02T21:47:57Z",
+          "verified": true
+        },
+        {
+          "author": "Morgan O.",
+          "rating": 5,
+          "title": "Impressed",
+          "body": "I am always suspicious when I find a brand on instagram that claims to be luxury. This tote really hit the mark for me though. I love the clean lines. The leather is supple and provides a good drape right out of the box. I’d recommend getting the organizer that goes with it as there aren’t many pockets.",
+          "date": "2026-08-27T13:35:12Z",
+          "verified": true
+        },
+        {
+          "author": "Shana P.",
+          "rating": 5,
+          "title": "Buttery yummy leather",
+          "body": "So very glad that I purchased the Small Easy Tote. Just the right size for me. Paired it with canvas organizer--perfection!! Definitely will plan to grab at least one other color at some point.",
+          "date": "2026-08-21T00:12:19Z",
+          "verified": true
+        },
+        {
+          "author": "Mona E.",
+          "rating": 5,
+          "title": "Beautiful",
+          "body": "Absolutely love the small zipper tote. It is my favorite everyday bag especially for work. Super functional and I waited for months for the cherry color to be back in stock so happy with this purchase! Great quality leather, beautiful color range and perfect size!",
+          "date": "2026-08-06T15:20:45Z",
+          "verified": true
+        },
+        {
+          "author": "Mi H.",
+          "rating": 5,
+          "title": "Love at first sight",
+          "body": "😍😍😍",
+          "date": "2026-08-05T17:11:38Z",
+          "verified": true
+        }
+      ]
+    },
+    "von-baer-women-7939444408548": {
+      "platform": "Stamped",
+      "summary": {
+        "rating": 5,
+        "count": 15
+      },
+      "reviews": [
+        {
+          "author": "Anonymous",
+          "rating": 5,
+          "title": "Spacious little bag",
+          "body": "I was always carrying a big bag that was basically half empty, so this has been much better. It fits my phone, small wallet, keys and a few other bits, and I usually wear it crossbody when I want my hands free. It’s obviously not meant to carry everything, which is kind of the point. I also like the little zip pocket on the back for a card or key.",
+          "date": "2026-09-24T21:52:46Z",
+          "location": "US"
+        },
+        {
+          "author": "Leah W.",
+          "rating": 5,
+          "title": "Fast shipping and nice packaging",
+          "body": "I mostly wear it crossbody, but I like being able to switch to the wrist strap for dinners or events. I usually keep a card or key in the back zip pocket so it doesn’t get lost with everything else.",
+          "date": "2026-09-23T19:43:49Z",
+          "location": "US"
+        },
+        {
+          "author": "Anonymous",
+          "rating": 5,
+          "title": "Good size, wish it opened wider",
+          "body": "I wanted a smaller bag because I was getting tired of carrying a big tote around. This one is a good size for what I need. I mostly use the crossbody strap but have used it by the handle too. The back zip pocket is probably what I use most. I do wish the opening was just a little wider, but its been good otherwise.",
+          "date": "2026-05-18T19:09:16Z",
+          "location": "CA"
+        },
+        {
+          "author": "Charlotte W.",
+          "rating": 5,
+          "title": "Easy grab and go bag",
+          "body": "I use this mostly when I’m just going out for a few hours. Fits my iphone pro max, wallet and keys without being heavy. Love the extra shoulder strap!",
+          "date": "2026-05-18T01:26:26Z",
+          "location": "CA"
+        },
+        {
+          "author": "Nicole C.",
+          "rating": 5,
+          "title": "Cute and compact",
+          "body": "Very cute bag. Smaller than I thought but thats not a bad thing.",
+          "date": "2026-05-17T11:12:10Z",
+          "location": "US"
+        }
+      ]
+    },
+    "portland-leather-7436472549458": {
+      "platform": "Judge.me",
+      "summary": {
+        "rating": 4.8,
+        "count": 12093
+      },
+      "reviews": [
+        {
+          "author": "Amanda B.",
+          "rating": 5,
+          "title": "Cobalt!",
+          "body": "I kept seeing pictures of OS Naomi in cobalt and needed to have one. She’s stunning and squishy!",
+          "date": "2026-11-21T06:06:14.385Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Leanna S.",
+          "rating": 5,
+          "title": "Absolutely Gorgeous",
+          "body": "This is such a beautiful bag! The color is brilliant and bright! The Noami is always a great choice!",
+          "date": "2026-11-21T04:40:24.089Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Kandace S.",
+          "rating": 5,
+          "title": "Love the Safira bag in the Naomi small!! It is",
+          "body": "Love the Safira bag in the Naomi small!! It is a bit small but I will make it work because of its beautiful color!!!",
+          "date": "2026-11-21T04:12:44.109Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Kandace S.",
+          "rating": 5,
+          "title": "I absolutely love the oversized Naomi!! I got",
+          "body": "I absolutely love the oversized Naomi!! I got it in Watercress which I love the color!! Works great for all my stuff that goes in my bag!!",
+          "date": "2026-11-21T04:10:07.291Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Kristen M.",
+          "rating": 5,
+          "title": "Naomi is amazing!!",
+          "body": "This bag is amazing and sooooooo squishy! Pebbled leather. Plum. Dreamy!",
+          "date": "2026-11-21T03:30:06.475Z",
+          "verified": true,
+          "location": null
+        }
+      ]
+    },
+    "von-baer-men-7677667803364": {
+      "platform": "Stamped",
+      "summary": {
+        "rating": 5,
+        "count": 42
+      },
+      "reviews": [
+        {
+          "author": "Andrew P.",
+          "rating": 5,
+          "title": "sleek",
+          "body": "This backpack’s sleek but still looks pretty manly. Loves the deep brown shade — also feels super premium in hand.",
+          "date": "2026-06-01T19:10:58Z",
+          "location": "US"
+        },
+        {
+          "author": "Wyatt L.",
+          "rating": 5,
+          "title": "Will use for years",
+          "body": "The backpack is beautifully made with quality materials. I'm looking forward to using it for many years, and I'll mention VB wherever I go.",
+          "date": "2025-04-19T18:53:52Z",
+          "location": "US"
+        },
+        {
+          "author": "Steven Y.",
+          "rating": 5,
+          "title": "sister stole it lol",
+          "body": "Perfect gift. Bought the backpack for myself originally — I’d been looking for something simple but well-made, and this bag ticked all the boxes. Clean design, no loud branding, just solid quality. But the moment my sister saw it, she absolutely loved it and wouldn’t stop going on about it. Eventually, I gave in and let her have it and bought another one for myself.",
+          "date": "2025-04-08T03:11:03Z",
+          "location": "US"
+        },
+        {
+          "author": "Παναγιωτης Μ.",
+          "rating": 5,
+          "title": "Liberty",
+          "body": "Excellent experience",
+          "date": "2024-08-05T11:02:03.147Z",
+          "location": "Greece"
+        },
+        {
+          "author": "Ha-Ni K.",
+          "rating": 5,
+          "title": "Very well-designed",
+          "body": "The straps are pretty comfortable even when the bag is full and the leather is quality. What surprised me most is how streamlined it still looks even with all my gear inside.",
+          "date": "2024-06-01T00:00:00Z",
+          "location": "South Korea"
+        }
+      ]
+    },
+    "saddleback-15896980914462": {
+      "platform": "Judge.me",
+      "summary": {
+        "rating": 5,
+        "count": 121
+      },
+      "reviews": [
+        {
+          "author": "Bradley K Stucky, DO",
+          "rating": 5,
+          "title": "Craftsmanship",
+          "body": "I have been using my front pocket leather briefcase in tobacco for the past few weeks. I have another briefcase from Saddleback that I have used over the past 14 years. Truth be told, its still in perfect condition, just a bit more supple and pliable than when I first got it. I think its finally \"broken in.\" And I have used it heavily & daily over this time. I love working with leather myself and tried to replicate this older briefcase out of admiration for the design and build. Their craftsmanship is second to none. A simple form but a multitude of hidden decisions and thoughts in the design and build that are genius. Designer thinking 10 steps ahead. On inspection of the front pocket leather briefcase, this new one is no different. Approaches perfection. If you appreciate quality, this…",
+          "date": "2026-08-21T12:27:12.000Z",
+          "verified": false,
+          "location": null
+        },
+        {
+          "author": "Kevin McCleery",
+          "rating": 5,
+          "title": "Worth the wait",
+          "body": "I've been waiting to get a this bag for a decade. One thing or another kept using the money I had socked away for this (kids and unreliable cars are more expensive than my wildly optimistic imagination). After the wait - 10 years - it lives up to the mental hype! I have zero complaints with this bag.\nI cannot wait to see how it breaks in and gets the one-of-a-kind look that good leather, well used, gets. It's only going to look better with time.",
+          "date": "2025-10-24T12:04:01.000Z",
+          "verified": false,
+          "location": null
+        },
+        {
+          "author": "Thomas Coletto",
+          "rating": 5,
+          "title": "Truly Amazing",
+          "body": "I'm so blown away by the quality! Customer for life! It's built like a tank and the smell is heavenly!\nLaptop is a 17\" Dell Precision 7780 fits perfect!\nEven with the laptop in there the bag isn't even that heavy I know people were saying it was a heavy bag I'm 6 ft tall 250 lb the thing is not heavy at all for me.",
+          "date": "2025-05-27T19:19:11.000Z",
+          "verified": false,
+          "location": null
+        },
+        {
+          "author": "Melba Morris",
+          "rating": 5,
+          "title": "Front pocket dark coffee brown briefcase",
+          "body": "Thank you for your excellence in leather products. I researched other companies and products over a two year period trying to find the best for a special gift to my son. Saddleback was the company I choice. Dave, quality products, and accommodating staff sealed the deal for me! Thank you so much!",
+          "date": "2024-08-10T06:13:25.000Z",
+          "verified": false,
+          "location": null
+        },
+        {
+          "author": "Walter",
+          "rating": 5,
+          "title": "Excellent briefcase",
+          "body": "Well made and very functional. Increases in beauty when you condition the leather. I think they're right, my kids will fight over this when I'm dead and gone.",
+          "date": "2024-07-23T10:57:29.000Z",
+          "verified": false,
+          "location": null
+        }
+      ]
+    },
+    "leatherology-8713567371512": {
+      "platform": "Brand website",
+      "summary": {
+        "rating": 4.8,
+        "count": 101
+      },
+      "reviews": []
+    },
+    "mahi-leather-7833418375": {
+      "platform": "Stamped",
+      "summary": {
+        "rating": 5,
+        "count": 87
+      },
+      "reviews": [
+        {
+          "author": "Eric",
+          "rating": 5,
+          "title": "",
+          "body": "It is beautiful and well made\nVery happy",
+          "date": "2024-06-24T19:01:32Z",
+          "location": "United States"
+        },
+        {
+          "author": "Indrė B.",
+          "rating": 5,
+          "title": "Very good communication.",
+          "body": "Lady from clients service was super helpfull.",
+          "date": "2023-01-21T12:23:01.47Z",
+          "location": "Lithuania"
+        },
+        {
+          "author": "Anonymous",
+          "rating": 5,
+          "title": "Lovin that leather",
+          "body": "Wonderful so far",
+          "date": "2022-10-07T12:05:58.107Z",
+          "location": "United States"
+        },
+        {
+          "author": "Anonymous",
+          "rating": 5,
+          "title": "Overall a great bag",
+          "body": "Good quality leather item",
+          "date": "2022-09-06T19:45:54.553Z",
+          "location": "United States"
+        },
+        {
+          "author": "Anonymous",
+          "rating": 5,
+          "title": "Outstanding leather quality!",
+          "body": "Leather ages beautifully!",
+          "date": "2022-02-07T21:10:28.013Z",
+          "location": "United States"
+        }
+      ]
+    },
+    "carl-friedrik-9663474f80": {
+      "platform": "Okendo",
+      "summary": {
+        "rating": 4.9,
+        "count": 201
+      },
+      "reviews": [
+        {
+          "author": "Ilias T.",
+          "rating": 5,
+          "title": "Amazing bag. Bang for your buck.",
+          "body": "Best bag out there, the leather feels great and super classy",
+          "dateText": "1 year ago",
+          "verified": true
+        },
+        {
+          "author": "Abdoulaye N.",
+          "rating": 5,
+          "title": "A briefcase with a soul",
+          "body": "I love this bag 💼 ! From the design, the finishes to the feeling it provide me every time I use it. Carl Friedrik is doing an excellent job not only making great bags but also making greater relationships with their customers.",
+          "dateText": "1 year ago",
+          "verified": true
+        },
+        {
+          "author": "Neil B.",
+          "rating": 5,
+          "title": "Great Briefcase",
+          "body": "I love this briefcase. If you are looking for a larger minimalist bag look here first. Leather and craftsmanship are top notch. My needs don’t require a big bag so this briefcase is a tad larger than I’d normally go but it’s soooooooo gorgeous that made the exception. And I’ll probably make it again for the blue and brown variants.",
+          "dateText": "3 years ago",
+          "verified": false
+        },
+        {
+          "author": "Maxwell W.",
+          "rating": 5,
+          "title": "Beautiful bag!",
+          "body": "Looks less orange than the photo. More of a natural brown leather color. Gorgeous and sturdy",
+          "dateText": "1 month ago",
+          "verified": true
+        },
+        {
+          "author": "Claire H.",
+          "rating": 5,
+          "title": "Perfect accompaniment for work.",
+          "body": "This briefcase fuses a minimalist design, with good quality materials. The leather is of the type that will of course pick up character over the years with marks and scratches, but this is part of the charm of such quality, and a reminder that nothing remains unblemished forever. It develops its own story and will last for years. The cream I bought to go with it, will buff out small scratches, as it develops its patina over time.",
+          "dateText": "5 months ago",
+          "verified": true
+        }
+      ]
+    },
+    "cuyana-8213131362619": {
+      "platform": "Judge.me",
+      "summary": {
+        "rating": 4.7,
+        "count": 62
+      },
+      "reviews": [
+        {
+          "author": "Raquel R.",
+          "rating": 3,
+          "title": "bag improperly folded in the shipping box",
+          "body": "The bag was folded in the shipping box and has left a slight crease in the top area of the bag. I left a full review under the poppy charm. Disappointing for a better leather goods company to package and ship an expensive item like that. I will stuff the bag with tissue paper and let it sit for a while before using it. I hope the crease comes out.",
+          "date": "2026-07-20T17:20:41Z",
+          "verified": true
+        },
+        {
+          "author": "S S.",
+          "rating": 5,
+          "title": "",
+          "body": "Iam pleased with the color,style . Looking for one in a lighter green hue.",
+          "date": "2026-07-10T00:24:25Z",
+          "verified": true
+        },
+        {
+          "author": "Sophia P.",
+          "rating": 5,
+          "title": "Love this bag!",
+          "body": "The red color is so pretty and adds a nice pop of color to almost any outfit. I was debating getting the insert and decided against it. I couldn’t justify the $100+ cost for a basic cloth insert. Instead I now carry around a pouch with my cosmetics, my laptop and water bottle inside the bag. It does have the key attachment and a pocket for my phone and I guess that’s all I really need.",
+          "date": "2026-05-19T20:31:03Z",
+          "verified": true
+        },
+        {
+          "author": "Benjamin F.",
+          "rating": 5,
+          "title": "Work Tote",
+          "body": "I ordered the tall zippered tote in black. Perfect for a work tote, great size, and looks good. The leather is really soft but it isn't delicate. I've loaded it up and it handled the weight well. It's not a flashy bag, but I think that's its selling point. I really like mine.",
+          "date": "2026-05-13T20:54:01Z",
+          "verified": true
+        },
+        {
+          "author": "Ellen A.",
+          "rating": 4,
+          "title": "Nice quality, but insert is needed.",
+          "body": "I like the look of the bag, the quality of it, and the fact that the handles are just long enough for me to pick it up and loop it onto my shoulder with just one hand. I did not get an insert for it initially because I don't carry e.g. a water bottle. But I need more than the one little pouch and the main cavernous compartment, so I ordered the insert and I am waiting for it...",
+          "date": "2026-03-24T20:50:59Z",
+          "verified": true
+        }
+      ]
+    },
+    "von-baer-women-4463327576136": {
+      "platform": "Stamped",
+      "summary": {
+        "rating": 5,
+        "count": 41
+      },
+      "reviews": [
+        {
+          "author": "Anonymous",
+          "rating": 5,
+          "title": "The product stands out for its elegance, attention to detail, and quality.",
+          "body": "Of course, I would recommend the purchase for its versatility, refinement, and finish.",
+          "date": "2026-11-16T15:46:28.133Z",
+          "location": "Romania"
+        },
+        {
+          "author": "Deanna",
+          "rating": 5,
+          "title": "",
+          "body": "Beautiful!",
+          "date": "2026-10-31T01:35:37Z",
+          "location": "Canada"
+        },
+        {
+          "author": "Camila C.",
+          "rating": 5,
+          "title": "Beautiful",
+          "body": "Bag is beautiful!",
+          "date": "2026-07-14T07:49:12Z",
+          "location": "US"
+        },
+        {
+          "author": "Stella J.",
+          "rating": 5,
+          "title": "Amazing",
+          "body": "Amazing product",
+          "date": "2026-07-05T03:06:41Z",
+          "location": "AU"
+        },
+        {
+          "author": "Audrey P.",
+          "rating": 5,
+          "title": "The photos sold me",
+          "body": "Didn’t plan on buying anything, but the photos and videos sold me on this tote bag. No regrets, very happy with the purchase. it’s so elegant and practical!",
+          "date": "2026-06-10T02:36:16Z",
+          "location": "CA"
+        }
+      ]
+    }
+  },
+  "stores": {
+    "bennett-winch": {
+      "platform": "Trustpilot",
+      "name": "Bennett Winch",
+      "rating": 4.9,
+      "count": 2585,
+      "url": "https://www.trustpilot.com/review/bennettwinch.com"
+    },
+    "mahi-leather": {
+      "platform": "Trustpilot",
+      "name": "MAHI Leather",
+      "rating": 4.7,
+      "count": 435,
+      "url": "https://www.trustpilot.com/review/mahileather.com"
+    }
+  }
+}

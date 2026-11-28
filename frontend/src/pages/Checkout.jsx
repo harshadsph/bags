@@ -1,0 +1,103 @@
+import { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
+import { api, money } from '../api.js';
+import { useCart } from '../context/CartContext.jsx';
+import { useSettings } from '../context/SettingsContext.jsx';
+
+export default function Checkout() {
+  const { items, subtotal, clear } = useCart();
+  const navigate = useNavigate();
+  const [form, setForm] = useState({ name: '', email: '', address: '' });
+  const [termsAccepted, setTermsAccepted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState('');
+
+  const { currency, shipping: rules, curatedLeadTime } = useSettings();
+  const shipping = subtotal >= rules.freeOver || subtotal === 0 ? 0 : rules.flat;
+  const hasCurated = items.some((i) => i.curated);
+
+  if (items.length === 0) {
+    return (
+      <p className="empty">
+        Your cart is empty. <Link to="/">Continue shopping</Link>
+      </p>
+    );
+  }
+
+  const submit = async (e) => {
+    e.preventDefault();
+    setSubmitting(true);
+    setError('');
+    try {
+      const order = await api.placeOrder({ items: items.map(({ id, qty }) => ({ id, qty })), customer: form });
+      clear();
+      navigate(`/order/${order.id}`, { state: order });
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setSubmitting(false);
+    }
+  };
+
+  const field = (key, label, props = {}) => (
+    <label>
+      {label}
+      <input required value={form[key]} onChange={(e) => setForm({ ...form, [key]: e.target.value })} {...props} />
+    </label>
+  );
+
+  return (
+    <div className="checkout">
+      <form className="checkout-form" onSubmit={submit}>
+        <h1>Checkout</h1>
+        {field('name', 'Full name', { autoComplete: 'name' })}
+        {field('email', 'Email', { type: 'email', autoComplete: 'email' })}
+        <label>
+          Shipping address
+          <textarea required rows="3" value={form.address} onChange={(e) => setForm({ ...form, address: e.target.value })} autoComplete="street-address" />
+        </label>
+        {hasCurated && <p className="note">Curated pieces are ordered from the brand's official store for you and dispatched within {curatedLeadTime}.</p>}
+        {hasCurated && (
+          <p className="curation-disclosure">
+            Curated items are sourced independently from official premium-brand or retailer websites. The displayed
+            price includes our platform service charge for curation, ordering, coordination, and support.{' '}
+            <Link to="/terms">Read the full terms and curation disclosure</Link>.
+          </p>
+        )}
+        <label className="terms-check">
+          <input type="checkbox" required checked={termsAccepted} onChange={(e) => setTermsAccepted(e.target.checked)} />
+          <span>I have read and accept the <Link to="/terms">Terms &amp; curation disclosure</Link>.</span>
+        </label>
+        <p className="muted small">Demo store: no payment is taken. Integrate Stripe/PayPal here for production.</p>
+        {error && <p className="error">{error}</p>}
+        <button className="btn btn-block" disabled={submitting}>
+          {submitting ? 'Placing order…' : `Place order · ${money(subtotal + shipping, currency)}`}
+        </button>
+      </form>
+      <aside className="summary">
+        <h2>Order summary</h2>
+        {items.map((i) => (
+          <div className="row" key={i.id}>
+            <span>
+              {i.name} × {i.qty}
+            </span>
+            <span>{money(i.price * i.qty, currency)}</span>
+          </div>
+        ))}
+        <hr />
+        <div className="row">
+          <span>Subtotal</span>
+          <span>{money(subtotal, currency)}</span>
+        </div>
+        <div className="row">
+          <span>Shipping</span>
+          <span>{shipping ? money(shipping, currency) : 'Free'}</span>
+        </div>
+        <div className="row total">
+          <span>Total</span>
+          <strong>{money(subtotal + shipping, currency)}</strong>
+        </div>
+      </aside>
+    </div>
+  );
+}

@@ -1,0 +1,7 @@
+{
+  "currency": "SGD",
+  "markupPercent": 20,
+  "shipping": { "flat": 25, "freeOver": 500 },
+  "curated": { "maxQtyPerOrder": 3, "leadTime": "7–14 business days" },
+  "fallbackRates": { "USD": 0.775, "GBP": 0.59, "EUR": 0.705 }
+}

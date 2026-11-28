@@ -1,0 +1,37 @@
+{
+  "categories": [
+    {
+      "id": "handbags",
+      "name": "Handbags"
+    },
+    {
+      "id": "totes",
+      "name": "Totes"
+    },
+    {
+      "id": "clutches",
+      "name": "Clutches"
+    },
+    {
+      "id": "crossbody",
+      "name": "Crossbody"
+    },
+    {
+      "id": "backpacks",
+      "name": "Backpacks"
+    },
+    {
+      "id": "briefcases",
+      "name": "Briefcases"
+    },
+    {
+      "id": "travel",
+      "name": "Travel"
+    },
+    {
+      "id": "wallets",
+      "name": "Wallets"
+    }
+  ],
+  "products": []
+}

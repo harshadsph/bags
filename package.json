@@ -1,0 +1,15 @@
+{
+  "name": "maison-rouge",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix frontend install",
+    "dev:api": "npm --prefix backend run dev",
+    "dev:web": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "scan": "npm --prefix backend run scan",
+    "trends": "npm --prefix backend run trends",
+    "test": "npm --prefix backend test",
+    "marketing": "npm --prefix marketing run generate"
+  }
+}

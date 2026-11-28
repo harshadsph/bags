@@ -1,0 +1,163 @@
+[
+  {
+    "runAt": "2026-11-26T15:04:12.081Z",
+    "trends": {
+      "gifting season": {
+        "demandScore": 75,
+        "mentions": 8
+      },
+      "clutches & pouches": {
+        "demandScore": 75,
+        "mentions": 4
+      },
+      "suede": {
+        "demandScore": 65,
+        "mentions": 2
+      },
+      "mini & micro bags": {
+        "demandScore": 58,
+        "mentions": 3
+      },
+      "coach": {
+        "demandScore": 35,
+        "mentions": 2
+      },
+      "dior": {
+        "demandScore": 35,
+        "mentions": 2
+      }
+    }
+  },
+  {
+    "runAt": "2026-11-26T15:07:41.835Z",
+    "trends": {
+      "gifting season": {
+        "demandScore": 76,
+        "mentions": 8
+      },
+      "suede": {
+        "demandScore": 73,
+        "mentions": 2
+      },
+      "clutches & pouches": {
+        "demandScore": 62,
+        "mentions": 4
+      },
+      "mini & micro bags": {
+        "demandScore": 60,
+        "mentions": 3
+      },
+      "coach": {
+        "demandScore": 35,
+        "mentions": 2
+      },
+      "dior": {
+        "demandScore": 35,
+        "mentions": 2
+      }
+    }
+  },
+  {
+    "runAt": "2026-11-26T15:10:28.535Z",
+    "trends": {
+      "gifting season": {
+        "demandScore": 76,
+        "mentions": 8
+      },
+      "suede": {
+        "demandScore": 73,
+        "mentions": 2
+      },
+      "clutches & pouches": {
+        "demandScore": 62,
+        "mentions": 4
+      },
+      "mini & micro bags": {
+        "demandScore": 60,
+        "mentions": 3
+      },
+      "coach": {
+        "demandScore": 35,
+        "mentions": 2
+      },
+      "dior": {
+        "demandScore": 35,
+        "mentions": 2
+      }
+    }
+  },
+  {
+    "runAt": "2026-11-26T15:27:28.388Z",
+    "trends": {
+      "gifting season": {
+        "demandScore": 76,
+        "mentions": 8
+      },
+      "suede": {
+        "demandScore": 73,
+        "mentions": 2
+      },
+      "clutches & pouches": {
+        "demandScore": 62,
+        "mentions": 4
+      },
+      "mini & micro bags": {
+        "demandScore": 60,
+        "mentions": 3
+      },
+      "coach": {
+        "demandScore": 35,
+        "mentions": 2
+      },
+      "dior": {
+        "demandScore": 35,
+        "mentions": 2
+      }
+    }
+  },
+  {
+    "runAt": "2026-11-28T14:43:46.358Z",
+    "trends": {
+      "suede": {
+        "demandScore": 77,
+        "mentions": 4
+      },
+      "gifting season": {
+        "demandScore": 75,
+        "mentions": 21
+      },
+      "clutches & pouches": {
+        "demandScore": 55,
+        "mentions": 4
+      },
+      "mini & micro bags": {
+        "demandScore": 53,
+        "mentions": 3
+      },
+      "coach": {
+        "demandScore": 40,
+        "mentions": 4
+      },
+      "tory burch": {
+        "demandScore": 40,
+        "mentions": 4
+      },
+      "oversized totes": {
+        "demandScore": 39,
+        "mentions": 2
+      },
+      "demellier": {
+        "demandScore": 38,
+        "mentions": 3
+      },
+      "metallics": {
+        "demandScore": 35,
+        "mentions": 2
+      },
+      "dior": {
+        "demandScore": 31,
+        "mentions": 2
+      }
+    }
+  }
+]

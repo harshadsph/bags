@@ -1,0 +1,42 @@
+{
+  "_readme": [
+    "Configuration for the market-trend agent (`npm run trends`).",
+    "feeds: public RSS/Atom feeds of fashion publishers. Only headline, short snippet, date and link are kept (internal analysis only). robots.txt is always honoured.",
+    "wikipedia: articles whose monthly pageviews serve as a free search-interest proxy. Trends may also carry their own `wiki` title.",
+    "Brand stores come from sources.json (type 'shopify'): their store-wide products.json gives launch/supply signals and is used for the trend-targeted scan.",
+    "Excluded on purpose: Google News, Reddit, DuckDuckGo (robots.txt disallows bots) and Bing News RSS (terms forbid commercial use)."
+  ],
+  "lookbackDays": 60,
+  "recentDays": 14,
+  "feeds": [
+    { "id": "purseblog", "name": "PurseBlog", "url": "https://www.purseblog.com/feed/", "focus": "bags" },
+    { "id": "bof", "name": "The Business of Fashion", "url": "https://www.businessoffashion.com/arc/outboundfeeds/rss/" },
+    { "id": "vogue", "name": "Vogue", "url": "https://www.vogue.com/feed/rss" },
+    { "id": "vogue-uk", "name": "British Vogue", "url": "https://www.vogue.co.uk/feed/rss" },
+    { "id": "harpers", "name": "Harper's Bazaar", "url": "https://www.harpersbazaar.com/rss/all.xml/" },
+    { "id": "elle", "name": "ELLE", "url": "https://www.elle.com/rss/all.xml/" },
+    { "id": "glamour", "name": "Glamour", "url": "https://www.glamour.com/feed/rss" },
+    { "id": "wwd", "name": "WWD", "url": "https://wwd.com/feed/" },
+    { "id": "fashionista", "name": "Fashionista", "url": "https://fashionista.com/.rss/full/" },
+    { "id": "whowhatwear", "name": "Who What Wear", "url": "https://www.whowhatwear.com/rss" },
+    { "id": "refinery29", "name": "Refinery29 Fashion", "url": "https://www.refinery29.com/en-us/fashion/rss.xml" },
+    { "id": "hypebeast", "name": "Hypebeast", "url": "https://hypebeast.com/feed" },
+    { "id": "highsnobiety", "name": "Highsnobiety", "url": "https://www.highsnobiety.com/feed/" }
+  ],
+  "wikipedia": ["Handbag", "Tote bag", "Hobo bag", "Messenger bag", "Briefcase", "Backpack", "Clutch (handbag)", "Suede", "Bag charm"],
+  "llm": {
+    "maxDocs": 240,
+    "batchSize": 60,
+    "maxTrends": 40
+  },
+  "scoring": {
+    "weights": { "buzz": 0.3, "momentum": 0.2, "search": 0.15, "launches": 0.15, "customers": 0.2 }
+  },
+  "automation": {
+    "minDemandScore": 45,
+    "maxTrends": 8,
+    "maxItemsPerTrend": 6,
+    "maxItemsPerSource": 4,
+    "storePages": 2
+  }
+}

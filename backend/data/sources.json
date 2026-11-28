@@ -1,0 +1,101 @@
+{
+  "_readme": [
+    "Retailer feeds scanned for the 'Curated from around the web' section. Run `npm run scan` to refresh.",
+    "type 'shopify' reads the store's public /collections/<handle>/products.json feed (currency auto-detected from /meta.json).",
+    "type 'jsonld' (default) reads schema.org Product JSON-LD embedded in the page HTML.",
+    "gender = fallback when it can't be detected from the product; maxItems = cap per source (default 12).",
+    "robots.txt is always honoured. Review each retailer's Terms of Service, or switch to their affiliate programme, before going live."
+  ],
+  "sources": [
+    {
+      "id": "mansur-gavriel",
+      "name": "Mansur Gavriel",
+      "type": "shopify",
+      "gender": "women",
+      "urls": ["https://www.mansurgavriel.com/collections/bags"]
+    },
+    {
+      "id": "demellier",
+      "name": "DeMellier London",
+      "type": "shopify",
+      "gender": "women",
+      "urls": ["https://www.demellierlondon.com/collections/leather-bags"]
+    },
+    {
+      "id": "polene",
+      "name": "Polène Paris",
+      "type": "shopify",
+      "gender": "women",
+      "urls": ["https://www.polene-paris.com/collections/category-handbags"]
+    },
+    {
+      "id": "cuyana",
+      "name": "Cuyana",
+      "type": "shopify",
+      "gender": "women",
+      "urls": ["https://www.cuyana.com/collections/bags"]
+    },
+    {
+      "id": "von-baer-women",
+      "name": "Von Baer",
+      "type": "shopify",
+      "gender": "women",
+      "urls": ["https://www.vonbaer.com/collections/black-leather-purses"]
+    },
+    {
+      "id": "portland-leather",
+      "name": "Portland Leather Goods",
+      "type": "shopify",
+      "gender": "women",
+      "urls": ["https://www.portlandleathergoods.com/collections/all-bags"]
+    },
+    {
+      "id": "bennett-winch",
+      "name": "Bennett Winch",
+      "type": "shopify",
+      "gender": "men",
+      "urls": [
+        "https://www.bennettwinch.com/collections/the-briefcase",
+        "https://www.bennettwinch.com/collections/all-holdalls"
+      ]
+    },
+    {
+      "id": "von-baer-men",
+      "name": "Von Baer",
+      "type": "shopify",
+      "gender": "men",
+      "urls": ["https://www.vonbaer.com/collections/business-bags"]
+    },
+    {
+      "id": "saddleback",
+      "name": "Saddleback Leather",
+      "type": "shopify",
+      "gender": "men",
+      "urls": [
+        "https://www.saddlebackleather.com/collections/briefcases",
+        "https://www.saddlebackleather.com/collections/backpacks"
+      ]
+    },
+    {
+      "id": "leatherology",
+      "name": "Leatherology",
+      "type": "shopify",
+      "gender": "men",
+      "urls": ["https://www.leatherology.com/collections/mens-leather-bags"]
+    },
+    {
+      "id": "mahi-leather",
+      "name": "Mahi Leather",
+      "type": "shopify",
+      "gender": "unisex",
+      "urls": ["https://www.mahileather.com/collections/backpacks"]
+    },
+    {
+      "id": "carl-friedrik",
+      "name": "Carl Friedrik",
+      "type": "jsonld",
+      "gender": "men",
+      "urls": ["https://www.carlfriedrik.com/collections/bags"]
+    }
+  ]
+}
