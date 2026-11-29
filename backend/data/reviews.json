@@ -1,12 +1,12 @@
 {
-  "scannedAt": "2026-11-29T09:25:58.744Z",
+  "scannedAt": "2026-11-29T11:42:02.914Z",
   "report": [
     {
       "source": "Mansur Gavriel",
       "products": 16,
       "withReviews": 0,
       "platform": null,
-      "errors": 10,
+      "errors": 9,
       "lastError": "HTTP 429"
     },
     {
@@ -14,7 +14,7 @@
       "products": 12,
       "withReviews": 0,
       "platform": null,
-      "errors": 12,
+      "errors": 11,
       "lastError": "HTTP 429"
     },
     {
@@ -22,7 +22,7 @@
       "products": 12,
       "withReviews": 0,
       "platform": null,
-      "errors": 9,
+      "errors": 8,
       "lastError": "HTTP 429"
     },
     {
@@ -36,17 +36,17 @@
     {
       "source": "Von Baer",
       "products": 12,
-      "withReviews": 4,
+      "withReviews": 1,
       "platform": "Stamped",
-      "errors": 8,
+      "errors": 10,
       "lastError": "HTTP 429"
     },
     {
       "source": "Portland Leather Goods",
       "products": 16,
-      "withReviews": 5,
+      "withReviews": 8,
       "platform": "Judge.me",
-      "errors": 11,
+      "errors": 8,
       "lastError": "HTTP 429"
     },
     {
@@ -54,15 +54,15 @@
       "products": 16,
       "withReviews": 0,
       "platform": null,
-      "errors": 12,
+      "errors": 13,
       "lastError": "HTTP 429"
     },
     {
       "source": "Von Baer",
       "products": 11,
-      "withReviews": 3,
+      "withReviews": 2,
       "platform": "Stamped",
-      "errors": 8,
+      "errors": 9,
       "lastError": "HTTP 429"
     },
     {
@@ -76,9 +76,9 @@
     {
       "source": "Leatherology",
       "products": 12,
-      "withReviews": 4,
+      "withReviews": 3,
       "platform": "Brand website",
-      "errors": 8,
+      "errors": 9,
       "lastError": "HTTP 429"
     },
     {
@@ -105,6 +105,60 @@
         "count": 201
       },
       "reviews": []
+    },
+    "portland-leather-4473414844498": {
+      "platform": "Judge.me",
+      "summary": {
+        "rating": 4.9,
+        "count": 22865
+      },
+      "reviews": [
+        {
+          "author": "Karen F.",
+          "rating": 5,
+          "title": "My “almost perfect” mini crossbody bag",
+          "body": "My “almost perfect” mini crossbody bag is absolutely gorgeous. I couldn’t see what made it “almost perfect”. It’s beautiful and perfect for what I need to carry with me. I love it so much I ordered another “almost perfect” bag (different style). I can’t wait till it gets here!",
+          "date": "2026-11-29T04:05:31.386Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Aida",
+          "rating": 5,
+          "title": "The perfect grab and go bag",
+          "body": "This is the perfect grab and go bag, holds all the essentials and then some. I like the options of wearing it crossbody or hand carry. The AP Nutmeg color is beautiful and has lots of character.",
+          "date": "2026-11-29T03:45:09.146Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Yani C.",
+          "rating": 5,
+          "title": "Safira mini snap cb",
+          "body": "I LOVE this color!! I am not a metallic girl but this is such an amazing color I wish it came in more bags.",
+          "date": "2026-11-29T01:54:05.691Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Anonymous",
+          "rating": 5,
+          "title": "Beautiful",
+          "body": "Beautiful",
+          "date": "2026-11-28T21:48:51.120Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Anonymous",
+          "rating": 5,
+          "title": "Perfect!!",
+          "body": "Perfect size .just what i was looking for, love the quality of the \"almost perfect\" product!",
+          "date": "2026-11-28T20:23:32.308Z",
+          "verified": true,
+          "location": null
+        }
+      ]
     },
     "carl-friedrik-c21857bbff": {
       "platform": "Okendo",
@@ -184,63 +238,6 @@
       },
       "reviews": []
     },
-    "von-baer-men-754397184043": {
-      "platform": "Stamped",
-      "summary": {
-        "rating": 5,
-        "count": 61
-      },
-      "reviews": [
-        {
-          "author": "Anonymous",
-          "rating": 5,
-          "title": "Cost vs benefit",
-          "body": "Spent way too long telling myself a cheaper laptop bag would do the same job. And technically it would, it gets a laptop from home to work. But I make that trip pretty much every weekday, and half the time the same bag comes with me into meetings or somewhere after work. So I went for the City. My 15 inch laptop, charger, notebok and the usual bits all fit without it looking overstuffed. Keys and small stuff go in the zip pockets so they’re not rattling around next to the laptop. The shoulder strap makes the walk from the train a lot easier than carrying it by hand. Best part is it just looks like a nice professional leather work bag, not something obviously built around a laptop. If you only take your laptop out once in a while it’s probably hard to justify the price. Using it 5 days a…",
-          "date": "2026-09-21T12:53:42Z",
-          "location": "US"
-        },
-        {
-          "author": "Anonymous",
-          "rating": 5,
-          "title": "Quality",
-          "body": "Absolutely love this briefcase! It’s beautifully made, professional-looking, and has plenty of room without feeling bulky. The quality is excellent, and it’s perfect for keeping everything organized for work. Very happy with this purchase and would definitely recommend it!",
-          "date": "2026-08-08T00:12:32.107Z",
-          "location": "United States"
-        },
-        {
-          "author": "Lucas G.",
-          "rating": 5,
-          "title": "Daily use, still looks new",
-          "body": "I use my Von Baer City bag daily and it still looks pretty much brand new. It’s durable, elegant, and very well made – has that premium feel you don’t often get even at this price. Got a few compliments already, both at work and when travelling.",
-          "date": "2026-07-05T20:42:55Z",
-          "location": "US"
-        },
-        {
-          "author": "Natalie C.",
-          "rating": 5,
-          "title": "Months in, still great",
-          "body": "Finally decided to leave feedback. I received my bag (City laptop bag) last September and have been using it for a while. Bag was better than expected, absolutely gorgeous, and I really love it. It's still in perfect condition, I use it for work mainly for my laptop and some documents. While using it I got minor scratches on the leather, but managed to fix them using some leather wax from a local shop. Will continue to use it, can't say anything bad so far. Highly recommend this shop and their products (at least the city laptop bag).",
-          "date": "2026-05-13T10:27:36Z",
-          "location": "US"
-        },
-        {
-          "author": "Zoe K.",
-          "rating": 5,
-          "title": "Laptop bag that looks timeless",
-          "body": "This is what I was after - a work bag that doesn’t look like everybody elses. It holds the shape well, Robert was genuinely interested in helping me find the right information. Thanks",
-          "date": "2026-05-08T12:27:59Z",
-          "location": "US"
-        }
-      ]
-    },
-    "leatherology-8713570779384": {
-      "platform": "Brand website",
-      "summary": {
-        "rating": 4.8,
-        "count": 101
-      },
-      "reviews": []
-    },
     "carl-friedrik-fcf74641a9": {
       "platform": "Okendo",
       "summary": {
@@ -298,173 +295,88 @@
         }
       ]
     },
-    "portland-leather-7436472549458": {
-      "platform": "Judge.me",
-      "summary": {
-        "rating": 4.8,
-        "count": 12332
-      },
-      "reviews": [
-        {
-          "author": "Rudy",
-          "rating": 5,
-          "title": "Oh my gosh !",
-          "body": "Oh my gosh ! I know some people aren't happy with the Watercress color but I love it. The OS Naomi feels so squishy and nice. The green is so subtle, not too green if that makes sense. I am really happy with it.",
-          "date": "2026-11-29T06:59:50.092Z",
-          "verified": true,
-          "location": null
-        },
-        {
-          "author": "Tammy G.",
-          "rating": 5,
-          "title": "This is my 1st in this style",
-          "body": "This is my 1st in this style. I wish i would have gotten the bigger one. I will still use this. The snap is really strong. I love it so much I ordered the bigger one",
-          "date": "2026-11-29T00:22:14.160Z",
-          "verified": true,
-          "location": null
-        },
-        {
-          "author": "Tammy T.",
-          "rating": 5,
-          "title": "I love this bag…",
-          "body": "I love this bag….it is a great slouchy color and stays on my shoulder!! A+",
-          "date": "2026-11-29T00:19:06.469Z",
-          "verified": true,
-          "location": null
-        },
-        {
-          "author": "Laura T.",
-          "rating": 5,
-          "title": "This purse is just the right size in a most",
-          "body": "This purse is just the right size in a most perfect color! I love the quality of PLG purses!",
-          "date": "2026-11-28T23:45:28.756Z",
-          "verified": true,
-          "location": null
-        },
-        {
-          "author": "Kathleen",
-          "rating": 5,
-          "title": "",
-          "body": "Great size & design. Only lacking a place to attach my keys.",
-          "date": "2026-11-28T23:45:18.000Z",
-          "verified": true,
-          "location": null
-        }
-      ]
-    },
-    "von-baer-men-5545677160613": {
+    "von-baer-men-6944768655525": {
       "platform": "Stamped",
       "summary": {
         "rating": 5,
-        "count": 42
+        "count": 35
       },
       "reviews": [
         {
-          "author": "Anonymous",
+          "author": "Daniel S.",
           "rating": 5,
-          "title": "Love the sleek design",
-          "body": "Cleanest shape possible, no flashy logos and the brown goes with pretty much everything I wear to work. It holds its shape even when it’s half empty, so it doesn’t slump over on the floor in meetings. Laptop, charger and a notebook fit easily.",
-          "date": "2026-09-02T11:57:42Z",
+          "title": "Impressive",
+          "body": "The City Large bag exceeded my expectations. Well made and the leather quality is genuinely impressive for the price point.",
+          "date": "2026-07-22T03:11:11Z",
+          "location": "AU"
+        },
+        {
+          "author": "Justin P.",
+          "rating": 5,
+          "title": "Fits my laptop",
+          "body": "Got the Large City Bag in dark brown a few days ago — super spacious, fits my laptop perfectly, and looks great. Feels very well made too.",
+          "date": "2026-05-10T02:01:00Z",
           "location": "US"
         },
         {
-          "author": "Anonymous",
+          "author": "Pedro Q.",
           "rating": 5,
-          "title": "My short review",
-          "body": "It was a bit stiff when I first got it, but the sides have loosened up just enough. It’s still really structured though, which I love. It stands on its own and doesn’t fall over.",
-          "date": "2026-06-06T02:28:42Z",
-          "location": "UK"
+          "title": "I feel powerful using it.",
+          "body": "If someone want to take life seriously, buy it.",
+          "date": "2026-03-25T07:58:08.81Z",
+          "location": "United Kingdom"
         },
         {
-          "author": "Jozef B.",
+          "author": "Tom L.",
           "rating": 5,
-          "title": "It is very elegant and practical",
-          "body": "I recommend it to every modern man.",
-          "date": "2026-02-25T05:54:40.71Z",
-          "location": "Slovakia"
-        },
-        {
-          "author": "Fernando M.",
-          "rating": 5,
-          "title": "Please Urgent",
-          "body": "Please manufacture this laptop bag large enough to accommodate a 15.5-inch computer. If I have to pay an extra for it, I am more than pleased to do it.",
-          "date": "2025-06-18T21:50:16.627Z",
+          "title": "The quality of the leather and craftsmanship is obvious",
+          "body": "This is an indulgence, to be sure, but there is true value in the product. It conveys a level of both professionalism and luxury, and is clearly intended to last a lifetime.",
+          "date": "2026-02-22T16:39:42.307Z",
           "location": "United States"
         },
         {
-          "author": "Anonymous",
+          "author": "GA",
           "rating": 5,
-          "title": "Quality, workmanship",
-          "body": "You can't go wrong with Von Baer.",
-          "date": "2025-06-11T19:20:34.893Z",
-          "location": "United States"
+          "title": "Excelllent",
+          "body": "This is the third VB product I have. This is the perfect size for travelling, large roomy, spacious, yet not really heavy. I have briecases from all top brans Hermes, Berluti, LV,Montblanc etc. but this is the best of all. The leather is as good as Berluti’s at half the price. This has metal feet which increases the life of the bag. Also a wide enough leather luggage strap for trolleys. Great value for money.",
+          "date": "2026-02-13T21:29:51.907Z",
+          "location": "Spain"
         }
       ]
     },
-    "leatherology-8973214449912": {
+    "leatherology-8713546957048": {
       "platform": "Brand website",
       "summary": {
         "rating": 4.8,
-        "count": 80
+        "count": 101
       },
       "reviews": []
-    },
-    "von-baer-women-754398036011": {
-      "platform": "Stamped",
-      "summary": {
-        "rating": 5,
-        "count": 6
-      },
-      "reviews": [
-        {
-          "author": "Colleen B.",
-          "rating": 5,
-          "title": "The quality of the bag is incredible",
-          "body": "The backpack is the perfect size for every day use. It is convenient and beautiful. Service was incredibly helpful through the purchase and I would highly recommend Von Baer. I will be purchasing again!",
-          "date": "2024-11-15T11:42:50.383Z",
-          "location": "United States"
-        },
-        {
-          "author": "Therese T.",
-          "rating": 5,
-          "title": "Bella dark brown backpack",
-          "body": "Streamline service from ordering to arrival of product and very happy with quality, design and colour.",
-          "date": "2024-07-19T00:37:35.533Z",
-          "location": "Australia"
-        },
-        {
-          "author": "Antonín Z.",
-          "rating": 5,
-          "title": "Von Baer leather women’s backapack",
-          "body": "Hallo Von Baer team,\nI have a very good impression from your product. It looks great!\nBecause it is a Christmas present, I am not able to convey moře experiences at the moment. I suppose great success",
-          "date": "2023-12-06T09:20:30.763Z",
-          "location": "Czech Republic"
-        },
-        {
-          "author": "Kyle M.",
-          "rating": 5,
-          "title": "Fantastic bag",
-          "body": "Prompt engraving services, excellent quality. Would absolutely buy again.",
-          "date": "2023-07-28T12:02:29.703Z",
-          "location": "United States"
-        },
-        {
-          "author": "Lisa P.",
-          "rating": 5,
-          "title": "excellent craftsmanship",
-          "body": "My gf absolutely loved this bag as a part of her Christmas gift! It is clearly of the highest quality and even with international shipping it arrived in a timely manner. The packaging, quality of the bag and the ease of ordering were all above and beyond. I looked at a number of companies before finally deciding on what to purchase and I could not be happier! I could have spent the same price and likely gotten a lesser quality product from another company. Thanks!",
-          "date": "2023-01-20T19:25:30.74Z",
-          "location": "United States"
-        }
-      ]
     },
     "portland-leather-7700138917970": {
       "platform": "Judge.me",
       "summary": {
         "rating": 5,
-        "count": 55
+        "count": 57
       },
       "reviews": [
+        {
+          "author": "K.L.",
+          "rating": 5,
+          "title": "The bag you want in every color",
+          "body": "Well I have to say that I didn't like it very much from the photos. But when you see it in person its... meh.. but then you add your everyday essentials, put her on your shoulder and BAM! Totally. Different. Bag. So lesson learned. So just a purse but it's stock photo or even by seeing it in person. You need to actually try it out to see how lovely she is!",
+          "date": "2026-11-29T09:38:45.950Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "K.L.",
+          "rating": 5,
+          "title": "Don't knock it til you try it!",
+          "body": "I'm just gonna come out and say it. The stock photos are ugly. But the way it drapes on the body!! 🫪 Stunning! Chef's Kiss! I don't know why is asymmetrical, but I have a feeling it's due to how the designers wanted it to slouch just right on the body. If the divot was right in the middle, it would probably not have that cute slouch, or it would just kind of \"cave in\".",
+          "date": "2026-11-29T09:31:53.142Z",
+          "verified": true,
+          "location": null
+        },
         {
           "author": "Stephanie",
           "rating": 5,
@@ -491,73 +403,6 @@
           "date": "2026-11-29T04:51:58.061Z",
           "verified": true,
           "location": null
-        },
-        {
-          "author": "Amber M.",
-          "rating": 5,
-          "title": "Such a fun and versatile bag",
-          "body": "I honestly wasn’t sure if I would like this style when it was first released, but I went to see it in store and ended up really liking it. I picked up this pebbled bone one and I absolutely love it.",
-          "date": "2026-11-29T02:31:15.984Z",
-          "verified": true,
-          "location": null
-        },
-        {
-          "author": "E.",
-          "rating": 5,
-          "title": "Love it!",
-          "body": "Fits everything!",
-          "date": "2026-11-29T01:53:16.979Z",
-          "verified": true,
-          "location": null
-        }
-      ]
-    },
-    "von-baer-women-7677372530916": {
-      "platform": "Stamped",
-      "summary": {
-        "rating": 5,
-        "count": 61
-      },
-      "reviews": [
-        {
-          "author": "Anonymous",
-          "rating": 5,
-          "title": "Cost vs benefit",
-          "body": "Spent way too long telling myself a cheaper laptop bag would do the same job. And technically it would, it gets a laptop from home to work. But I make that trip pretty much every weekday, and half the time the same bag comes with me into meetings or somewhere after work. So I went for the City. My 15 inch laptop, charger, notebok and the usual bits all fit without it looking overstuffed. Keys and small stuff go in the zip pockets so they’re not rattling around next to the laptop. The shoulder strap makes the walk from the train a lot easier than carrying it by hand. Best part is it just looks like a nice professional leather work bag, not something obviously built around a laptop. If you only take your laptop out once in a while it’s probably hard to justify the price. Using it 5 days a…",
-          "date": "2026-09-21T12:53:42Z",
-          "location": "US"
-        },
-        {
-          "author": "Anonymous",
-          "rating": 5,
-          "title": "Quality",
-          "body": "Absolutely love this briefcase! It’s beautifully made, professional-looking, and has plenty of room without feeling bulky. The quality is excellent, and it’s perfect for keeping everything organized for work. Very happy with this purchase and would definitely recommend it!",
-          "date": "2026-08-08T00:12:32.107Z",
-          "location": "United States"
-        },
-        {
-          "author": "Lucas G.",
-          "rating": 5,
-          "title": "Daily use, still looks new",
-          "body": "I use my Von Baer City bag daily and it still looks pretty much brand new. It’s durable, elegant, and very well made – has that premium feel you don’t often get even at this price. Got a few compliments already, both at work and when travelling.",
-          "date": "2026-07-05T20:42:55Z",
-          "location": "US"
-        },
-        {
-          "author": "Natalie C.",
-          "rating": 5,
-          "title": "Months in, still great",
-          "body": "Finally decided to leave feedback. I received my bag (City laptop bag) last September and have been using it for a while. Bag was better than expected, absolutely gorgeous, and I really love it. It's still in perfect condition, I use it for work mainly for my laptop and some documents. While using it I got minor scratches on the leather, but managed to fix them using some leather wax from a local shop. Will continue to use it, can't say anything bad so far. Highly recommend this shop and their products (at least the city laptop bag).",
-          "date": "2026-05-13T10:27:36Z",
-          "location": "US"
-        },
-        {
-          "author": "Zoe K.",
-          "rating": 5,
-          "title": "Laptop bag that looks timeless",
-          "body": "This is what I was after - a work bag that doesn’t look like everybody elses. It holds the shape well, Robert was genuinely interested in helping me find the right information. Thanks",
-          "date": "2026-05-08T12:27:59Z",
-          "location": "US"
         }
       ]
     },
@@ -618,68 +463,28 @@
       },
       "reviews": []
     },
-    "von-baer-women-10832874635598": {
-      "platform": "Stamped",
-      "summary": {
-        "rating": 5,
-        "count": 18
-      },
-      "reviews": [
-        {
-          "author": "Charlotte B.",
-          "rating": 5,
-          "title": "Coins can make it thicker",
-          "body": "The slim shape works well as long as I don't fill the center compartment with too many coins. A few are fine, but I have learned to keep it light if I want the case to stay as compact as possible.",
-          "date": "2026-09-10T03:08:07Z",
-          "location": "US"
-        },
-        {
-          "author": "Rachel P.",
-          "rating": 5,
-          "title": "Bought for my mom",
-          "body": "She kept saying her old wallet was way too big so I got her this. She started using it straight away and really likes the little zip section for cash.",
-          "date": "2026-09-09T19:30:54Z",
-          "location": "US"
-        },
-        {
-          "author": "Lucy W.",
-          "rating": 5,
-          "title": "Essence wallet review from Lucy",
-          "body": "I got it for smaller bags, but half the time I just throw it in my jacket pocket, way less bulky than my old coach wallet.",
-          "date": "2026-09-09T10:22:22Z",
-          "location": "US"
-        },
-        {
-          "author": "Julia C.",
-          "rating": 5,
-          "title": "quick ship",
-          "body": "I was carrying way too much junk in my old wallet, so this made me finally clear it out. Now I just keep the cards I actually use, some cash and a few coins. Much better.",
-          "date": "2026-09-07T07:06:27Z",
-          "location": "US"
-        },
-        {
-          "author": "Anonymous",
-          "rating": 5,
-          "title": "The middle zip fearture",
-          "body": "Most card holders are a pain if you carry coins. I like that this one has the little zip in the middle, so I can keep a few coins and some folded cash without needing anything else.",
-          "date": "2026-09-06T05:53:09Z",
-          "location": "US"
-        }
-      ]
-    },
-    "portland-leather-7468819644498": {
+    "portland-leather-7111036010578": {
       "platform": "Judge.me",
       "summary": {
         "rating": 4.9,
-        "count": 3522
+        "count": 7530
       },
       "reviews": [
         {
-          "author": "Jessica",
+          "author": "Marsha D.",
           "rating": 5,
-          "title": "",
-          "body": "Aspen is a great bag. It holds a lot.",
-          "date": "2026-11-29T06:35:21.928Z",
+          "title": "Love the Lolas!",
+          "body": "I bought this classic AP Lola in chestnut. I usually prefer the pebbled leathers but this color is so rich and the brown is a good medium shade. The Lola is a little bigger and more structured than the mini crossbody and the handles are a tad bigger as well. If you love the mini crossbody you will love the Lola.",
+          "date": "2026-11-29T05:25:15.911Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Marsha D.",
+          "rating": 5,
+          "title": "Beautiful nutmeg color!",
+          "body": "I purchased this AP Lola crossbody in nutmeg. It is the perfect size bag. You can carry by the handles or use the crossbody strap. I prefer to use the handles which are a great size to carry as a satchel.",
+          "date": "2026-11-29T05:20:59.225Z",
           "verified": true,
           "location": null
         },
@@ -687,35 +492,26 @@
           "author": "Susan",
           "rating": 5,
           "title": "",
-          "body": "Literally like a ray of sunshine! This bag is soft and slouchy, but has good structure and holds a lot for the smallest of the Aspens. I love it!!",
-          "date": "2026-11-29T05:01:03.000Z",
+          "body": "I like the Lola crossbody tote, and nutmeg is a beautiful brown! The leather is so soft!!",
+          "date": "2026-11-29T04:59:57.000Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Carolyn M.",
+          "rating": 5,
+          "title": "Love this bag",
+          "body": "Love this bag. Pretty and functional.",
+          "date": "2026-11-29T04:59:21.904Z",
           "verified": true,
           "location": null
         },
         {
           "author": "Anonymous",
           "rating": 5,
-          "title": "Very wonderful bag",
-          "body": "Very wonderful bag I used it for travel",
-          "date": "2026-11-28T22:28:46.512Z",
-          "verified": true,
-          "location": null
-        },
-        {
-          "author": "April S.",
-          "rating": 5,
-          "title": "Buy it already",
-          "body": "Buy it already. Don’t sit on this bag or this color.",
-          "date": "2026-11-28T20:28:39.993Z",
-          "verified": true,
-          "location": null
-        },
-        {
-          "author": "Anonymous",
-          "rating": 5,
-          "title": "Love the Aspen",
-          "body": "Love the Aspen. The medium is the perfect size for me. I like that it has a zipper.",
-          "date": "2026-11-28T18:29:37.969Z",
+          "title": "Wild rose",
+          "body": "Luckily enough to get a wild rose zip. So soft and squishy",
+          "date": "2026-11-29T03:05:00.970Z",
           "verified": true,
           "location": null
         }
@@ -778,6 +574,168 @@
           "title": "Best little bag!!",
           "body": "Thanks",
           "date": "2026-11-27T15:27:58.985Z",
+          "verified": true,
+          "location": null
+        }
+      ]
+    },
+    "portland-leather-7700189118546": {
+      "platform": "Judge.me",
+      "summary": {
+        "rating": 5,
+        "count": 82
+      },
+      "reviews": [
+        {
+          "author": "Amy W.",
+          "rating": 5,
+          "title": "New edition!",
+          "body": "The clover is such a great size and shape!",
+          "date": "2026-11-29T08:19:31.920Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Amy W.",
+          "rating": 5,
+          "title": "New girl!",
+          "body": "The clover pouch is the newest edition to PLG pouches and she is such a great size and shape!",
+          "date": "2026-11-29T08:18:32.511Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Kristy",
+          "rating": 5,
+          "title": "Perfect",
+          "body": "Perfect size pouch",
+          "date": "2026-11-29T05:22:39.790Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Kristy",
+          "rating": 5,
+          "title": "Perfect",
+          "body": "Perfect size pouch",
+          "date": "2026-11-29T05:21:49.068Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Kristy",
+          "rating": 5,
+          "title": "Love",
+          "body": "Perfect pouch",
+          "date": "2026-11-29T05:19:20.985Z",
+          "verified": true,
+          "location": null
+        }
+      ]
+    },
+    "portland-leather-7476407763026": {
+      "platform": "Judge.me",
+      "summary": {
+        "rating": 5,
+        "count": 166
+      },
+      "reviews": [
+        {
+          "author": "Elizabeth R.",
+          "rating": 5,
+          "title": "Little black strap",
+          "body": "I love that you can purchase Crossbody straps to modify other Portland Leather good bags. I picked up a sunny Nagini at the outlet, but the strap was too short. Easy fix with these wonderful Crossbody straps.",
+          "date": "2026-11-17T16:50:49.958Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Darlene C.",
+          "rating": 5,
+          "title": "love the options",
+          "body": "I love that I can make a shoulder bag into a crossbody",
+          "date": "2026-11-10T15:54:02.624Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Tina H.",
+          "rating": 5,
+          "title": "Extra strap",
+          "body": "Wanted to so I could carry my belt bag as a crossbody",
+          "date": "2026-11-08T00:43:45.641Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Lisa B.",
+          "rating": 5,
+          "title": "Perfect for strap modification",
+          "body": "Purchased to switch out on my med Koala. Perfect fit!",
+          "date": "2026-11-07T22:24:36.025Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Shannon J.",
+          "rating": 5,
+          "title": "Nice!",
+          "body": "Perfect to add some extra length to those straps!",
+          "date": "2026-10-31T15:20:10.607Z",
+          "verified": true,
+          "location": null
+        }
+      ]
+    },
+    "portland-leather-4697461227602": {
+      "platform": "Judge.me",
+      "summary": {
+        "rating": 4.9,
+        "count": 6152
+      },
+      "reviews": [
+        {
+          "author": "Liz A.",
+          "rating": 5,
+          "title": "",
+          "body": "Desert flower mini tote crossbody ant the other goods don't really know the names except the tassel is coldbrew and the irregular shape pouch is Smoot black",
+          "date": "2026-11-29T07:11:14.000Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Robyn M.",
+          "rating": 5,
+          "title": "This was a super fun mystery box to get",
+          "body": "This was a super fun mystery box to get. I received three very different styles and colors of leather for the bags and a fantastic variety of littles. I would absolutely recommend taking a risk on this box.",
+          "date": "2026-11-29T06:17:05.157Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Samantha K.",
+          "rating": 5,
+          "title": "Great bags great price",
+          "body": "Mystery boxes are my new favorite treat! So fun to unbox and see what I got! Scored a full moon this round!",
+          "date": "2026-11-29T04:30:50.249Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Amber",
+          "rating": 5,
+          "title": "Fun box!",
+          "body": "Mini crossbody is perfect size for me. Love mix of colors and styles of small goods.",
+          "date": "2026-11-29T03:11:06.924Z",
+          "verified": true,
+          "location": null
+        },
+        {
+          "author": "Sarah B.",
+          "rating": 5,
+          "title": "This was a fun one!",
+          "body": "This was a fun one! I got empire, cowboy sunset and phoenix bags and an assortment of cool littles!",
+          "date": "2026-11-28T17:55:05.888Z",
           "verified": true,
           "location": null
         }

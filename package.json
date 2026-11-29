@@ -1,5 +1,5 @@
 {
-  "name": "maison-rouge",
+  "name": "mason-rouge",
   "private": true,
   "scripts": {
     "install:all": "npm --prefix frontend install",

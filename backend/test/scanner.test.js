@@ -43,6 +43,45 @@ test('normalises Shopify products.json items (null description, handbag product 
   );
 });
 
+test('extracts Shopify colour variants with their stock, price and variant images', () => {
+  const p = {
+    id: 43, title: 'The Everyday Tote', handle: 'everyday-tote', product_type: 'Tote Bags',
+    options: [{ name: 'Color', values: ['Black', 'Tan'] }],
+    images: [
+      { src: 'https://cdn.shopify.com/black.jpg', variant_ids: [101] },
+      { src: 'https://cdn.shopify.com/tan.jpg', variant_ids: [102] },
+    ],
+    variants: [
+      { id: 101, option1: 'Black', price: '420.00', available: true },
+      { id: 102, option1: 'Tan', price: '435.00', available: false },
+    ],
+  };
+  const n = normaliseShopify(p, 'https://shop.test/collections/bags', { id: 's', name: 'Shop' }, 'EUR');
+  assert.deepEqual(n.variants.map(({ id, color, sourcePrice, available, image, images }) => ({
+    id, color, sourcePrice, available, image, images,
+  })), [
+    { id: '101', color: 'Black', sourcePrice: 420, available: true, image: 'https://cdn.shopify.com/black.jpg?width=900', images: ['https://cdn.shopify.com/black.jpg?width=900'] },
+    { id: '102', color: 'Tan', sourcePrice: 435, available: false, image: 'https://cdn.shopify.com/tan.jpg?width=900', images: ['https://cdn.shopify.com/tan.jpg?width=900'] },
+  ]);
+  assert.equal(n.color, 'Black');
+  assert.equal(n.sourcePrice, 420);
+  assert.equal(n.image, 'https://cdn.shopify.com/black.jpg?width=900');
+});
+
+test('does not expose a colour-only picker when Shopify has other selectable options', () => {
+  const p = {
+    id: 44, title: 'Leather Tote', handle: 'leather-tote', product_type: 'Tote Bags',
+    options: [{ name: 'Color', values: ['Black', 'Tan'] }, { name: 'Size', values: ['Small', 'Large'] }],
+    variants: [
+      { id: 201, option1: 'Black', option2: 'Small', price: '200', available: true },
+      { id: 202, option1: 'Tan', option2: 'Large', price: '220', available: true },
+    ],
+    images: [{ src: 'https://cdn.shopify.com/tote.jpg' }],
+  };
+  const n = normaliseShopify(p, 'https://shop.test/collections/bags', { id: 's', name: 'Shop' }, 'USD');
+  assert.equal(n.variants, undefined);
+});
+
 test('classifies gender without confusing "women" with "men"', () => {
   assert.equal(classifyGender("Women's leather clutch"), 'women');
   assert.equal(classifyGender("Men's leather briefcase"), 'men');
@@ -50,7 +89,7 @@ test('classifies gender without confusing "women" with "men"', () => {
 });
 
 test('robots.txt: longest matching rule wins, agent-specific group preferred', () => {
-  const rules = parseRobots('User-agent: *\nDisallow: /\n\nUser-agent: MaisonRougeBot\nDisallow: /checkout\nAllow: /checkout/bags\n', 'MaisonRougeBot/1.0');
+  const rules = parseRobots('User-agent: *\nDisallow: /\n\nUser-agent: MasonRougeBot\nDisallow: /checkout\nAllow: /checkout/bags\n', 'MasonRougeBot/1.0');
   assert.equal(isAllowedByRules(rules, '/women/bags'), true);
   assert.equal(isAllowedByRules(rules, '/checkout/cart'), false);
   assert.equal(isAllowedByRules(rules, '/checkout/bags/1'), true);
@@ -69,6 +108,9 @@ test('categorises bags from their titles, falling back by gender', () => {
 test('retail price converts to the store currency and applies the markup', () => {
   const s = { ...DEFAULT_SETTINGS, markupPercent: 20 };
   assert.equal(retailPrice(100, 'SGD', s, null), 120);
+  assert.equal(retailPrice(1.03, 'SGD', s, null), 1.23);
+  assert.ok(retailPrice(1.03, 'SGD', s, null) <= 1.03 * 1.2);
+  assert.equal(retailPrice(100, 'SGD', { ...s, markupPercent: 25 }, null), 120);
   assert.equal(retailPrice(77.5, 'USD', s, { base: 'SGD', USD: 0.775 }), 120);
   assert.equal(retailPrice(59, 'GBP', s, { base: 'USD', GBP: 0.8 }), 120); // wrong base -> fallback rate
   assert.equal(retailPrice(100, 'JPY', s, null), null);

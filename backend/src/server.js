@@ -9,6 +9,8 @@ import { scanAll } from './scanner.js';
 import { scanReviews } from './reviews.js';
 import { runTrendAgent } from './trends/agent.js';
 import { loadSettings, retailPrice, shippingFor } from './pricing.js';
+import { createOrderLine, OrderLineError } from './order-lines.js';
+import { publicProduct } from './public-product.js';
 
 const PORT = Number(process.env.PORT) || 4000;
 const ADMIN_TOKEN = process.env.ADMIN_TOKEN || '';
@@ -42,17 +44,30 @@ async function buildCatalog() {
   const picks = await load('trend-picks', { items: [], tags: {} });
   const urls = new Set(external.items.map((i) => i.sourceUrl));
   const curated = [...external.items, ...picks.items.filter((i) => !urls.has(i.sourceUrl))]
-    .map((item) => ({
-      ...item,
-      price: retailPrice(item.sourcePrice, item.sourceCurrency, settings, external.rates),
-      currency: settings.currency,
-      stock: settings.curated.maxQtyPerOrder,
-      curated: true,
-      featured: false,
-      trends: picks.tags?.[item.id] ?? item.trends ?? [],
-      rating: reviews.products[item.id]?.summary?.rating ?? null,
-      reviewCount: reviews.products[item.id]?.summary?.count ?? 0,
-    }))
+    .map((item) => {
+      const variants = (item.variants || []).map((variant) => ({
+        ...variant,
+        price: retailPrice(variant.sourcePrice, variant.sourceCurrency, settings, external.rates),
+        currency: settings.currency,
+        stock: variant.available ? settings.curated.maxQtyPerOrder : 0,
+      })).filter((variant) => variant.price);
+      const defaultVariant = variants.find((variant) => variant.available) || variants[0];
+      return {
+        ...item,
+        ...(variants.length ? { variants } : {}),
+        price: defaultVariant?.price ?? retailPrice(item.sourcePrice, item.sourceCurrency, settings, external.rates),
+        currency: settings.currency,
+        stock: defaultVariant?.stock ?? settings.curated.maxQtyPerOrder,
+        image: defaultVariant?.image || item.image,
+        images: defaultVariant?.images?.length ? defaultVariant.images : item.images,
+        color: defaultVariant?.color || item.color,
+        curated: true,
+        featured: false,
+        trends: picks.tags?.[item.id] ?? item.trends ?? [],
+        rating: reviews.products[item.id]?.summary?.rating ?? null,
+        reviewCount: reviews.products[item.id]?.summary?.count ?? 0,
+      };
+    })
     .filter((p) => p.price);
   // Retailers are inconsistent with vendor casing ("MANSUR GAVRIEL" vs "Mansur Gavriel"); prefer the non-shouty spelling.
   const brandNames = new Map();
@@ -95,9 +110,6 @@ function productReviews(product) {
     store: sourceId ? reviews.stores[sourceId] : null,
   };
 }
-
-// Strips fulfilment-only fields (retailer, source link and cost) before sending products to shoppers.
-const publicProduct = ({ sourceUrl, sourcePrice, sourceCurrency, retailer, trendPick, ...p }) => p;
 
 function send(res, status, body) {
   res.writeHead(status, { 'Content-Type': 'application/json', 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'Content-Type, Authorization' });
@@ -153,17 +165,16 @@ async function createOrder(body) {
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(customer.email)) throw new HttpError(400, 'Invalid email');
 
   // Prices and stock are always taken from the server catalogue, never trusted from the client.
-  const lines = items.map(({ id, qty }) => {
+  const lines = items.map((item) => {
+    const { id } = item;
     const product = catalog.products.find((p) => p.id === id);
-    const quantity = Number(qty);
     if (!product) throw new HttpError(409, `An item in your cart is no longer available. Please remove it and try again.`);
-    if (!Number.isInteger(quantity) || quantity < 1) throw new HttpError(400, `Invalid quantity for ${product.name}`);
-    if (quantity > product.stock) throw new HttpError(409, `Only ${product.stock} available of ${product.name}`);
-    const line = { id, name: product.name, brand: product.brand, price: product.price, qty: quantity, subtotal: product.price * quantity, curated: product.curated };
-    if (product.curated) {
-      Object.assign(line, { retailer: product.retailer, sourceUrl: product.sourceUrl, sourcePrice: product.sourcePrice, sourceCurrency: product.sourceCurrency });
+    try {
+      return createOrderLine(product, item);
+    } catch (error) {
+      if (error instanceof OrderLineError) throw new HttpError(error.status, error.message);
+      throw error;
     }
-    return line;
   });
 
   const subtotal = lines.reduce((s, l) => s + l.subtotal, 0);

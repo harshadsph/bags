@@ -1,5 +1,5 @@
-// Generates social-media images and short videos for Maison Rouge from the live catalogue.
-// Usage: MR_URL=http://localhost:4000 SHOP_LINK=maisonrouge.sg node generate.mjs [asset names…]
+// Generates social-media images and short videos for Mason Rouge from the live catalogue.
+// Usage: MR_URL=http://localhost:4000 SHOP_LINK=https://masonrouge.com node generate.mjs [asset names…]
 import { chromium } from 'playwright';
 import ffmpegPath from 'ffmpeg-static';
 import { spawn } from 'node:child_process';
@@ -126,7 +126,7 @@ const FILL_BG = `window.fillBg = () => document.querySelectorAll('.pf .fg').forE
     img.parentElement.style.background = 'rgb(' + avg.join(',') + ')';
   } catch { /* keep the default fill */ }
 });`;
-const logo = (size) => `<div class="logo" style="font-size:${size}px">MAISON <span>ROUGE</span></div>`;
+const logo = (size) => `<div class="logo" style="font-size:${size}px">MASON <span>ROUGE</span></div>`;
 const stars = (v) => `<span class="stars"><span style="width:${(v / 5) * 100}%">★★★★★</span>★★★★★</span>`;
 const tile = (p, ctx) =>
   `<div class="tile">${photo(hiRes(p.image, 800), '', 14)}<div class="chip"><b>${esc(p.brand)}</b><span class="price">${money(p.price, ctx.currency)}</span></div></div>`;
@@ -492,7 +492,7 @@ function trendCaptions(stories, ctx) {
   const link = SHOP_LINK || '[your shop link]';
   const sections = stories.map((s) => {
     const copy = storyCopy(s);
-    const tags = [hashtag(s.trend.name), hashtag(s.spot.name), '#MaisonRouge', '#LeatherBags', '#SingaporeFashion', '#SGShopping', '#SingaporeStyle', '#OOTDSG'].join(' ');
+    const tags = [hashtag(s.trend.name), hashtag(s.spot.name), '#MasonRouge', '#LeatherBags', '#SingaporeFashion', '#SGShopping', '#SingaporeStyle', '#OOTDSG'].join(' ');
     const list = s.bags.map((p) => `• ${p.brand} ${p.name} — ${money(p.price, ctx.currency)}${p.rating ? ` (${p.rating.toFixed(1)}★, ${p.reviewCount.toLocaleString('en-US')} reviews on ${p.brand}'s store)` : ''}`).join('\n');
     return `### ${copy.eyebrow.split(' · ')[0]}: ${s.trend.name} — out/images/trend-story-${s.id}-1080x1920.jpg
 Scene: ${s.spot.name}${s.bg?.source === 'AI-generated' ? ' (AI-generated background)' : s.bg ? '' : ' (placeholder — see README to generate the AI scene)'}
@@ -606,11 +606,11 @@ async function captureSite(browser, product) {
 }
 
 function captions(ctx, top) {
-  const tags = '#MaisonRouge #LeatherBags #PremiumBags #Handbags #MensBags #SingaporeShopping #LuxuryLeather #CuratedStyle';
+  const tags = '#MasonRouge #LeatherBags #PremiumBags #Handbags #MensBags #SingaporeShopping #LuxuryLeather #CuratedStyle';
   const link = SHOP_LINK || '[your shop link]';
-  return `# Maison Rouge — social captions
+  return `# Mason Rouge — social captions
 
-Copy, paste and adjust. Keep the "reviews on <brand>'s official store" wording whenever you quote ratings: the reviews belong to the brands' customers, not Maison Rouge.
+Copy, paste and adjust. Keep the "reviews on <brand>'s official store" wording whenever you quote ratings: the reviews belong to the brands' customers, not Mason Rouge.
 
 ## Instagram / Facebook feed — collection, women's & men's edit, feed-edits video
 The finest leather bags, curated for you. ${ctx.count} pieces from ${ctx.brands} independent ateliers, all in one place. ✨

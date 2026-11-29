@@ -138,6 +138,13 @@ img { max-width: 100%; }
 .product-zoom-hint { position: absolute; right: 12px; bottom: 12px; padding: 6px 9px; border-radius: 999px; background: rgba(17, 17, 17, .72); color: var(--white); font-size: .72rem; pointer-events: none; transition: opacity .2s; }
 .product-zoom:hover .product-zoom-hint, .product-zoom:focus-within .product-zoom-hint { opacity: 0; }
 .detail-info h1 { font-size: clamp(1.5rem, 3.5vw, 2.2rem); margin: 4px 0 8px; }
+.variant-picker { margin: 18px 0; }
+.variant-picker p { margin: 0 0 10px; }
+.color-swatches { display: flex; flex-wrap: wrap; gap: 10px; }
+.color-swatch { width: 34px; height: 34px; padding: 0; border: 2px solid var(--white); border-radius: 50%; background: var(--swatch-color); box-shadow: 0 0 0 1px var(--line); cursor: pointer; }
+.color-swatch.active { box-shadow: 0 0 0 2px var(--red); }
+.color-swatch.unavailable { opacity: .4; cursor: not-allowed; }
+.color-swatch:focus-visible { outline: 2px solid var(--black); outline-offset: 3px; }
 .specs { list-style: none; padding: 0; margin: 20px 0; border-top: 1px solid var(--line); }
 .specs li { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); text-align: right; }
 .specs span { color: var(--muted); text-align: left; }

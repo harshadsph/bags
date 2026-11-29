@@ -3,11 +3,12 @@ import { load, save } from './db.js';
 import { isAllowed } from './robots.js';
 import { loadSettings } from './pricing.js';
 
-export const USER_AGENT = 'MaisonRougeBot/1.0 (+https://example.com/bot)';
+export const USER_AGENT = 'MasonRougeBot/1.0 (+https://masonrouge.com)';
 const LEATHER = /\b(leather|cuir|pelle|leder|calfskin|lambskin|nappa|suede|saffiano)\b/i;
 const BAG = /\b(bag|handbag|tote|clutch|satchel|backpack|crossbody|messenger|briefcase|wallet|hobo|shoulder|duffle|holdall|pouch|purse|weekender|duffel|portfolio|sac|cabas)(e?s)?\b/i;
 const WOMEN = /\b(women|woman|ladies|lady|female)\b/i;
 const MEN = /\b(men|man|gents|gentlemen|male)\b/i;
+const COLOR_OPTION = /^(?:colou?r)(?:\s*(?:name|way))?$|^shade$/i;
 
 export const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const shortHash = (v) => createHash('sha1').update(String(v)).digest('hex').slice(0, 10);
@@ -159,32 +160,67 @@ function shopifyThumb(src, width = 480) {
 
 export function normaliseShopify(p, collectionUrl, source, currency) {
   const origin = new URL(collectionUrl).origin;
-  const variants = p.variants || [];
-  const variant = variants.find((v) => v.available) || variants[0] || {};
+  const sourceVariants = p.variants || [];
+  const variant = sourceVariants.find((v) => v.available) || sourceVariants[0] || {};
+  const colorOptionIndex = (p.options || []).findIndex((option) => COLOR_OPTION.test(String(option.name || '').trim()));
+  const hasOtherVariantOptions = (p.options || []).some((option, index) => (
+    index !== colorOptionIndex && new Set(option.values || []).size > 1
+  ));
+  const productImages = (p.images || [])
+    .map((image) => ({ id: image.id, src: shopifyThumb(image.src, 900), variantIds: image.variant_ids || [] }))
+    .filter((image) => image.src);
+  const colorVariants = colorOptionIndex < 0 || hasOtherVariantOptions
+    ? []
+    : sourceVariants.map((sourceVariant) => {
+      const color = String(sourceVariant[`option${colorOptionIndex + 1}`] || '').trim();
+      const variantImages = productImages
+        .filter((image) => image.variantIds.some((id) => String(id) === String(sourceVariant.id)))
+        .map((image) => image.src);
+      const featuredImage = shopifyThumb(sourceVariant.featured_image?.src, 900);
+      const images = [...new Set([featuredImage, ...variantImages].filter(Boolean))];
+      return {
+        id: String(sourceVariant.id),
+        color,
+        sourcePrice: Number.isFinite(Number(sourceVariant.price)) ? Number(sourceVariant.price) : null,
+        sourceCurrency: source.currency || currency || 'USD',
+        available: Boolean(sourceVariant.available),
+        image: images[0] || null,
+        images,
+      };
+    }).filter((item) => item.color);
+  const uniqueColorVariants = [...colorVariants.reduce((byColor, item) => {
+    const current = byColor.get(item.color);
+    if (!current || (!current.available && item.available)) byColor.set(item.color, item);
+    return byColor;
+  }, new Map()).values()];
+  const variants = new Set(uniqueColorVariants.map((item) => item.color)).size > 1 ? uniqueColorVariants : [];
+  const defaultVariant = variants.find((item) => item.available) || variants[0];
   const name = String(p.title || '').trim();
   const tags = [].concat(p.tags || []).join(' ').replace(/[_-]/g, ' '); // e.g. "material_leather", "type_sacs"
   const description = stripHtml(p.body_html);
   const haystack = `${name} ${description} ${tags} ${p.product_type} ${collectionUrl.replace(/[_-]/g, ' ')}`;
   const gender = classifyGender(`${name} ${p.product_type} ${tags}`, source.gender || 'unisex');
-  const images = (p.images || []).slice(0, 4).map((i) => shopifyThumb(i.src, 900)).filter(Boolean);
+  const images = productImages.slice(0, 10).map((image) => image.src);
+  const selectedImages = defaultVariant?.images.length ? defaultVariant.images : images;
   return {
     id: `${source.id}-${p.id}`,
     name,
     brand: p.vendor || source.name,
     category: categorise(`${name} ${p.product_type || ''} ${collectionUrl.split('/').pop().replace(/[_-]/g, ' ')}`, gender),
     gender,
-    color: colourFromTitle(name),
+    color: defaultVariant?.color || colourFromTitle(name),
     material: 'Leather',
     description: summarise(description),
-    image: shopifyThumb(p.images?.[0]?.src),
-    images,
+    image: defaultVariant?.image || shopifyThumb(p.images?.[0]?.src) || images[0] || null,
+    images: selectedImages,
+    ...(variants.length ? { variants } : {}),
     retailer: source.name,
     sourceUrl: `${origin}/products/${p.handle}`,
-    sourcePrice: Number.isFinite(Number(variant.price)) ? Number(variant.price) : null,
+    sourcePrice: Number.isFinite(Number(defaultVariant?.sourcePrice ?? variant.price)) ? Number(defaultVariant?.sourcePrice ?? variant.price) : null,
     sourceCurrency: source.currency || currency || 'USD',
     leather: LEATHER.test(haystack),
     bag: BAG.test(haystack),
-    available: variants.some((v) => v.available),
+    available: sourceVariants.some((v) => v.available),
   };
 }
 

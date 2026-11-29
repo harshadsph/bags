@@ -1,18 +1,18 @@
-# Maison Rouge — Premium Leather Bags
+# Mason Rouge — Premium Leather Bags
 
 A lightweight e-commerce SPA for premium leather bags (white / red / black theme).
 
-**Business model — curated resale, no inventory:** the scanner pulls premium leather bags from brands' official online stores into the home-page catalogue, priced in **SGD** with a configurable markup. Shoppers buy through the Maison Rouge cart; each order shows you (in `/admin`) exactly where to buy the item and what it costs at source, so you purchase it from the brand and forward it to the customer.
+**Business model — curated resale, no inventory:** the scanner pulls premium leather bags from brands' official online stores into the home-page catalogue, priced in **SGD** with a configurable markup. Shoppers buy through the Mason Rouge cart; each order shows you (in `/admin`) exactly where to buy the item and what it costs at source, so you purchase it from the brand and forward it to the customer.
 
 - **frontend/** — React 19 + Vite + React Router SPA, mobile-first and responsive.
 - **backend/** — Zero-dependency Node.js API (built-in `http` module only) with JSON-file storage.
 
 ## Features
 - Home page = the full catalogue (curated bags + any of your own stock), filtered by **Women / Men**, **category**, **brand**, search and sort (all reflected in the URL), 24 at a time with "Show more".
-- Product page with real product photos (image gallery), brand, and a "made to order · ships in 7–14 business days" note for curated pieces.
+- Product page with real product photos (image gallery), Shopify colour swatches where the retailer exposes colour variants, variant-specific price and availability, brand, and a "made to order · ships in 7–14 business days" note for curated pieces.
 - **Ratings & reviews** on every product page, collected from the review platforms the brands' own stores use (Judge.me, Stamped, Okendo, schema.org) plus the brand's **Trustpilot** store rating, always labelled with their source. Product cards show `★ 4.8 (101)` and "Top rated" sorts by rating, then review count.
 - Slide-in **shopping cart** (persisted in `localStorage`), checkout and order confirmation.
-- Server-side order validation: prices always come from the server catalogue; curated lines are capped at `maxQtyPerOrder`, own stock is decremented.
+- Server-side order validation: prices and selected colour variants always come from the server catalogue; curated lines are capped at `maxQtyPerOrder`, own stock is decremented.
 - Retailer, source URL and source cost are **never sent to shoppers** — they are stored only on the order for fulfilment.
 - **`/admin`** (token-protected): scan report and a "Rescan retailers" button.
 - **`/admin/orders`** (token-protected): a dedicated order table with status filters, order counts, editable progress status, and expandable customer and fulfilment details.
@@ -87,19 +87,53 @@ sudo journalctl -u maison-rouge -n 100 --no-pager
 
 With Nginx configured to proxy port 80 to `127.0.0.1:4000`, and inbound HTTP enabled in the Lightsail firewall, access an IP-only deployment at `http://<LIGHTSAIL_IP>`. Keep port 4000 closed to public traffic. IP-only access uses unencrypted HTTP: use it for testing, not for admin sign-in or sensitive customer data. Configure a domain and HTTPS before handling real orders.
 
+### Rotate the admin token on Lightsail
+
+Rotate the token immediately if it was exposed or shared. The systemd service reads it from `/etc/maison-rouge.env`.
+
+1. On the Lightsail instance, generate a new token and copy it securely:
+
+   ```bash
+   openssl rand -hex 32
+   ```
+
+2. Edit the service environment file:
+
+   ```bash
+   sudo nano /etc/maison-rouge.env
+   ```
+
+   Replace the existing `ADMIN_TOKEN` value with the new token, using `ADMIN_TOKEN=<new-token>` with no `export`. Do not add a second `ADMIN_TOKEN` line or commit the value to Git.
+
+3. Restart the service so it loads the new value:
+
+   ```bash
+   sudo systemctl restart maison-rouge
+   sudo systemctl status maison-rouge --no-pager
+   ```
+
+4. In the browser on the admin site, clear the token cached for that tab in DevTools Console and reload:
+
+   ```js
+   sessionStorage.removeItem('maison-rouge-admin');
+   location.reload();
+   ```
+
+   Sign in with the new token. Do not use the admin page over IP-only HTTP: the token is sent unencrypted. Configure HTTPS before signing in, and rotate again if you have already used the token over public HTTP.
+
 ## Pricing & settings
 [`backend/data/settings.json`](backend/data/settings.json):
 
 | Key | Default | Meaning |
 |---|---|---|
 | `currency` | `SGD` | Store currency |
-| `markupPercent` | `20` | Added on top of the retailer's price after currency conversion |
+| `markupPercent` | `20` | Markup after currency conversion; capped at 20% |
 | `shipping.flat` / `shipping.freeOver` | `25` / `500` | Shipping fee and free-shipping threshold (store currency) |
 | `curated.maxQtyPerOrder` | `3` | Max units of one curated item per order |
 | `curated.leadTime` | `7–14 business days` | Shown on product, checkout and confirmation pages |
 | `fallbackRates` | USD/GBP/EUR | Used only if live FX rates couldn't be fetched during the scan |
 
-Retail price = `ceil(sourcePrice ÷ FX rate × (1 + markupPercent/100))`. Live rates come from open.er-api.com at scan time and are stored with the scan. Prices are recomputed when the server starts and after every scan, so after editing `settings.json` just restart the server.
+Retail item price = `floor to cents((sourcePrice ÷ FX rate) × (1 + min(markupPercent, 20)/100))`. This keeps the item price at or below 20% above the converted retailer price. Shipping is calculated separately at checkout. Live rates come from open.er-api.com at scan time and are stored with the scan. Prices are recomputed when the server starts and after every scan, so after editing `settings.json` just restart the server.
 
 The catalogue is curated-only: `backend/data/products.json` holds the category list and an empty `products` array. If you ever hold your own stock, add items there (they are stock-tracked and decremented on order).
 
@@ -111,7 +145,7 @@ The catalogue is curated-only: `backend/data/products.json` holds the category l
 | GET | `/api/brands` | |
 | GET | `/api/products?category=&gender=&brand=&q=&sort=` | sort: `featured`, `price-asc`, `price-desc`, `rating` |
 | GET | `/api/products/:id` | includes `reviews: { platform, summary:{rating,count}, items[], store }` |
-| POST | `/api/orders` | `{ items:[{id,qty}], customer:{name,email,address} }` |
+| POST | `/api/orders` | `{ items:[{id,variantId?,qty}], customer:{name,email,address} }` (`variantId` is required for products with color variants) |
 | GET | `/api/admin/orders` | admin* |
 | PATCH | `/api/admin/orders/:id` | admin*, `{ status }` |
 | GET | `/api/admin/scan` | admin*, last product and review scan reports |
@@ -129,6 +163,10 @@ Configure retailer pages in [`backend/data/sources.json`](backend/data/sources.j
 Two source types are supported:
 - **`shopify`** — reads the store's public `/collections/<handle>/products.json` feed (currency auto-detected from `/meta.json`, sold-out items skipped, thumbnails requested at 480px). Most independent premium leather brands run on Shopify, so this is the most reliable option.
 - **`jsonld`** (default) — reads the **schema.org `Product` JSON-LD** embedded in a listing page (handles `@graph`, `ItemList`, `ProductGroup`).
+
+For Shopify products with an explicit colour option, the scanner retains each colour's variant ID, price, availability and variant-specific images. Shoppers select a colour on the product page; the cart keeps each colour as a separate line, and checkout revalidates the selected variant and price. Products with additional selectable options (such as both colour and size) do not show a colour-only picker, since the other option would also need a selection. JSON-LD products keep their existing behaviour unless the retailer publishes them as separate product listings.
+
+After deploying this support, rescan retailers from `/admin` (or run `npm run scan`) to refresh cached products; existing scan data does not yet include variant details.
 
 For every source the scanner checks `robots.txt` first, waits 2 s between requests, identifies itself with a bot User-Agent, keeps only in-stock items with an image that look like **leather bags**, classifies them as women / men / unisex and into a category (handbags, totes, crossbody, clutches, backpacks, briefcases, travel, wallets), caps each source at `maxItems` (default 12) and interleaves brands so no single store dominates. Results are stored in `data/external.json`.
 
@@ -180,7 +218,7 @@ Sources left out on purpose: Google News, Reddit and DuckDuckGo (their robots.tx
 
 Mansur Gavriel, DeMellier and Polène publish no product reviews; Bennett Winch only has its Trustpilot store rating. Up to 5 recent reviews per bag are stored in `data/reviews.json` together with the average and total count; robots.txt is respected and requests are spaced 1 s apart. Store-wide scores (e.g. Trustpilot in product JSON-LD) are never shown as a product rating.
 
-> ⚠️ Reviews are written by customers of the **brand's** store, not of Maison Rouge. The product page always says so and names the platform; keep it that way (presenting them as your own reviews would mislead consumers under Singapore's CPFTA). Review text is the reviewers'/platforms' content — check each platform's terms or ask the brand before going live.
+> ⚠️ Reviews are written by customers of the **brand's** store, not of Mason Rouge. The product page always says so and names the platform; keep it that way (presenting them as your own reviews would mislead consumers under Singapore's CPFTA). Review text is the reviewers'/platforms' content — check each platform's terms or ask the brand before going live.
 
 ## Social media kit
 `marketing/` renders ready-to-post images and short videos from the **live catalogue** (real product photos, prices, ratings and screenshots of the site) using headless Chromium + ffmpeg:
@@ -188,7 +226,7 @@ Mansur Gavriel, DeMellier and Polène publish no product reviews; Bennett Winch 
 ```bash
 npm --prefix marketing install        # once: Playwright + ffmpeg-static
 npx --prefix marketing playwright install chromium
-MR_URL=http://localhost:4000 SHOP_LINK=maisonrouge.sg npm run marketing   # server must be running
+MR_URL=http://localhost:4000 SHOP_LINK=https://masonrouge.com npm run marketing   # server must be running
 ```
 
 Output in `marketing/out/` (regenerate after every scan so prices and ratings stay current):

@@ -2,10 +2,12 @@ import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 
 const CartContext = createContext(null);
 const STORAGE_KEY = 'maison-rouge-cart-v2'; // v2: prices in SGD
+const itemKey = (item) => JSON.stringify([item.id, item.variantId ?? null]);
 
 function loadCart() {
   try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+    return saved.map((item) => ({ ...item, cartKey: itemKey(item) }));
   } catch {
     return [];
   }
@@ -20,18 +22,19 @@ export function CartProvider({ children }) {
   const value = useMemo(() => {
     const add = (product, qty = 1) => {
       setItems((prev) => {
-        const existing = prev.find((i) => i.id === product.id);
+        const cartKey = itemKey(product);
+        const existing = prev.find((i) => i.cartKey === cartKey);
         if (existing) {
-          return prev.map((i) => (i.id === product.id ? { ...i, qty: Math.min(i.qty + qty, product.stock) } : i));
+          return prev.map((i) => (i.cartKey === cartKey ? { ...i, qty: Math.min(i.qty + qty, product.stock) } : i));
         }
-        const { id, name, brand, price, currency, colorHex, category, stock, image, curated } = product;
-        return [...prev, { id, name, brand, price, currency, colorHex, category, stock, image, curated, qty: Math.min(qty, stock) }];
+        const { id, name, brand, price, currency, colorHex, color, category, stock, image, curated, variantId } = product;
+        return [...prev, { id, name, brand, price, currency, colorHex, color, category, stock, image, curated, variantId, cartKey, qty: Math.min(qty, stock) }];
       });
       setOpen(true);
     };
-    const update = (id, qty) =>
-      setItems((prev) => (qty <= 0 ? prev.filter((i) => i.id !== id) : prev.map((i) => (i.id === id ? { ...i, qty: Math.min(qty, i.stock) } : i))));
-    const remove = (id) => setItems((prev) => prev.filter((i) => i.id !== id));
+    const update = (cartKey, qty) =>
+      setItems((prev) => (qty <= 0 ? prev.filter((i) => i.cartKey !== cartKey) : prev.map((i) => (i.cartKey === cartKey ? { ...i, qty: Math.min(qty, i.stock) } : i))));
+    const remove = (cartKey) => setItems((prev) => prev.filter((i) => i.cartKey !== cartKey));
     const clear = () => setItems([]);
     const count = items.reduce((s, i) => s + i.qty, 0);
     const subtotal = items.reduce((s, i) => s + i.qty * i.price, 0);

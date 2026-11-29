@@ -29,7 +29,7 @@ export default function Checkout() {
     setSubmitting(true);
     setError('');
     try {
-      const order = await api.placeOrder({ items: items.map(({ id, qty }) => ({ id, qty })), customer: form });
+      const order = await api.placeOrder({ items: items.map(({ id, variantId, qty }) => ({ id, variantId, qty })), customer: form });
       clear();
       navigate(`/order/${order.id}`, { state: order });
     } catch (err) {
@@ -77,9 +77,9 @@ export default function Checkout() {
       <aside className="summary">
         <h2>Order summary</h2>
         {items.map((i) => (
-          <div className="row" key={i.id}>
+          <div className="row" key={i.cartKey}>
             <span>
-              {i.name} × {i.qty}
+              {i.name}{i.color ? ` · ${i.color}` : ''} × {i.qty}
             </span>
             <span>{money(i.price * i.qty, currency)}</span>
           </div>

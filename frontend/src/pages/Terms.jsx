@@ -12,7 +12,7 @@ export default function Terms() {
       <section>
         <h2>Our curation service</h2>
         <p>
-          Maison Rouge curates premium products from independent brand and retailer websites. When a product is
+          Mason Rouge curates premium products from independent brand and retailer websites. When a product is
           marked as curated, we source it from the brand&apos;s or retailer&apos;s official website on your behalf and
           arrange delivery to you.
         </p>
@@ -30,7 +30,7 @@ export default function Terms() {
       <section>
         <h2>Brand relationship and authenticity</h2>
         <p>
-          Maison Rouge is an independent curation service and is not affiliated with, endorsed by, or an official
+          Mason Rouge is an independent curation service and is not affiliated with, endorsed by, or an official
           reseller of the brands shown on this site unless expressly stated. We aim to purchase curated products
           through official brand or retailer websites. Product availability, specifications, warranties, returns,
           and other policies may be governed by the original seller&apos;s terms.

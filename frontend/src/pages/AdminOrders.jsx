@@ -48,9 +48,10 @@ function OrderDetails({ order }) {
                 </thead>
                 <tbody>
                   {order.lines.map((line) => (
-                    <tr key={line.id}>
+                    <tr key={`${line.id}:${line.variantId || ''}`}>
                       <td>
                         <strong>{line.name}</strong>
+                        {line.color && <span className="muted admin-product-brand">Colour: {line.color}</span>}
                         {line.brand && <span className="muted admin-product-brand">{line.brand}</span>}
                       </td>
                       <td>{line.qty}</td>

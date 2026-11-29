@@ -1,5 +1,5 @@
 {
-  "name": "maison-rouge-marketing",
+  "name": "mason-rouge-marketing",
   "description": "Social media images and videos generated from the live catalogue",
   "scripts": {
     "generate": "node generate.mjs",

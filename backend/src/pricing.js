@@ -1,8 +1,10 @@
 import { load } from './db.js';
 
+const MAX_MARKUP_PERCENT = 20;
+
 export const DEFAULT_SETTINGS = {
   currency: 'SGD',
-  markupPercent: 20,
+  markupPercent: MAX_MARKUP_PERCENT,
   shipping: { flat: 25, freeOver: 500 },
   curated: { maxQtyPerOrder: 3, leadTime: '7–14 business days' },
   // Used only if the live exchange-rate lookup fails during a scan. Base = currency above.
@@ -11,15 +13,17 @@ export const DEFAULT_SETTINGS = {
 
 export async function loadSettings() {
   const s = await load('settings', {});
+  const markupPercent = Math.min(s.markupPercent ?? DEFAULT_SETTINGS.markupPercent, MAX_MARKUP_PERCENT);
   return {
     ...DEFAULT_SETTINGS,
     ...s,
+    markupPercent,
     shipping: { ...DEFAULT_SETTINGS.shipping, ...s.shipping },
     curated: { ...DEFAULT_SETTINGS.curated, ...s.curated },
   };
 }
 
-// Converts a retailer price into the store currency and applies the markup, rounded up to a whole unit.
+// Converts the retailer price, caps markup at 20%, then rounds down to cents.
 export function retailPrice(sourcePrice, sourceCurrency, settings, rates) {
   if (!(sourcePrice > 0)) return null;
   let rate = 1;
@@ -28,7 +32,9 @@ export function retailPrice(sourcePrice, sourceCurrency, settings, rates) {
     rate = live ?? settings.fallbackRates?.[sourceCurrency];
     if (!rate) return null;
   }
-  return Math.ceil((sourcePrice / rate) * (1 + settings.markupPercent / 100));
+  const markupPercent = Math.min(settings.markupPercent, MAX_MARKUP_PERCENT);
+  const markedUpPrice = (sourcePrice / rate) * (1 + markupPercent / 100);
+  return Math.floor(markedUpPrice * 100) / 100;
 }
 
 export function shippingFor(subtotal, settings) {

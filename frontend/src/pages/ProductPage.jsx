@@ -6,11 +6,31 @@ import { useSettings } from '../context/SettingsContext.jsx';
 import ProductImage from '../components/ProductImage.jsx';
 import Reviews from '../components/Reviews.jsx';
 
+const COLOR_SWATCHES = [
+  [/\b(black|noir)\b/i, '#252525'],
+  [/\b(white|ivory|cream|ecru)\b/i, '#f2eee4'],
+  [/\b(brown|chocolate|cognac|tan|camel|caramel|chestnut|espresso)\b/i, '#805334'],
+  [/\b(red|burgundy|bordeaux|oxblood|wine|rouge)\b/i, '#8c2635'],
+  [/\b(blue|navy|azure)\b/i, '#34516f'],
+  [/\b(green|olive|forest|sage)\b/i, '#59664b'],
+  [/\b(pink|rose)\b/i, '#d58b98'],
+  [/\b(grey|gray|silver|stone)\b/i, '#999b9b'],
+  [/\b(beige|sand|sable|taupe)\b/i, '#c2b49b'],
+  [/\b(orange|rust)\b/i, '#bd6634'],
+  [/\b(yellow|gold)\b/i, '#c3a34f'],
+  [/\b(purple|aubergine)\b/i, '#68466e'],
+];
+
+function swatchColor(color) {
+  return COLOR_SWATCHES.find(([pattern]) => pattern.test(color))?.[1] || '#aaa49a';
+}
+
 export default function ProductPage() {
   const { id } = useParams();
   const { add } = useCart();
   const { curatedLeadTime } = useSettings();
   const [product, setProduct] = useState(null);
+  const [selectedVariantId, setSelectedVariantId] = useState('');
   const [active, setActive] = useState(0);
   const [qty, setQty] = useState(1);
   const [error, setError] = useState('');
@@ -20,20 +40,44 @@ export default function ProductPage() {
     setError('');
     setActive(0);
     setQty(1);
-    api.product(id).then(setProduct).catch((e) => setError(e.message));
+    setSelectedVariantId('');
+    api.product(id)
+      .then((loaded) => {
+        setProduct(loaded);
+        setSelectedVariantId(loaded.variants?.find((variant) => variant.available)?.id || loaded.variants?.[0]?.id || '');
+      })
+      .catch((e) => setError(e.message));
   }, [id]);
 
   if (error) return <p className="error">{error}</p>;
   if (!product) return <p className="empty">Loading…</p>;
 
-  const images = product.images?.length ? product.images : [product.image].filter(Boolean);
+  const selectedVariant = product.variants?.find((variant) => variant.id === selectedVariantId);
+  const stock = selectedVariant?.stock ?? product.stock;
+  const price = selectedVariant?.price ?? product.price;
+  const color = selectedVariant?.color ?? product.color;
+  const images = selectedVariant?.images?.length
+    ? selectedVariant.images
+    : product.images?.length ? product.images : [product.image].filter(Boolean);
   const specs = [
     ['Brand', product.brand],
-    ['Colour', product.color],
+    ['Colour', color],
     ['Material', product.material],
     ['Rating', product.rating && `★ ${product.rating} (${(product.reviewCount ?? 0).toLocaleString()} reviews)`],
-    ['Availability', product.curated ? `Made to order · ships in ${curatedLeadTime}` : product.stock > 0 ? `${product.stock} in stock` : 'Sold out'],
+    ['Availability', selectedVariant
+      ? selectedVariant.available ? `Made to order · ships in ${curatedLeadTime}` : 'Sold out'
+      : product.curated ? `Made to order · ships in ${curatedLeadTime}` : stock > 0 ? `${stock} in stock` : 'Sold out'],
   ].filter(([, v]) => v);
+  const cartProduct = selectedVariant ? {
+    ...product,
+    variantId: selectedVariant.id,
+    color: selectedVariant.color,
+    colorHex: swatchColor(selectedVariant.color),
+    price: selectedVariant.price,
+    stock: selectedVariant.stock,
+    image: selectedVariant.image || images[0] || product.image,
+  } : product;
+  const imageProduct = selectedVariant ? { ...product, colorHex: swatchColor(selectedVariant.color) } : product;
 
   return (
     <div className="detail">
@@ -43,13 +87,13 @@ export default function ProductPage() {
       <div className="detail-grid">
         <div>
           <div className="detail-media">
-            <ProductImage key={images[active]} product={product} src={images[active]} zoomable />
+            <ProductImage key={images[active]} product={imageProduct} src={images[active]} zoomable />
           </div>
           {images.length > 1 && (
             <div className="gallery">
               {images.map((src, i) => (
                 <button key={src} className={i === active ? 'active' : ''} onClick={() => setActive(i)} aria-label={`Show image ${i + 1}`}>
-                  <ProductImage product={product} src={src} />
+                  <ProductImage product={imageProduct} src={src} />
                 </button>
               ))}
             </div>
@@ -60,12 +104,36 @@ export default function ProductPage() {
             {product.category} · {product.gender}
           </p>
           <h1>{product.name}</h1>
-          <p className="price big">{money(product.price, product.currency)}</p>
+          <p className="price big">{money(price, product.currency)}</p>
           {product.description && <p>{product.description}</p>}
           {product.curated && (
             <p className="note">
               Curated piece — 100% authentic, ordered for you from {product.brand}'s official store and delivered within {curatedLeadTime}.
             </p>
+          )}
+          {product.variants?.length > 1 && (
+            <div className="variant-picker">
+              <p><strong>Colour:</strong> {color || 'Select a colour'}</p>
+              <div className="color-swatches" role="group" aria-label="Available colours">
+                {product.variants.map((variant) => (
+                  <button
+                    key={variant.id}
+                    type="button"
+                    className={`color-swatch${variant.id === selectedVariantId ? ' active' : ''}${variant.available ? '' : ' unavailable'}`}
+                    style={{ '--swatch-color': swatchColor(variant.color) }}
+                    onClick={() => {
+                      setSelectedVariantId(variant.id);
+                      setActive(0);
+                      setQty(1);
+                    }}
+                    disabled={!variant.available}
+                    aria-label={`${variant.color}${variant.available ? '' : ', sold out'}`}
+                    aria-pressed={variant.id === selectedVariantId}
+                    title={`${variant.color}${variant.available ? '' : ' — sold out'}`}
+                  />
+                ))}
+              </div>
+            </div>
           )}
           <ul className="specs">
             {specs.map(([label, value]) => (
@@ -79,9 +147,9 @@ export default function ProductPage() {
             <div className="qty">
               <button onClick={() => setQty((q) => Math.max(1, q - 1))} aria-label="Decrease quantity">−</button>
               <span>{qty}</span>
-              <button onClick={() => setQty((q) => Math.min(product.stock, q + 1))} aria-label="Increase quantity">+</button>
+              <button onClick={() => setQty((q) => Math.min(stock, q + 1))} disabled={qty >= stock} aria-label="Increase quantity">+</button>
             </div>
-            <button className="btn" disabled={product.stock <= 0} onClick={() => add(product, qty)}>
+            <button className="btn" disabled={stock <= 0} onClick={() => add(cartProduct, qty)}>
               Add to cart
             </button>
           </div>

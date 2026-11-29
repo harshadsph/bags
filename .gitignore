@@ -3,4 +3,5 @@ node_modules/
 *.log
 dist/
 .DS_Store
-.pem
+*.pem
+*.key

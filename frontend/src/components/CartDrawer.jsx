@@ -32,23 +32,24 @@ export default function CartDrawer() {
           <>
             <ul className="cart-list">
               {items.map((item) => (
-                <li key={item.id} className="cart-item">
+                <li key={item.cartKey} className="cart-item">
                   <div className="thumb">
                     <ProductImage product={item} />
                   </div>
                   <div className="cart-info">
                     {item.brand && <span className="brand">{item.brand}</span>}
                     <strong>{item.name}</strong>
+                    {item.color && <span className="muted small">Colour: {item.color}</span>}
                     <span className="muted small">{money(item.price, item.currency)}</span>
                     <div className="qty">
-                      <button onClick={() => update(item.id, item.qty - 1)} aria-label="Decrease quantity">−</button>
+                      <button onClick={() => update(item.cartKey, item.qty - 1)} aria-label="Decrease quantity">−</button>
                       <span>{item.qty}</span>
-                      <button onClick={() => update(item.id, item.qty + 1)} disabled={item.qty >= item.stock} aria-label="Increase quantity">
+                      <button onClick={() => update(item.cartKey, item.qty + 1)} disabled={item.qty >= item.stock} aria-label="Increase quantity">
                         +
                       </button>
                     </div>
                   </div>
-                  <button className="link-btn" onClick={() => remove(item.id)}>
+                  <button className="link-btn" onClick={() => remove(item.cartKey)}>
                     Remove
                   </button>
                 </li>

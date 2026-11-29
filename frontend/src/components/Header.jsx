@@ -11,7 +11,7 @@ export default function Header() {
       <div className="promo">Free shipping on orders over {money(shipping.freeOver, currency)} · Authentic, sourced from official brand stores</div>
       <div className="container header-inner">
         <Link to="/" className="logo">
-          MAISON <span>ROUGE</span>
+          MASON <span>ROUGE</span>
         </Link>
         <button className="cart-btn" onClick={() => setOpen(true)} aria-label={`Open cart, ${count} items`}>
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">

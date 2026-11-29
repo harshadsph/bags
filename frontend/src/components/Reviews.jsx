@@ -59,7 +59,7 @@ export default function Reviews({ product }) {
       {(summary || store) && (
         <p className="muted small review-disclaimer">
           Reviews are from customers of {product.brand}'s official store{platform ? `, collected via ${platform}` : ''}
-          {store ? ` and ${store.platform}` : ''}. They are not reviews of Maison Rouge.
+          {store ? ` and ${store.platform}` : ''}. They are not reviews of Mason Rouge.
         </p>
       )}
     </section>
