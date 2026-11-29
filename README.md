@@ -23,7 +23,6 @@ Requires Node.js 20+.
 ```bash
 npm run install:all      # installs frontend deps (backend has none)
 
-# 314402589bfa7fe86a6b121e43160568eecd17ca907594a980a768ff892d3801
 export ADMIN_TOKEN="$(openssl rand -hex 32)"
 echo "$ADMIN_TOKEN"
 npm run dev:api          # API on http://localhost:4000
