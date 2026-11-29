@@ -161,6 +161,7 @@ img { max-width: 100%; }
 
 /* Admin */
 .admin { padding: 24px 0; display: grid; gap: 20px; }
+.admin-actions { display: flex; align-items: center; gap: 14px; }
 .admin-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: grid; gap: 10px; }
 .admin-card header { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; }
 .admin-lines { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
@@ -175,6 +176,25 @@ img { max-width: 100%; }
 .admin-product-brand { display: block; margin-top: 3px; }
 .fulfillment .btn { padding: 7px 10px; font-size: .78rem; white-space: nowrap; }
 .table-wrap { overflow-x: auto; }
+.order-status-tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+.order-status-tabs button { display: inline-flex; align-items: center; gap: 8px; flex: none; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--white); color: var(--muted); cursor: pointer; font-weight: 600; }
+.order-status-tabs button.active { border-color: var(--black); background: var(--black); color: var(--white); }
+.order-status-tabs button span { min-width: 20px; padding: 2px 6px; border-radius: 999px; background: var(--grey); color: var(--black); font-size: .75rem; text-align: center; }
+.admin-orders-wrap { border: 1px solid var(--line); border-radius: var(--radius); }
+.admin-orders-table { min-width: 840px; }
+.admin-orders-table td, .admin-orders-table th { padding: 12px; }
+.admin-orders-table tbody tr:not(.order-detail-row):hover { background: #fafafa; }
+.admin-orders-table .order-status-select { min-width: 122px; font-size: .82rem; font-weight: 600; }
+.order-status-select.status-new { color: #8a4b08; background: #fff4e5; }
+.order-status-select.status-sourcing { color: #2456a6; background: #edf3ff; }
+.order-status-select.status-shipped { color: #5b3a8a; background: #f3edff; }
+.order-status-select.status-delivered { color: #1a7f37; background: #eaf6ed; }
+.order-status-select.status-cancelled { color: var(--red-dark); background: #fdecee; }
+.order-detail-row td { padding: 0 12px 14px; background: #fafafa; }
+.order-details { display: grid; gap: 20px; padding: 14px; border: 1px solid var(--line); border-radius: 8px; background: var(--white); }
+.order-details h3 { margin: 0 0 8px; font-size: 1rem; }
+.order-details p { margin: 4px 0; }
+.order-details .fulfillment { margin-top: 4px; }
 .trends h3 { margin: 8px 0 0; font-size: 1rem; }
 .trend-score { display: flex; align-items: center; gap: 6px; min-width: 110px; }
 .trend-score .bar { flex: 1; height: 6px; background: var(--grey); border-radius: 3px; overflow: hidden; }

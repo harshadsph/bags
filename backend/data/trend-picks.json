@@ -1,22 +1,34 @@
 {
-  "generatedAt": "2026-11-28T14:43:46.358Z",
+  "generatedAt": "2026-11-29T09:21:15.480Z",
   "activeTrends": [
+    "Mini & micro bags",
     "Suede",
-    "Clutches & pouches",
-    "Mini & micro bags"
+    "Clutches and Under-the-Arm Pouches"
   ],
   "tags": {
     "mansur-gavriel-15558839402569": [
       "Suede"
     ],
+    "polene-9884876112205": [
+      "Mini & micro bags"
+    ],
     "mansur-gavriel-15558772293705": [
       "Suede"
+    ],
+    "polene-9884884336973": [
+      "Mini & micro bags"
     ],
     "portland-leather-4473414844498": [
       "Mini & micro bags"
     ],
+    "polene-9884927820109": [
+      "Mini & micro bags"
+    ],
     "mansur-gavriel-15347398344777": [
       "Suede"
+    ],
+    "polene-9884917236045": [
+      "Mini & micro bags"
     ],
     "cuyana-8931203645755": [
       "Mini & micro bags"
@@ -25,23 +37,50 @@
       "Suede"
     ],
     "mansur-gavriel-4438607331401": [
-      "Clutches & pouches",
+      "Mini & micro bags",
+      "Clutches and Under-the-Arm Pouches"
+    ],
+    "polene-6944316489839": [
       "Mini & micro bags"
     ],
     "bennett-winch-8103699120379": [
       "Suede"
     ],
-    "cuyana-15219772719470": [
+    "polene-9709646610765": [
+      "Mini & micro bags"
+    ],
+    "cuyana-15219772588398": [
+      "Mini & micro bags"
+    ],
+    "polene-6944316555375": [
+      "Mini & micro bags"
+    ],
+    "polene-6944316457071": [
       "Mini & micro bags"
     ],
     "mansur-gavriel-6703408087113": [
-      "Clutches & pouches"
+      "Clutches and Under-the-Arm Pouches"
+    ],
+    "cuyana-14739910394222": [
+      "Mini & micro bags"
     ],
     "bennett-winch-15843369124214": [
       "Suede"
     ],
     "mansur-gavriel-15398003572809": [
-      "Clutches & pouches"
+      "Clutches and Under-the-Arm Pouches"
+    ],
+    "portland-leather-6937831669842": [
+      "Clutches and Under-the-Arm Pouches"
+    ],
+    "portland-leather-7700189118546": [
+      "Clutches and Under-the-Arm Pouches"
+    ],
+    "portland-leather-4697461227602": [
+      "Mini & micro bags"
+    ],
+    "cuyana-15219773276526": [
+      "Mini & micro bags"
     ],
     "bennett-winch-15843380658550": [
       "Suede"
@@ -61,38 +100,170 @@
     "mansur-gavriel-15469713326153": [
       "Suede"
     ],
-    "portland-leather-6937831669842": [
-      "Clutches & pouches"
-    ],
-    "portland-leather-7661161840722": [
-      "Clutches & pouches"
-    ],
-    "portland-leather-7700189118546": [
-      "Clutches & pouches"
-    ],
-    "portland-leather-7701370863698": [
-      "Clutches & pouches"
-    ],
     "saddleback-15932590227742": [
-      "Clutches & pouches"
+      "Clutches and Under-the-Arm Pouches"
     ],
-    "cuyana-15219773276526": [
-      "Mini & micro bags"
+    "cuyana-15219775013230": [
+      "Mini & micro bags",
+      "Clutches and Under-the-Arm Pouches"
     ],
-    "polene-10947385295181": [
-      "Mini & micro bags"
-    ],
-    "polene-10947763831117": [
-      "Mini & micro bags"
-    ],
-    "polene-10947731226957": [
-      "Mini & micro bags"
-    ],
-    "polene-10947920331085": [
-      "Mini & micro bags"
+    "cuyana-15219774947694": [
+      "Clutches and Under-the-Arm Pouches"
     ]
   },
   "items": [
+    {
+      "id": "portland-leather-6937831669842",
+      "name": "Utility Bag",
+      "brand": "Portland Leather",
+      "category": "clutches",
+      "gender": "women",
+      "color": null,
+      "material": "Leather",
+      "description": "Beat that bottom-of-the-tote clutter with our versatile Utility Bag Modeled after our traditional Makeup Bags, adjusted for a more all-purpose shape Top-zip closure Spacious interior makes staying organized a breeze",
+      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-nutmeg-PLG-WO-1.jpg?v=1774632247&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-nutmeg-PLG-WO-1.jpg?v=1774632247&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-chili-red-UTL-CRD-BAG-wo-1-PDP_Product__Image.jpg?v=1790097761&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-taupe-portland-leather-wo-1.jpg?v=1778873336&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-deep-water-PLG-WO-1.jpg?v=1774632247&width=900"
+      ],
+      "retailer": "Portland Leather Goods",
+      "sourceUrl": "https://www.portlandleathergoods.com/products/utility-bag",
+      "sourcePrice": 40,
+      "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Mini & micro bags",
+        "Clutches and Under-the-Arm Pouches"
+      ]
+    },
+    {
+      "id": "portland-leather-7700189118546",
+      "name": "Clover Pouch",
+      "brand": "Portland Leather",
+      "category": "clutches",
+      "gender": "women",
+      "color": null,
+      "material": "Leather",
+      "description": "Your lucky little catch-all Full zipper closure with a leather pull tab Finished with a fire branded tree logo tab Available in 2 sizes",
+      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-coldbrew-PCH-CDB-CVS-wo-1-PDP_Product__Image.jpg?v=1795217979&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-coldbrew-PCH-CDB-CVS-wo-1-PDP_Product__Image.jpg?v=1795217979&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-moon-rock-PCH-MRK-CVS-wo-1-PDP_Product__Image.jpg?v=1795217365&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-nutmeg-PCH-NUT-CVS-wo-1-PDP_Product__Image.jpg?v=1795217799&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-safira-PCH-SAF-CVS-wo-1-PDP_Product__Image.jpg?v=1795217379&width=900"
+      ],
+      "retailer": "Portland Leather Goods",
+      "sourceUrl": "https://www.portlandleathergoods.com/products/clover-pouch",
+      "sourcePrice": 42,
+      "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Mini & micro bags",
+        "Clutches and Under-the-Arm Pouches"
+      ]
+    },
+    {
+      "id": "portland-leather-7476407763026",
+      "name": "Small Leather Crossbody Strap",
+      "brand": "Portland Leather",
+      "category": "crossbody",
+      "gender": "women",
+      "color": null,
+      "material": "Leather",
+      "description": "Take your bag to the next level by adding a Crossbody strap Adjustable length Secure buckle fastener Petite swivel lobster clasps Compatible replacement for most crossbody bags *Discount codes cannot be applied to this product.",
+      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/crossbody-strap-16mm-nutmeg-PLG-WO-02.jpg?v=1776267828&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/crossbody-strap-16mm-nutmeg-PLG-WO-02.jpg?v=1776267828&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/crossbody-strap-16mm-plum-PLG-WO-02.jpg?v=1776267828&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/crossbody-strap-16mm-coldbrew-PLG-WO-02.jpg?v=1776267828&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/crossbody-strap-16mm-night-owl-PLG-WO-02.jpg?v=1776267828&width=900"
+      ],
+      "retailer": "Portland Leather Goods",
+      "sourceUrl": "https://www.portlandleathergoods.com/products/small-leather-crossbody-strap",
+      "sourcePrice": 34,
+      "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Mini & micro bags"
+      ]
+    },
+    {
+      "id": "portland-leather-4697461227602",
+      "name": "Mini Crossbody Mystery Box",
+      "brand": "Portland Leather",
+      "category": "crossbody",
+      "gender": "women",
+      "color": null,
+      "material": "Leather",
+      "description": "Whether you are buying your first Mini or adding to your stash, this is by far the funnest way to buy leather goods. MINI CROSSBODY TOTES COULD BE ANY COLOR (PICTURED OR NOT) CLASSIC OR ZIPPERED – look inside to find out! You may very well get hooked on the thrill – you’ve been warned… This just in: Mini Mystery Box multiples! You asked and we found a solution - no more repeat colors. When you order a 2 Tote + 6 Item or 3 Tote + 8 Item bundle, we will ensure that each tote is distinct. The best part? While a 2-tote Mystery Box increases your chances of receiving a “Unicorn” bag, the purchase…",
+      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/ListingGraphics_MysteryBoxCovers-August2026-Mini_MZ.jpg?v=1788456258&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/ListingGraphics_MysteryBoxCovers-August2026-Mini_MZ.jpg?v=1788456258&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/products/mini-crossbody-mystery-box-portland-leather-2.jpg?v=1773939479&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/products/mystery-box-3-mini-crossbody-tote-_8-5.jpg?v=1773939479&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/products/mystery-box-1-mini-crossbody-tote-_4-portland-leather-2.jpg?v=1773939479&width=900"
+      ],
+      "retailer": "Portland Leather Goods",
+      "sourceUrl": "https://www.portlandleathergoods.com/products/mini-crossbody-tote-mystery-box",
+      "sourcePrice": 154,
+      "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Mini & micro bags"
+      ]
+    },
+    {
+      "id": "mansur-gavriel-15558795657289",
+      "name": "Drawstring Pouchette - Crinkled Gold",
+      "brand": "Mansur Gavriel",
+      "category": "handbags",
+      "gender": "women",
+      "color": "Crinkled Gold",
+      "material": "Leather",
+      "description": "Crafted from premium Italian metallic lambskin, our new compact pouch is designed to hold your essentials with ease. Perfect from day to evening and available in six elevated shades.",
+      "image": "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_DrawstringPouchette__Gold_WP26H198CI_Detail1.jpg?v=1793722226&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_DrawstringPouchette__Gold_WP26H198CI_Detail1.jpg?v=1793722226&width=900",
+        "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_DrawstringPouchette__Gold_WP26H198CI_Detail2.jpg?v=1793722226&width=900",
+        "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_DrawstringPouchette__Gold_WP26H198CI_Detail3.jpg?v=1793722226&width=900",
+        "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_DrawstringPouchette__Gold_WP26H198CI_Detail4.jpg?v=1793722226&width=900"
+      ],
+      "retailer": "Mansur Gavriel",
+      "sourceUrl": "https://www.mansurgavriel.com/products/drawstring-pouchette-gold",
+      "sourcePrice": 645,
+      "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Mini & micro bags"
+      ]
+    },
+    {
+      "id": "cuyana-15219773276526",
+      "name": "Pom-Pom Mini Charm",
+      "brand": "Cuyana",
+      "category": "handbags",
+      "gender": "women",
+      "color": null,
+      "material": "Leather",
+      "description": "A playful accessory for your accessories so you can personalize your favorite pieces. Designed with smaller bags in mind.",
+      "image": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_PomPomMiniCharm_Black_10733.jpg?v=1793403893&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_PomPomMiniCharm_Black_10733.jpg?v=1793403893&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_PomPomMiniCharm_Black_10733.jpg?v=1793403894&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_PomPomMiniCharm_Black_10736.jpg?v=1793403894&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_PomPomMiniCharm_Black_10768.jpg?v=1793403894&width=900"
+      ],
+      "retailer": "Cuyana",
+      "sourceUrl": "https://www.cuyana.com/products/pom-pom-mini-charm",
+      "sourcePrice": 105,
+      "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Mini & micro bags"
+      ]
+    },
     {
       "id": "bennett-winch-15843380658550",
       "name": "Suede S.C Holdall - Marine Blue",
@@ -244,107 +415,6 @@
       ]
     },
     {
-      "id": "portland-leather-6937831669842",
-      "name": "Utility Bag",
-      "brand": "Portland Leather",
-      "category": "clutches",
-      "gender": "women",
-      "color": null,
-      "material": "Leather",
-      "description": "Beat that bottom-of-the-tote clutter with our versatile Utility Bag Modeled after our traditional Makeup Bags, adjusted for a more all-purpose shape Top-zip closure Spacious interior makes staying organized a breeze",
-      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-nutmeg-PLG-WO-1.jpg?v=1774632247&width=480",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-nutmeg-PLG-WO-1.jpg?v=1774632247&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-chili-red-UTL-CRD-BAG-wo-1-PDP_Product__Image.jpg?v=1790097761&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-taupe-portland-leather-wo-1.jpg?v=1778873336&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-deep-water-PLG-WO-1.jpg?v=1774632247&width=900"
-      ],
-      "retailer": "Portland Leather Goods",
-      "sourceUrl": "https://www.portlandleathergoods.com/products/utility-bag",
-      "sourcePrice": 40,
-      "sourceCurrency": "USD",
-      "trendPick": true,
-      "trends": [
-        "Clutches & pouches",
-        "Mini & micro bags"
-      ]
-    },
-    {
-      "id": "portland-leather-7661161840722",
-      "name": "'Almost Perfect' Pembroke Crossbody Clutch",
-      "brand": "Portland Leather",
-      "category": "clutches",
-      "gender": "women",
-      "color": null,
-      "material": "Leather",
-      "description": "Why choose between a clutch and a crossbody? This versatile bag gives you both, with a compact design that lets you carry it your way. Removable crossbody strap makes switching up your look simple Features multiple durable exterior pocket(s) Available in two sizes Add the finishing touch with our leather accessories !",
-      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/large-pembroke-crossbody-clutch-pebbled-black-PMB-PBK-LG-2622221.jpg?v=1789752074&width=480",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/large-pembroke-crossbody-clutch-pebbled-black-PMB-PBK-LG-2622221.jpg?v=1789752074&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/small-pembroke-crossbody-clutch-pebbled-olive-PMB-POLV-SM-WO-1-PDP_Product__Image.jpg?v=1789680100&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/small-pembroke-crossbody-clutch-cabernet-PMB-CBR-SM-WO-1-PDP_Product__Image.jpg?v=1789673234&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/small-pembroke-crossbody-clutch-nutmeg-PMB-NUT-SM-WO-1-PDP_Product__Image.jpg?v=1789673428&width=900"
-      ],
-      "retailer": "Portland Leather Goods",
-      "sourceUrl": "https://www.portlandleathergoods.com/products/almost-perfect-pembroke-crossbody-clutch",
-      "sourcePrice": 164,
-      "sourceCurrency": "USD",
-      "trendPick": true,
-      "trends": [
-        "Clutches & pouches"
-      ]
-    },
-    {
-      "id": "portland-leather-7700189118546",
-      "name": "Clover Pouch",
-      "brand": "Portland Leather",
-      "category": "clutches",
-      "gender": "women",
-      "color": null,
-      "material": "Leather",
-      "description": "Your lucky little catch-all Full zipper closure with a leather pull tab Finished with a fire branded tree logo tab Available in 2 sizes",
-      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-coldbrew-PCH-CDB-CVS-wo-1-PDP_Product__Image.jpg?v=1795217979&width=480",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-coldbrew-PCH-CDB-CVS-wo-1-PDP_Product__Image.jpg?v=1795217979&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-moon-rock-PCH-MRK-CVS-wo-1-PDP_Product__Image.jpg?v=1795217365&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-nutmeg-PCH-NUT-CVS-wo-1-PDP_Product__Image.jpg?v=1795217799&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-safira-PCH-SAF-CVS-wo-1-PDP_Product__Image.jpg?v=1795217379&width=900"
-      ],
-      "retailer": "Portland Leather Goods",
-      "sourceUrl": "https://www.portlandleathergoods.com/products/clover-pouch",
-      "sourcePrice": 42,
-      "sourceCurrency": "USD",
-      "trendPick": true,
-      "trends": [
-        "Clutches & pouches",
-        "Mini & micro bags"
-      ]
-    },
-    {
-      "id": "portland-leather-7701370863698",
-      "name": "Orchid Wristlet",
-      "brand": "Portland Leather",
-      "category": "clutches",
-      "gender": "women",
-      "color": null,
-      "material": "Leather",
-      "description": "Let your style bloom with this sweet orchid wristlet! Easy loop-through design keeps your essentials close and your hands free Perfectly sized for your ID, credit cards, cash, and a few other goodies Keep it close inside your bag or take it along on its own",
-      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/orchid-wristlet-bacalorchid-WALL-BCOR-ORC-wo-1-PDP_Product_Image.jpg?v=1795468959&width=480",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/orchid-wristlet-bacalorchid-WALL-BCOR-ORC-wo-1-PDP_Product_Image.jpg?v=1795468959&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/orchid-wristlet-bacalorchid-WALL-BCOR-ORC-wo-2-PDP_Product_Image.jpg?v=1795468972&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/orchid-wristlet-bacalorchid-WALL-BCOR-ORC-wo-3-PDP_Product_Image.jpg?v=1795468991&width=900"
-      ],
-      "retailer": "Portland Leather Goods",
-      "sourceUrl": "https://www.portlandleathergoods.com/products/orchid-wristlet",
-      "sourcePrice": 42,
-      "sourceCurrency": "USD",
-      "trendPick": true,
-      "trends": [
-        "Clutches & pouches"
-      ]
-    },
-    {
       "id": "saddleback-15933180313886",
       "name": "Limited Edition London Leather Sling Large",
       "brand": "Love 41",
@@ -366,7 +436,7 @@
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Clutches & pouches"
+        "Clutches and Under-the-Arm Pouches"
       ]
     },
     {
@@ -391,157 +461,103 @@
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Clutches & pouches"
+        "Clutches and Under-the-Arm Pouches"
       ]
     },
     {
-      "id": "mansur-gavriel-15558795657289",
-      "name": "Drawstring Pouchette - Crinkled Gold",
+      "id": "mansur-gavriel-15899563917385",
+      "name": "Alba Shoulder Bag - Black",
       "brand": "Mansur Gavriel",
       "category": "handbags",
       "gender": "women",
-      "color": "Crinkled Gold",
+      "color": "Black",
       "material": "Leather",
-      "description": "Crafted from premium Italian metallic lambskin, our new compact pouch is designed to hold your essentials with ease. Perfect from day to evening and available in six elevated shades.",
-      "image": "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_DrawstringPouchette__Gold_WP26H198CI_Detail1.jpg?v=1793722226&width=480",
+      "description": "Crafted from supple Italian lambskin leather, the Alba bag features a softly gathered silhouette and a magnetic closure. Its removable shoulder strap allows it to move effortlessly from day to evening, worn close under the arm or carried in hand as an elegant clutch.",
+      "image": "https://cdn.shopify.com/s/files/1/0352/7949/files/PS27_AlbaShoulderBag_WR27H233KQ_Black_Detail1.jpg?v=1793046014&width=480",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_DrawstringPouchette__Gold_WP26H198CI_Detail1.jpg?v=1793722226&width=900",
-        "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_DrawstringPouchette__Gold_WP26H198CI_Detail2.jpg?v=1793722226&width=900",
-        "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_DrawstringPouchette__Gold_WP26H198CI_Detail3.jpg?v=1793722226&width=900",
-        "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_DrawstringPouchette__Gold_WP26H198CI_Detail4.jpg?v=1793722226&width=900"
+        "https://cdn.shopify.com/s/files/1/0352/7949/files/PS27_AlbaShoulderBag_WR27H233KQ_Black_Detail1.jpg?v=1793046014&width=900",
+        "https://cdn.shopify.com/s/files/1/0352/7949/files/Holiday_HP_Desktop_Tile2_ce290eae-820e-46bd-9791-832b08630ced.jpg?v=1793048959&width=900"
       ],
       "retailer": "Mansur Gavriel",
-      "sourceUrl": "https://www.mansurgavriel.com/products/drawstring-pouchette-gold",
-      "sourcePrice": 645,
+      "sourceUrl": "https://www.mansurgavriel.com/products/alba-shoulder-bag-black",
+      "sourcePrice": 1200,
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Mini & micro bags"
+        "Clutches and Under-the-Arm Pouches"
       ]
     },
     {
-      "id": "cuyana-15219773276526",
-      "name": "Pom-Pom Mini Charm",
-      "brand": "Cuyana",
+      "id": "mansur-gavriel-15899563589705",
+      "name": "Alba Shoulder Bag - Crinkled Silver",
+      "brand": "Mansur Gavriel",
       "category": "handbags",
+      "gender": "women",
+      "color": "Crinkled Silver",
+      "material": "Leather",
+      "description": "Crafted from supple Italian lambskin leather, the Alba bag features a softly gathered silhouette and a magnetic closure. Its removable shoulder strap allows it to move effortlessly from day to evening, worn close under the arm or carried in hand as an elegant clutch.",
+      "image": "https://cdn.shopify.com/s/files/1/0352/7949/files/PS27_AlbaShoulderBag_WR27H233CI_Silver_Detail1.jpg?v=1793046014&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0352/7949/files/PS27_AlbaShoulderBag_WR27H233CI_Silver_Detail1.jpg?v=1793046014&width=900",
+        "https://cdn.shopify.com/s/files/1/0352/7949/files/Holiday_HP_Desktop_Tile2_ce290eae-820e-46bd-9791-832b08630ced.jpg?v=1793048959&width=900"
+      ],
+      "retailer": "Mansur Gavriel",
+      "sourceUrl": "https://www.mansurgavriel.com/products/alba-shoulder-bag-silver",
+      "sourcePrice": 1200,
+      "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Clutches and Under-the-Arm Pouches"
+      ]
+    },
+    {
+      "id": "cuyana-15219775013230",
+      "name": "Cuyana for Faherty Mini Zipper Pouch",
+      "brand": "Cuyana",
+      "category": "clutches",
       "gender": "women",
       "color": null,
       "material": "Leather",
-      "description": "A playful accessory for your accessories so you can personalize your favorite pieces. Designed with smaller bags in mind.",
-      "image": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_PomPomMiniCharm_Black_10733.jpg?v=1793403893&width=480",
+      "description": "A winter-ready take on our Mini Zipper Pouch, designed in collaboration with Faherty. Crafted from a festive tartan plaid, it brings organization to a larger tote or travel bag and makes the perfect holiday gift or stocking stuffer.",
+      "image": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_MiniZipperPouch_CanvasTartan_10602.jpg?v=1792602146&width=480",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_PomPomMiniCharm_Black_10733.jpg?v=1793403893&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_PomPomMiniCharm_Black_10733.jpg?v=1793403894&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_PomPomMiniCharm_Black_10736.jpg?v=1793403894&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_PomPomMiniCharm_Black_10768.jpg?v=1793403894&width=900"
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_MiniZipperPouch_CanvasTartan_10602.jpg?v=1792602146&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_MiniZipperPouch_CanvasTartan_10511.jpg?v=1792602147&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_MiniZipperPouch_CanvasTartan_10517.jpg?v=1792602147&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_MiniZipperPouch_CanvasTartan_10602.jpg?v=1792602147&width=900"
       ],
       "retailer": "Cuyana",
-      "sourceUrl": "https://www.cuyana.com/products/pom-pom-mini-charm",
-      "sourcePrice": 105,
+      "sourceUrl": "https://www.cuyana.com/products/mini-zipper-pouch-canvas",
+      "sourcePrice": 131,
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Mini & micro bags"
+        "Clutches and Under-the-Arm Pouches"
       ]
     },
     {
-      "id": "polene-10947385295181",
-      "name": "Cyme Mini - Noir Anthracite Feutrée",
-      "brand": "Polène",
-      "category": "handbags",
+      "id": "cuyana-15219774947694",
+      "name": "Cuyana for Faherty Small Zipper Pouch",
+      "brand": "Cuyana",
+      "category": "clutches",
       "gender": "women",
-      "color": "Noir Anthracite Feutrée",
+      "color": null,
       "material": "Leather",
-      "description": "L'Édition Feutrée joue avec l'art de la superposition et du ton sur ton. Confectionnés selon la méthode dite \"fully fashioned\", les panneaux de laine sont créés à la forme exacte du Cyme Mini. La matière révèle une texture douce et dense qui contraste avec le caractère du cuir.",
-      "image": "https://cdn.shopify.com/s/files/1/1481/1628/files/packshot-front_cyme-mini-feutre-noir.png?v=1791542068&width=480",
+      "description": "A winter-ready take on our Small Zipper Pouch, designed in collaboration with Faherty. Crafted from soft, plush shearling, it can be carried as a clutch or used to organize a larger tote.",
+      "image": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_SmallZipperPouch_ShearlingNatural_11303.jpg?v=1792422513&width=480",
       "images": [
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/packshot-front_cyme-mini-feutre-noir.png?v=1791542068&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/RECO_626e6f46-92e9-477e-a924-bd4205d460a3.jpg?v=1791542077&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/POLENE_WINTER26_CYME-MINI-FEUTRE_NOIR_01_2000x2800px.jpg?v=1791542078&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/POLENE_WINTER26_CYME-MINI-FEUTRE_NOIR_02_2000x2800px.jpg?v=1791542077&width=900"
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_SmallZipperPouch_ShearlingNatural_11303.jpg?v=1792422513&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_SmallZipperPouch_ShearlingNatural_11304.jpg?v=1792422513&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_Hero_2000x2500_HO26_SmallZipperPouch_ShearlingNatural_11300.jpg?v=1792422513&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_2000x2500_HO26_SmallZipperPouch_ShearlingNatural_11300.jpg?v=1792422512&width=900"
       ],
-      "retailer": "Polène Paris",
-      "sourceUrl": "https://www.polene-paris.com/products/cyme-mini-felted-anthracite-black",
-      "sourcePrice": 480,
-      "sourceCurrency": "EUR",
+      "retailer": "Cuyana",
+      "sourceUrl": "https://www.cuyana.com/products/small-zipper-pouch-shearling",
+      "sourcePrice": 265,
+      "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Mini & micro bags"
-      ]
-    },
-    {
-      "id": "polene-10947763831117",
-      "name": "Cyme Mini - Brume Feutrée",
-      "brand": "Polène",
-      "category": "handbags",
-      "gender": "women",
-      "color": "Brume Feutrée",
-      "material": "Leather",
-      "description": "L'Édition Feutrée joue avec l'art de la superposition et du ton sur ton. Confectionnés selon la méthode dite \"fully fashioned\", les panneaux de laine sont créés à la forme exacte du Cyme Mini. La matière révèle une texture douce et dense qui contraste avec le caractère du cuir.",
-      "image": "https://cdn.shopify.com/s/files/1/1481/1628/files/packshot-front_cyme-mini-feutre-brume.png?v=1791547402&width=480",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/packshot-front_cyme-mini-feutre-brume.png?v=1791547402&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/RECO_cc9c1a4b-4e4b-4c68-84c0-a4f8554ed598.jpg?v=1791547412&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/POLENE_WINTER26_CYME-MINI-FEUTRE_BRUME_02_2000x2800px.jpg?v=1791547412&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/POLENE_WINTER26_CYME-MINI-FEUTRE_BRUME_03_2000x2800px.jpg?v=1791547411&width=900"
-      ],
-      "retailer": "Polène Paris",
-      "sourceUrl": "https://www.polene-paris.com/products/cyme-mini-felted-mist",
-      "sourcePrice": 480,
-      "sourceCurrency": "EUR",
-      "trendPick": true,
-      "trends": [
-        "Mini & micro bags"
-      ]
-    },
-    {
-      "id": "polene-10947731226957",
-      "name": "Cyme Mini - Ébène Feutrée",
-      "brand": "Polène",
-      "category": "handbags",
-      "gender": "women",
-      "color": "Ébène Feutrée",
-      "material": "Leather",
-      "description": "L'Édition Feutrée joue avec l'art de la superposition et du ton sur ton. Confectionnés selon la méthode dite \"fully fashioned\", les panneaux de laine sont créés à la forme exacte du Cyme Mini. La matière révèle une texture douce et dense qui contraste avec le caractère du cuir.",
-      "image": "https://cdn.shopify.com/s/files/1/1481/1628/files/packshot-front_cyme-mini-feutre-ebene.png?v=1791547076&width=480",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/packshot-front_cyme-mini-feutre-ebene.png?v=1791547076&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/RECO_f1f53fa7-1042-4337-bfd8-a46c53ceee6e.jpg?v=1791547082&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/POLENE_WINTER26_CYME-MINI-FEUTRE_EBENE_01_2000x2800px.jpg?v=1791547082&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/POLENE_WINTER26_CYME-MINI-FEUTRE_EBENE_02_2000x2800px.jpg?v=1791547083&width=900"
-      ],
-      "retailer": "Polène Paris",
-      "sourceUrl": "https://www.polene-paris.com/products/cyme-mini-felted-ebony",
-      "sourcePrice": 480,
-      "sourceCurrency": "EUR",
-      "trendPick": true,
-      "trends": [
-        "Mini & micro bags"
-      ]
-    },
-    {
-      "id": "polene-10947920331085",
-      "name": "Mokki Mini - Ébène Feutrée",
-      "brand": "Polène",
-      "category": "handbags",
-      "gender": "women",
-      "color": "Ébène Feutrée",
-      "material": "Leather",
-      "description": "L'Édition Feutrée joue avec l'art de la superposition et du ton sur ton. Confectionnés selon la méthode dite \"fully fashioned\", les panneaux de laine sont créés à la forme exacte du Mokki Mini. La matière révèle une texture douce et dense qui contraste avec le caractère du cuir.",
-      "image": "https://cdn.shopify.com/s/files/1/1481/1628/files/packshot-front_mini-mokki-crafty-ebene.png?v=1791548830&width=480",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/packshot-front_mini-mokki-crafty-ebene.png?v=1791548830&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/RECO_00972d77-ccc1-4863-8fe0-862db4c658ed.jpg?v=1791548834&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/POLENE_WINTER26_MINI-MOKKI-FEUTRE_EBENE_02_2000x2800px.jpg?v=1791548834&width=900",
-        "https://cdn.shopify.com/s/files/1/1481/1628/files/POLENE_WINTER26_MINI-MOKKI-FEUTRE_EBENE_03_2000x2800px.jpg?v=1791548834&width=900"
-      ],
-      "retailer": "Polène Paris",
-      "sourceUrl": "https://www.polene-paris.com/products/mokki-mini-felted-ebony",
-      "sourcePrice": 580,
-      "sourceCurrency": "EUR",
-      "trendPick": true,
-      "trends": [
-        "Mini & micro bags"
+        "Clutches and Under-the-Arm Pouches"
       ]
     }
   ]

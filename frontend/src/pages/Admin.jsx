@@ -1,22 +1,20 @@
 import { useCallback, useEffect, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { api, money } from '../api.js';
 import TrendsPanel from '../components/TrendsPanel.jsx';
 
 const TOKEN_KEY = 'maison-rouge-admin';
-const STATUSES = ['new', 'sourcing', 'shipped', 'delivered', 'cancelled'];
 
 export default function Admin() {
   const [token, setToken] = useState(() => sessionStorage.getItem(TOKEN_KEY) || '');
   const [input, setInput] = useState('');
-  const [orders, setOrders] = useState(null);
   const [scan, setScan] = useState(null);
   const [error, setError] = useState('');
 
   const refresh = useCallback(async () => {
     if (!token) return;
     try {
-      const [o, s] = await Promise.all([api.adminOrders(token), api.adminScan(token)]);
-      setOrders(o);
+      const s = await api.adminScan(token);
       setScan(s);
       setError('');
     } catch (e) {
@@ -57,15 +55,6 @@ export default function Admin() {
     );
   }
 
-  const setStatus = async (id, status) => {
-    try {
-      await api.adminSetStatus(token, id, status);
-      refresh();
-    } catch (e) {
-      setError(e.message);
-    }
-  };
-
   const startScan = async () => {
     try {
       await api.adminStartScan(token);
@@ -79,15 +68,18 @@ export default function Admin() {
     <div className="admin">
       <header className="section-head">
         <h1>Admin</h1>
-        <button
-          className="link-btn"
-          onClick={() => {
-            sessionStorage.removeItem(TOKEN_KEY);
-            setToken('');
-          }}
-        >
-          Sign out
-        </button>
+        <nav className="admin-actions" aria-label="Admin navigation">
+          <Link className="btn btn-sm" to="/admin/orders">Manage orders</Link>
+          <button
+            className="link-btn"
+            onClick={() => {
+              sessionStorage.removeItem(TOKEN_KEY);
+              setToken('');
+            }}
+          >
+            Sign out
+          </button>
+        </nav>
       </header>
       {error && <p className="error">{error}</p>}
 
@@ -161,81 +153,6 @@ export default function Admin() {
       </section>
 
       <TrendsPanel token={token} onError={setError} />
-
-      <h2>Orders</h2>
-      {orders?.length === 0 && <p className="empty">No orders yet.</p>}
-      {orders?.map((o) => {
-        const curatedLines = o.lines.filter((line) => line.curated);
-        return (
-          <article key={o.id} className="admin-card">
-          <header>
-            <strong>
-              #{o.id} · {money(o.total, o.currency || 'USD')}
-            </strong>
-            <select value={o.status || 'new'} onChange={(e) => setStatus(o.id, e.target.value)} aria-label={`Status of order ${o.id}`}>
-              {STATUSES.map((s) => (
-                <option key={s}>{s}</option>
-              ))}
-            </select>
-          </header>
-          <p className="muted small">
-            {new Date(o.createdAt).toLocaleString()} · {o.customer.name} · {o.customer.email}
-            <br />
-            {o.customer.address}
-          </p>
-          <section className="fulfillment">
-            <header>
-              <h3>Fulfilment instructions</h3>
-              <span className="muted small">{curatedLines.length} external order{curatedLines.length === 1 ? '' : 's'} required</span>
-            </header>
-            <div className="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th>Product</th>
-                    <th>Qty</th>
-                    <th>Fulfil from</th>
-                    <th>Supplier cost</th>
-                    <th>Action</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {o.lines.map((l) => (
-                    <tr key={l.id}>
-                      <td>
-                        <strong>{l.name}</strong>
-                        {l.brand && <span className="muted admin-product-brand">{l.brand}</span>}
-                      </td>
-                      <td>{l.qty}</td>
-                      <td>
-                        {l.curated ? (
-                          <span>
-                            <strong>{l.retailer || 'External retailer'}</strong>
-                            <span className="muted admin-product-brand">External website</span>
-                          </span>
-                        ) : (
-                          <span className="muted">In-house stock</span>
-                        )}
-                      </td>
-                      <td>{l.curated ? money(l.sourcePrice * l.qty, l.sourceCurrency) : '—'}</td>
-                      <td>
-                        {l.curated && l.sourceUrl ? (
-                          <a className="btn btn-sm" href={l.sourceUrl} target="_blank" rel="noreferrer">
-                            Order externally ↗
-                          </a>
-                        ) : (
-                          <span className="muted">Pick and pack</span>
-                        )}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
-          </article>
-        );
-      })}
     </div>
   );
 }

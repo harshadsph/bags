@@ -7,6 +7,7 @@ import ProductPage from './pages/ProductPage.jsx';
 import Checkout from './pages/Checkout.jsx';
 import OrderSuccess from './pages/OrderSuccess.jsx';
 import Admin from './pages/Admin.jsx';
+import AdminOrders from './pages/AdminOrders.jsx';
 import Terms from './pages/Terms.jsx';
 
 export default function App() {
@@ -21,6 +22,7 @@ export default function App() {
           <Route path="/order/:id" element={<OrderSuccess />} />
           <Route path="/terms" element={<Terms />} />
           <Route path="/admin" element={<Admin />} />
+          <Route path="/admin/orders" element={<AdminOrders />} />
           <Route path="*" element={<p className="empty">Page not found.</p>} />
         </Routes>
       </main>

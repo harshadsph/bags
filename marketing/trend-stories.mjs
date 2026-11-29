@@ -66,7 +66,8 @@ export function planStories(report, products, { max = 4, minProducts = 2, minSco
   }
   const gifting = report.trends.find((t) => t.type === 'theme' && /gift/i.test(t.name) && t.demandScore >= minScore);
   if (gifting && stories.length) {
-    const bags = choose(products.filter((p) => p.rating >= 4.5 && p.reviewCount >= 10), 3);
+    const featuredTrends = new Set(stories.map((story) => story.trend.name));
+    const bags = choose(products.filter((p) => p.rating >= 4.5 && p.reviewCount >= 10 && p.trends?.some((name) => featuredTrends.has(name))), 3);
     if (bags.length >= minProducts) stories.push({ id: 'gift-edit', trend: gifting, bags, spot: SPOTS.find((s) => s.id === 'orchard-road'), kind: 'gift' });
   }
   return stories;
@@ -78,9 +79,11 @@ export function promptFor(story) {
   return [
     'Photorealistic editorial fashion-campaign background photograph, vertical 9:16 composition.',
     `Location: ${spot.scene}, Singapore. Lighting: ${spot.light}.`,
-    `Colour mood: ${palette}. Mood inspired by the "${trend.name}" trend in premium leather bags.`,
-    'Shallow depth of field with gentle bokeh; keep the lower two-thirds of the frame calm and softly out of focus because product photos will be placed over it.',
-    'No people, no text, no signage, no logos, no watermarks, and absolutely no bags, handbags or accessories anywhere in the image.',
+    `Colour mood: ${palette}. Style the scene and a fictional adult fashion model for the "${trend.name}" trend in premium leather bags.`,
+    'Show one adult model in a natural, candid lifestyle moment, positioned on the right side with their face clearly visible; keep the upper-left area and lower half uncluttered for story copy and real catalogue product photos.',
+    'Use shallow depth of field with gentle bokeh and a luxury fashion magazine aesthetic.',
+    'The model must not hold or wear a bag. Do not generate any bags, handbags or accessories; real catalogue bag photos will be overlaid separately.',
+    'No text, signage, logos, watermarks or recognizable brand marks.',
     'Medium-format camera look, natural colours, luxury fashion magazine aesthetic.',
   ].join(' ');
 }

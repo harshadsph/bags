@@ -241,5 +241,34 @@
     "subtotal": 4240,
     "shipping": 0,
     "total": 4240
+  },
+  {
+    "id": "D786B0BA",
+    "createdAt": "2026-11-28T15:07:58.239Z",
+    "status": "new",
+    "currency": "SGD",
+    "customer": {
+      "name": "Harshad",
+      "email": "harshadsph@gmail.com",
+      "address": "aasas"
+    },
+    "lines": [
+      {
+        "id": "mansur-gavriel-15558772293705",
+        "name": "Everyday Cabas Crossbody - Sabbia Nubuck",
+        "brand": "Mansur Gavriel",
+        "price": 488,
+        "qty": 1,
+        "subtotal": 488,
+        "curated": true,
+        "retailer": "Mansur Gavriel",
+        "sourceUrl": "https://www.mansurgavriel.com/products/everyday-cabas-crossbody-sabbia",
+        "sourcePrice": 315,
+        "sourceCurrency": "USD"
+      }
+    ],
+    "subtotal": 488,
+    "shipping": 25,
+    "total": 513
   }
 ]

@@ -159,5 +159,217 @@
         "mentions": 2
       }
     }
+  },
+  {
+    "runAt": "2026-11-28T15:06:49.016Z",
+    "trends": {
+      "suede": {
+        "demandScore": 78,
+        "mentions": 4
+      },
+      "gifting season": {
+        "demandScore": 71,
+        "mentions": 20
+      },
+      "clutches & pouches": {
+        "demandScore": 55,
+        "mentions": 4
+      },
+      "mini & micro bags": {
+        "demandScore": 54,
+        "mentions": 3
+      },
+      "coach": {
+        "demandScore": 41,
+        "mentions": 4
+      },
+      "tory burch": {
+        "demandScore": 41,
+        "mentions": 4
+      },
+      "oversized totes": {
+        "demandScore": 40,
+        "mentions": 2
+      },
+      "demellier": {
+        "demandScore": 38,
+        "mentions": 3
+      },
+      "metallics": {
+        "demandScore": 36,
+        "mentions": 2
+      },
+      "dior": {
+        "demandScore": 31,
+        "mentions": 2
+      }
+    }
+  },
+  {
+    "runAt": "2026-11-28T15:13:55.327Z",
+    "trends": {
+      "suede": {
+        "demandScore": 78,
+        "mentions": 4
+      },
+      "gifting season": {
+        "demandScore": 71,
+        "mentions": 20
+      },
+      "clutches & pouches": {
+        "demandScore": 55,
+        "mentions": 4
+      },
+      "mini & micro bags": {
+        "demandScore": 54,
+        "mentions": 3
+      },
+      "coach": {
+        "demandScore": 41,
+        "mentions": 4
+      },
+      "tory burch": {
+        "demandScore": 41,
+        "mentions": 4
+      },
+      "oversized totes": {
+        "demandScore": 40,
+        "mentions": 2
+      },
+      "demellier": {
+        "demandScore": 38,
+        "mentions": 3
+      },
+      "metallics": {
+        "demandScore": 36,
+        "mentions": 2
+      },
+      "dior": {
+        "demandScore": 31,
+        "mentions": 2
+      }
+    }
+  },
+  {
+    "runAt": "2026-11-28T15:26:20.723Z",
+    "trends": {
+      "mini & micro bags": {
+        "demandScore": 77,
+        "mentions": 3
+      },
+      "gifting season": {
+        "demandScore": 71,
+        "mentions": 20
+      },
+      "suede": {
+        "demandScore": 65,
+        "mentions": 4
+      },
+      "clutches & pouches": {
+        "demandScore": 55,
+        "mentions": 4
+      },
+      "coach": {
+        "demandScore": 41,
+        "mentions": 4
+      },
+      "tory burch": {
+        "demandScore": 41,
+        "mentions": 4
+      },
+      "oversized totes": {
+        "demandScore": 40,
+        "mentions": 2
+      },
+      "demellier": {
+        "demandScore": 38,
+        "mentions": 3
+      },
+      "metallics": {
+        "demandScore": 36,
+        "mentions": 2
+      },
+      "dior": {
+        "demandScore": 31,
+        "mentions": 2
+      }
+    }
+  },
+  {
+    "runAt": "2026-11-29T09:21:15.480Z",
+    "trends": {
+      "mini & micro bags": {
+        "demandScore": 77,
+        "mentions": 3
+      },
+      "gifting season": {
+        "demandScore": 71,
+        "mentions": 21
+      },
+      "suede": {
+        "demandScore": 66,
+        "mentions": 5
+      },
+      "clutches and under-the-arm pouches": {
+        "demandScore": 56,
+        "mentions": 5
+      },
+      "demellier": {
+        "demandScore": 41,
+        "mentions": 3
+      },
+      "coach": {
+        "demandScore": 40,
+        "mentions": 4
+      },
+      "tory burch": {
+        "demandScore": 40,
+        "mentions": 4
+      },
+      "oversized totes": {
+        "demandScore": 40,
+        "mentions": 2
+      },
+      "patent leather": {
+        "demandScore": 35,
+        "mentions": 2
+      },
+      "metallics": {
+        "demandScore": 35,
+        "mentions": 2
+      },
+      "archival revivals and nostalgia": {
+        "demandScore": 34,
+        "mentions": 2
+      },
+      "woven intrecciato texture": {
+        "demandScore": 33,
+        "mentions": 2
+      },
+      "dior": {
+        "demandScore": 31,
+        "mentions": 2
+      },
+      "mulberry brand reset": {
+        "demandScore": 31,
+        "mentions": 1
+      },
+      "jewelry-inspired bangle handles": {
+        "demandScore": 26,
+        "mentions": 1
+      },
+      "belted totes": {
+        "demandScore": 26,
+        "mentions": 1
+      },
+      "polène": {
+        "demandScore": 26,
+        "mentions": 1
+      },
+      "lady dior": {
+        "demandScore": 26,
+        "mentions": 1
+      }
+    }
   }
 ]

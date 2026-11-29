@@ -14,13 +14,18 @@ A lightweight e-commerce SPA for premium leather bags (white / red / black theme
 - Slide-in **shopping cart** (persisted in `localStorage`), checkout and order confirmation.
 - Server-side order validation: prices always come from the server catalogue; curated lines are capped at `maxQtyPerOrder`, own stock is decremented.
 - Retailer, source URL and source cost are **never sent to shoppers** — they are stored only on the order for fulfilment.
-- **`/admin`** (token-protected): orders with "Buy at <retailer> for €640 ↗" links, order status (new → sourcing → shipped → delivered), scan report and a "Rescan retailers" button.
+- **`/admin`** (token-protected): scan report and a "Rescan retailers" button.
+- **`/admin/orders`** (token-protected): a dedicated order table with status filters, order counts, editable progress status, and expandable customer and fulfilment details.
 
 ## Run locally
 Requires Node.js 20+.
 
 ```bash
 npm run install:all      # installs frontend deps (backend has none)
+
+# 314402589bfa7fe86a6b121e43160568eecd17ca907594a980a768ff892d3801
+export ADMIN_TOKEN="$(openssl rand -hex 32)"
+echo "$ADMIN_TOKEN"
 npm run dev:api          # API on http://localhost:4000
 npm run dev:web          # SPA on http://localhost:5173 (proxies /api to :4000)
 ```
@@ -144,22 +149,22 @@ Output in `marketing/out/` (regenerate after every scan so prices and ratings st
 | `videos/reel-top-rated` | 1080×1920, 18 s | Reels, Stories, WhatsApp Status, LINE VOOM, TikTok |
 | `videos/reel-website-tour` | 1080×1920, 15 s | Scrolling tour of the mobile site |
 | `videos/feed-edits` | 1080×1080, 12 s | Feed video: women's edit → men's edit → CTA |
-| `images/trend-story-<trend>` | 1080×1920 | **Trend stories**: one per top trend + a gift edit, real bags over a Singapore scene (Instagram Stories, WhatsApp Status) |
+| `images/trend-story-<trend>` | 1080×1920 | **Trend stories**: Singapore lifestyle scenes with a fictional adult model and only real, trend-tagged catalogue bags (Instagram Stories, WhatsApp Status) |
 | `videos/reel-trend-stories` | 1080×1920, ~19 s | All trend stories as one reel with a slow background zoom |
 | `captions.md` | | Suggested captions and hashtags per platform, plus Instagram + WhatsApp copy for each trend story |
 
 Videos are H.264/yuv420p MP4 with no audio (add a licensed/trending track in the app). `SHOP_LINK` is printed on CTAs (default "Link in bio"); pass asset names to render a subset, e.g. `npm run marketing -- reel-top-rated` or `npm run marketing -- trend-story reel-trend-stories`.
 
-### Trend stories with AI-generated Singapore backgrounds
+### Trend stories with AI-generated Singapore scenes
 The stories are planned from the market-trend agent's latest report (`npm run trends` first; read from `backend/data/trends.json`, or the admin API when `ADMIN_TOKEN` is set). The generator takes the strongest silhouette/material/colour/detail trends that have at least 2 catalogue bags (S$100+, no wallets or small accessories). It adds a gift edit when "Gifting season" is trending, and matches each trend to a Singapore scene: Suede → Joo Chiat shophouses, Clutches → Marina Bay at blue hour, Minis → Haji Lane, Gifting → Orchard Road light-up, plus Gardens by the Bay, Jewel Changi, Raffles Place, Botanic Gardens and Chinatown.
 
-**Only the background is AI-generated.** The prompt forbids people, text, logos and bags. The real product photos are placed on top, so the AI never invents or alters a product. Set one of these in `backend/.env` (the generator loads it):
+Each scene features a **fictional adult model** in a Singapore setting, with styling tailored to the trend. AI creates the person and scene only; the generator overlays real product photos, so it never invents or alters a bag. Every featured bag, including those in the gift edit, must be tagged to a featured product trend. Set one of these in `backend/.env` (the generator loads it):
 
 | Variable | Example | Notes |
 |---|---|---|
-| `IMAGE_API_KEY` (or `GEMINI_API_KEY`) | `AIza…` | Google AI Studio key → Gemini provider (auto-detected from `AIza`). An OpenAI key → OpenAI. Falls back to `LLM_API_KEY` if that is a Gemini/OpenAI key |
+| `IMAGE_API_KEY` (or `GEMINI_API_KEY`) | `AIza…` | Google AI Studio key → Gemini provider. An OpenAI key → OpenAI. Can reuse `LLM_API_KEY` when its configured endpoint is Gemini or OpenAI |
 | `IMAGE_PROVIDER` | `gemini` / `openai` | Optional override |
-| `IMAGE_MODEL` | `gemini-2.5-flash-image` (default), `imagen-4.0-generate-001`, `gpt-image-1` | Image model |
+| `IMAGE_MODEL` | `gemini-3.1-flash-image` (default), `imagen-4.0-generate-001`, `gpt-image-1` | Image model |
 | `IMAGE_BASE_URL` | | Optional, for OpenAI-compatible gateways |
 | `TREND_STORIES` | `4` | Max trend stories (the gift edit is extra) |
 | `AI_FRESH` | `1` | Regenerate backgrounds instead of reusing the cache |

@@ -2,7 +2,8 @@
   "name": "maison-rouge-marketing",
   "description": "Social media images and videos generated from the live catalogue",
   "scripts": {
-    "generate": "node generate.mjs"
+    "generate": "node generate.mjs",
+    "test": "node --test"
   },
   "type": "commonjs",
   "devDependencies": {

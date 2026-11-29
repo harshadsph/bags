@@ -7,15 +7,16 @@ import path from 'node:path';
 
 export function imageConfig(env = process.env) {
   // The LLM key is reused only when it belongs to a provider that can also make images (Gemini or OpenAI itself).
-  const llm = env.LLM_API_KEY && (env.LLM_API_KEY.startsWith('AIza') || !env.LLM_BASE_URL || /api\.openai\.com/.test(env.LLM_BASE_URL)) ? env.LLM_API_KEY : '';
+  const llmIsGemini = /generativelanguage\.googleapis\.com/.test(env.LLM_BASE_URL || '');
+  const llm = env.LLM_API_KEY && (env.LLM_API_KEY.startsWith('AIza') || llmIsGemini || !env.LLM_BASE_URL || /api\.openai\.com/.test(env.LLM_BASE_URL)) ? env.LLM_API_KEY : '';
   const key = env.IMAGE_API_KEY || env.GEMINI_API_KEY || llm || env.OPENAI_API_KEY || '';
-  const provider = env.IMAGE_PROVIDER || (key.startsWith('AIza') || env.GEMINI_API_KEY ? 'gemini' : key ? 'openai' : null);
+  const provider = env.IMAGE_PROVIDER || (key.startsWith('AIza') || env.GEMINI_API_KEY || (key === llm && llmIsGemini) ? 'gemini' : key ? 'openai' : null);
   if (!provider || !key) return null;
   const gemini = provider === 'gemini';
   return {
     provider,
     key,
-    model: env.IMAGE_MODEL || (gemini ? 'gemini-2.5-flash-image' : 'gpt-image-1'),
+    model: env.IMAGE_MODEL || (gemini ? 'gemini-3.1-flash-image' : 'gpt-image-1'),
     baseUrl: (env.IMAGE_BASE_URL || (gemini ? 'https://generativelanguage.googleapis.com/v1beta' : 'https://api.openai.com/v1')).replace(/\/$/, ''),
   };
 }
