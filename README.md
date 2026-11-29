@@ -31,6 +31,62 @@ npm run dev:web          # SPA on http://localhost:5173 (proxies /api to :4000)
 
 Production: `npm run build && ADMIN_TOKEN=... npm start` — the backend serves `frontend/dist` and the API on one port. Without `ADMIN_TOKEN` the admin page and scan endpoint are disabled.
 
+## Deploy updates to AWS Lightsail
+
+The Node backend serves the built React frontend, so both deploy together on the Lightsail instance. These steps assume the app is installed at `/opt/maison-rouge/app`, runs as the `maison-rouge` systemd service, and stores runtime JSON data outside the Git checkout using `DATA_DIR`.
+
+### 1. Push the changes from your computer
+
+Commit and push only the source files and dependency lockfile you intend to deploy. Do not commit `backend/.env`, admin tokens, or real customer/order data.
+
+```bash
+
+git add .
+git diff --cached --stat
+git commit -m "Use public npm registry in frontend lockfile"
+git push
+```
+
+The frontend lockfile must resolve packages from the public `registry.npmjs.org` registry. If it still contains private registry URLs, update and push the lockfile first; changing npm's `--registry` option alone does not replace URLs already recorded in the lockfile.
+
+### 2. Pull and build on Lightsail
+
+Connect to the instance, then pull the pushed commit:
+
+```bash
+ssh -i /path/to/LightsailDefaultKey.pem ubuntu@<LIGHTSAIL_IP>
+cd /opt/maison-rouge/app
+git status --short
+git pull --ff-only
+```
+
+If `git status` shows unexpected server-side changes, stop and investigate rather than resetting or cleaning the checkout. Runtime data should remain in `DATA_DIR`, not in the code directory.
+
+Install the exact frontend dependencies from the lockfile and build the site:
+
+```bash
+npm --prefix frontend ci --registry=https://registry.npmjs.org/ --userconfig=/dev/null
+npm run build
+```
+
+The backend has no npm dependencies to install. Do not restart the service if the install or build fails.
+
+### 3. Restart and verify
+
+```bash
+sudo systemctl restart maison-rouge
+sudo systemctl status maison-rouge --no-pager
+curl -fsS http://127.0.0.1:4000/api/health
+```
+
+The health check should return `{"ok":true}`. If the service is not healthy, inspect its logs:
+
+```bash
+sudo journalctl -u maison-rouge -n 100 --no-pager
+```
+
+With Nginx configured to proxy port 80 to `127.0.0.1:4000`, and inbound HTTP enabled in the Lightsail firewall, access an IP-only deployment at `http://<LIGHTSAIL_IP>`. Keep port 4000 closed to public traffic. IP-only access uses unencrypted HTTP: use it for testing, not for admin sign-in or sensitive customer data. Configure a domain and HTTPS before handling real orders.
+
 ## Pricing & settings
 [`backend/data/settings.json`](backend/data/settings.json):
 
