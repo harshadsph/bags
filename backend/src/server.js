@@ -12,12 +12,15 @@ import { loadSettings, retailPrice, shippingFor } from './pricing.js';
 import { createOrderLine, OrderLineError } from './order-lines.js';
 import { publicProduct } from './public-product.js';
 import { buildRobotsTxt, buildSitemapXml, normalizeSiteUrl, renderSeoDocument } from './seo.js';
+import { createCheckoutSession, retrieveCheckoutSession, StripeError, toStripeAmount, verifyStripeSignature } from './stripe.js';
 
 const PORT = Number(process.env.PORT) || 4000;
 const ADMIN_TOKEN = process.env.ADMIN_TOKEN || '';
 const SCAN_INTERVAL_HOURS = Number(process.env.SCAN_INTERVAL_HOURS) || 0;
 const TREND_INTERVAL_HOURS = Number(process.env.TREND_INTERVAL_HOURS) || 0;
 const SITE_URL = normalizeSiteUrl(process.env.PUBLIC_SITE_URL);
+const STRIPE_SECRET_KEY = process.env.STRIPE_SECRET_KEY || '';
+const STRIPE_WEBHOOK_SECRET = process.env.STRIPE_WEBHOOK_SECRET || '';
 const STATIC_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'frontend', 'dist');
 
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.json': 'application/json' };
@@ -131,6 +134,17 @@ async function readJson(req) {
   }
 }
 
+async function readRaw(req) {
+  const chunks = [];
+  let length = 0;
+  for await (const chunk of req) {
+    length += chunk.length;
+    if (length > 1e5) throw new HttpError(413, 'Payload too large');
+    chunks.push(chunk);
+  }
+  return Buffer.concat(chunks);
+}
+
 function requireAdmin(req) {
   if (!ADMIN_TOKEN) throw new HttpError(503, 'Admin is disabled: set the ADMIN_TOKEN environment variable');
   const given = Buffer.from(req.headers.authorization || '');
@@ -158,7 +172,7 @@ function listProducts(q) {
   return [...items].sort(sort).map(publicProduct);
 }
 
-async function createOrder(body) {
+function buildOrder(body) {
   const { items, customer } = body;
   if (!Array.isArray(items) || !items.length) throw new HttpError(400, 'Cart is empty');
   for (const f of ['name', 'email', 'address']) {
@@ -185,6 +199,7 @@ async function createOrder(body) {
     id: randomUUID().slice(0, 8).toUpperCase(),
     createdAt: new Date().toISOString(),
     status: 'new',
+    paymentStatus: 'pending',
     currency: settings.currency,
     customer: { name: customer.name.trim(), email: customer.email.trim(), address: customer.address.trim() },
     lines,
@@ -193,22 +208,104 @@ async function createOrder(body) {
     total: subtotal + shipping,
   };
 
-  // Only our own inventory has tracked stock; curated items are bought from the retailer per order.
-  for (const l of lines.filter((x) => !x.curated)) {
-    own.products.find((p) => p.id === l.id).stock -= l.qty;
-    catalog.products.find((p) => p.id === l.id).stock -= l.qty;
+  return order;
+}
+
+async function createCheckout(body) {
+  if (!STRIPE_SECRET_KEY) throw new HttpError(503, 'Online payments are not configured yet');
+  const order = buildOrder(body);
+  let session;
+  try {
+    session = await createCheckoutSession(order, { secretKey: STRIPE_SECRET_KEY, siteUrl: SITE_URL });
+  } catch (error) {
+    if (error instanceof StripeError) throw new HttpError(error.status, error.message);
+    throw error;
   }
+
+  order.stripeSessionId = session.id;
   const orders = await load('orders', []);
   orders.push(order);
   await save('orders', orders);
-  if (lines.some((l) => !l.curated)) await save('products', own);
-  return {
-    id: order.id,
-    total: order.total,
-    currency: order.currency,
-    customer: { email: order.customer.email },
-    hasCurated: lines.some((l) => l.curated),
-  };
+  return { id: order.id, url: session.url };
+}
+
+async function updatePaymentFromStripeSession(session, eventType) {
+  const orderId = session.metadata?.order_id;
+  if (!orderId) throw new HttpError(400, 'Stripe checkout session is missing its order reference');
+  const orders = await load('orders', []);
+  const order = orders.find((item) => item.id === orderId);
+  if (!order || order.stripeSessionId !== session.id) throw new HttpError(404, 'Matching order not found');
+  if (
+    String(session.client_reference_id || '') !== order.id ||
+    String(session.currency || '').toLowerCase() !== order.currency.toLowerCase() ||
+    Number(session.amount_total) !== toStripeAmount(order.total, order.currency)
+  ) {
+    throw new HttpError(400, 'Stripe checkout session does not match the order');
+  }
+
+  if (session.payment_status === 'paid' && order.paymentStatus !== 'paid') {
+    // Apply in-house stock changes only after Stripe confirms payment; curated items are sourced per order.
+    const updatedOwn = structuredClone(own);
+    for (const line of order.lines.filter((item) => !item.curated)) {
+      const product = updatedOwn.products.find((item) => item.id === line.id);
+      if (!product || product.stock < line.qty) throw new HttpError(409, `Insufficient stock to fulfil ${line.name}`);
+      product.stock -= line.qty;
+    }
+    if (order.lines.some((item) => !item.curated)) {
+      await save('products', updatedOwn);
+      own = updatedOwn;
+      for (const line of order.lines.filter((item) => !item.curated)) {
+        const product = catalog.products.find((item) => item.id === line.id);
+        if (product) product.stock = own.products.find((item) => item.id === line.id).stock;
+      }
+    }
+    order.paymentStatus = 'paid';
+  } else if (order.paymentStatus === 'pending' && eventType === 'checkout.session.expired') {
+    order.paymentStatus = 'expired';
+  } else if (order.paymentStatus === 'pending' && eventType === 'checkout.session.async_payment_failed') {
+    order.paymentStatus = 'failed';
+  }
+
+  await save('orders', orders);
+  return order;
+}
+
+async function getPaymentStatus(orderId, sessionId) {
+  const orders = await load('orders', []);
+  const order = orders.find((item) => item.id === orderId && item.stripeSessionId === sessionId);
+  if (!order) throw new HttpError(404, 'Order or checkout session not found');
+  if (order.paymentStatus !== 'pending') {
+    return { paymentStatus: order.paymentStatus, total: order.total, currency: order.currency, hasCurated: order.lines.some((line) => line.curated) };
+  }
+  if (!STRIPE_SECRET_KEY) throw new HttpError(503, 'Payment status cannot be checked right now');
+  let session;
+  try {
+    session = await retrieveCheckoutSession(sessionId, { secretKey: STRIPE_SECRET_KEY });
+  } catch (error) {
+    if (error instanceof StripeError) throw new HttpError(error.status, error.message);
+    throw error;
+  }
+  const updated = await updatePaymentFromStripeSession(session);
+  return { paymentStatus: updated.paymentStatus, total: updated.total, currency: updated.currency, hasCurated: updated.lines.some((line) => line.curated) };
+}
+
+async function handleStripeWebhook(req) {
+  if (!STRIPE_WEBHOOK_SECRET) throw new HttpError(503, 'Stripe webhook is not configured');
+  const rawBody = await readRaw(req);
+  if (!verifyStripeSignature(rawBody, req.headers['stripe-signature'], STRIPE_WEBHOOK_SECRET)) {
+    throw new HttpError(400, 'Invalid Stripe signature');
+  }
+  let event;
+  try {
+    event = JSON.parse(rawBody.toString('utf8'));
+  } catch {
+    throw new HttpError(400, 'Invalid Stripe event payload');
+  }
+  if (!['checkout.session.completed', 'checkout.session.expired', 'checkout.session.async_payment_failed', 'checkout.session.async_payment_succeeded'].includes(event.type)) {
+    return { received: true };
+  }
+  await updatePaymentFromStripeSession(event.data?.object, event.type);
+  return { received: true };
 }
 
 function triggerScan() {
@@ -258,6 +355,9 @@ async function serveStatic(req, res, pathname) {
 async function handle(req, res) {
   const { pathname, searchParams } = new URL(req.url, `http://${req.headers.host}`);
   if (req.method === 'OPTIONS') return send(res, 204, {});
+  if (req.method === 'POST' && pathname === '/api/stripe/webhook') {
+    return send(res, 200, await handleStripeWebhook(req));
+  }
   if (req.method === 'GET' && pathname === '/robots.txt') {
     res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=3600' });
     return res.end(buildRobotsTxt(SITE_URL));
@@ -284,7 +384,14 @@ async function handle(req, res) {
     return send(res, 200, { ...publicProduct(product), reviews: productReviews(product) });
   }
 
-  if (route === 'POST /api/orders') return send(res, 201, await createOrder(await readJson(req)));
+  if (route === 'POST /api/checkout/session') return send(res, 201, await createCheckout(await readJson(req)));
+
+  const paymentStatusMatch = pathname.match(/^\/api\/orders\/([\w-]+)\/payment-status$/);
+  if (req.method === 'GET' && paymentStatusMatch) {
+    const sessionId = searchParams.get('session_id');
+    if (!sessionId) throw new HttpError(400, 'Missing checkout session ID');
+    return send(res, 200, await getPaymentStatus(paymentStatusMatch[1], sessionId));
+  }
 
   if (route === 'GET /api/admin/orders') {
     requireAdmin(req);
@@ -299,6 +406,9 @@ async function handle(req, res) {
     const orders = await load('orders', []);
     const order = orders.find((o) => o.id === statusMatch[1]);
     if (!order) throw new HttpError(404, 'Order not found');
+    if (order.paymentStatus && order.paymentStatus !== 'paid') {
+      throw new HttpError(409, 'Order fulfilment can only be updated after payment is confirmed');
+    }
     order.status = status;
     await save('orders', orders);
     return send(res, 200, order);
@@ -350,6 +460,8 @@ const server = http.createServer((req, res) =>
 server.listen(PORT, () => {
   console.log(`API listening on http://localhost:${PORT}`);
   if (!ADMIN_TOKEN) console.warn('⚠️  ADMIN_TOKEN not set — the admin page and scan endpoint are disabled.');
+  if (!STRIPE_SECRET_KEY) console.warn('⚠️  STRIPE_SECRET_KEY not set — online checkout is disabled.');
+  if (!STRIPE_WEBHOOK_SECRET) console.warn('⚠️  STRIPE_WEBHOOK_SECRET not set — payment confirmations require Stripe webhook setup.');
   if (SCAN_INTERVAL_HOURS > 0) {
     setInterval(() => triggerScan().catch(console.error), SCAN_INTERVAL_HOURS * 3600 * 1000);
   }

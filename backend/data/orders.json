@@ -357,5 +357,36 @@
     "subtotal": 661.11,
     "shipping": 0,
     "total": 661.11
+  },
+  {
+    "id": "53CE0712",
+    "createdAt": "2026-12-05T15:01:18.498Z",
+    "status": "new",
+    "paymentStatus": "pending",
+    "currency": "SGD",
+    "customer": {
+      "name": "Harshad",
+      "email": "harshadsph@gmail.com",
+      "address": "aasas"
+    },
+    "lines": [
+      {
+        "id": "mansur-gavriel-15558839402569",
+        "name": "Moon Sling - Chocolate Suede",
+        "brand": "Mansur Gavriel",
+        "price": 481.85,
+        "qty": 1,
+        "subtotal": 481.85,
+        "curated": true,
+        "retailer": "Mansur Gavriel",
+        "sourceUrl": "https://www.mansurgavriel.com/products/moon-sling-chocolate",
+        "sourcePrice": 310,
+        "sourceCurrency": "USD"
+      }
+    ],
+    "subtotal": 481.85,
+    "shipping": 25,
+    "total": 506.85,
+    "stripeSessionId": "cs_test_b0A9z1setSMQXTyV7Ll1lERsKcc230ZEKEdqdxOTGQmtvcL6dDW1oMHwsf"
   }
 ]

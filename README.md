@@ -12,7 +12,7 @@ A lightweight e-commerce SPA for premium leather bags (white / red / black theme
 - Product page with real product photos (image gallery), Shopify colour swatches where the retailer exposes colour variants, variant-specific price and availability, brand, and a "made to order · ships in 7–14 business days" note for curated pieces.
 - **Ratings & reviews** on every product page, collected from the review platforms the brands' own stores use (Judge.me, Stamped, Okendo, schema.org) plus the brand's **Trustpilot** store rating, always labelled with their source. Product cards show `★ 4.8 (101)` and "Top rated" sorts by rating, then review count.
 - Slide-in **shopping cart** (persisted in `localStorage`), checkout and order confirmation.
-- Server-side order validation: prices and selected colour variants always come from the server catalogue; curated lines are capped at `maxQtyPerOrder`, own stock is decremented.
+- Stripe-hosted card checkout: prices and selected colour variants are validated on the server, orders are marked paid only after a verified Stripe webhook or session check, and in-house stock is decremented only after payment succeeds.
 - Retailer, source URL and source cost are **never sent to shoppers** — they are stored only on the order for fulfilment.
 - **`/admin`** (token-protected): scan report and a "Rescan retailers" button.
 - **`/admin/orders`** (token-protected): a dedicated order table with status filters, order counts, editable progress status, and expandable customer and fulfilment details.
@@ -29,7 +29,18 @@ npm run dev:api          # API on http://localhost:4000
 npm run dev:web          # SPA on http://localhost:5173 (proxies /api to :4000)
 ```
 
-Production: `npm run build && ADMIN_TOKEN=... npm start` — the backend serves `frontend/dist` and the API on one port. Without `ADMIN_TOKEN` the admin page and scan endpoint are disabled.
+Production: `npm run build && ADMIN_TOKEN=... STRIPE_SECRET_KEY=... STRIPE_WEBHOOK_SECRET=... npm start` — the backend serves `frontend/dist` and the API on one port. Without `ADMIN_TOKEN` the admin page and scan endpoint are disabled; without the Stripe keys, online checkout is disabled.
+
+## Stripe payments
+
+1. Create and activate a Stripe account for the Singapore-registered business, then use **test mode** first. The store currency is SGD; payment card details are entered on Stripe-hosted Checkout and are never handled by this app.
+2. Keep the Stripe secret key in the server environment only. For local testing, add `STRIPE_SECRET_KEY=sk_test_...` and `STRIPE_WEBHOOK_SECRET=whsec_...` to the ignored `backend/.env`; never put either value in frontend files or commit it.
+3. In Stripe Dashboard, create a webhook endpoint at `https://masonrouge.com/api/stripe/webhook` and subscribe to `checkout.session.completed`, `checkout.session.expired`, `checkout.session.async_payment_failed`, and `checkout.session.async_payment_succeeded`. Store its signing secret as `STRIPE_WEBHOOK_SECRET`.
+4. Configure both `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET` in `/etc/maison-rouge.env` on Lightsail, then restart the service. Stripe webhooks need public HTTPS access to the exact endpoint above.
+5. Test a complete checkout using Stripe's documented test card details in test mode. Verify the customer returns to an order page showing **Payment confirmed**, and the order appears in `/admin/orders` with payment status `paid`. Also test cancel and failed/expired payments; these must not be fulfilable as paid orders.
+6. When you're ready to accept real money, complete Stripe's account verification and payout setup, switch the server to the live secret key, and register a live-mode webhook endpoint to obtain its live signing secret. Keep live keys private and never test with real card details.
+
+The application requests card payments through Stripe Checkout. Checkout sessions expire after 30 minutes. Do not treat the browser redirect alone as proof of payment: fulfil orders only after the admin shows `paid`. The backend verifies Stripe webhook signatures and checks the session's order reference, currency, and amount. Configure your tax, shipping, refund, privacy, and customer-support policies in accordance with your business and Singapore's requirements before taking live payments; this application does not calculate tax or automate refunds.
 
 ## Search and AI discovery
 

@@ -235,11 +235,12 @@ export default function AdminOrders() {
                         className={`order-status-select status-${order.status || 'new'}`}
                         value={order.status || 'new'}
                         onChange={(e) => setStatus(order.id, e.target.value)}
-                        disabled={savingOrder === order.id}
+                        disabled={savingOrder === order.id || Boolean(order.paymentStatus && order.paymentStatus !== 'paid')}
                         aria-label={`Status of order ${order.id}`}
                       >
                         {ORDER_STATUSES.map(({ value, label }) => <option key={value} value={value}>{label}</option>)}
                       </select>
+                      {order.paymentStatus && <span className="muted admin-product-brand">Payment: {order.paymentStatus}</span>}
                     </td>
                     <td>
                       <button

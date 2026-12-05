@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { api, money } from '../api.js';
 import { useCart } from '../context/CartContext.jsx';
 import { useSettings } from '../context/SettingsContext.jsx';
@@ -13,7 +13,7 @@ export default function Checkout() {
     robots: 'noindex,nofollow',
   });
   const { items, subtotal, clear } = useCart();
-  const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
   const [form, setForm] = useState({ name: '', email: '', address: '' });
   const [termsAccepted, setTermsAccepted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -36,9 +36,8 @@ export default function Checkout() {
     setSubmitting(true);
     setError('');
     try {
-      const order = await api.placeOrder({ items: items.map(({ id, variantId, qty }) => ({ id, variantId, qty })), customer: form });
-      clear();
-      navigate(`/order/${order.id}`, { state: order });
+      const session = await api.createCheckoutSession({ items: items.map(({ id, variantId, qty }) => ({ id, variantId, qty })), customer: form });
+      window.location.assign(session.url);
     } catch (err) {
       setError(err.message);
     } finally {
@@ -75,10 +74,10 @@ export default function Checkout() {
           <input type="checkbox" required checked={termsAccepted} onChange={(e) => setTermsAccepted(e.target.checked)} />
           <span>I have read and accept the <Link to="/terms">Terms &amp; curation disclosure</Link>.</span>
         </label>
-        <p className="muted small">Demo store: no payment is taken. Integrate Stripe/PayPal here for production.</p>
+        {searchParams.get('payment') === 'cancelled' && <p className="note">Payment was cancelled. Your cart is unchanged; you can try again when ready.</p>}
         {error && <p className="error">{error}</p>}
         <button className="btn btn-block" disabled={submitting}>
-          {submitting ? 'Placing order…' : `Place order · ${money(subtotal + shipping, currency)}`}
+          {submitting ? 'Connecting to secure checkout…' : `Pay securely with Stripe · ${money(subtotal + shipping, currency)}`}
         </button>
       </form>
       <aside className="summary">
