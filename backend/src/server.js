@@ -11,11 +11,13 @@ import { runTrendAgent } from './trends/agent.js';
 import { loadSettings, retailPrice, shippingFor } from './pricing.js';
 import { createOrderLine, OrderLineError } from './order-lines.js';
 import { publicProduct } from './public-product.js';
+import { buildRobotsTxt, buildSitemapXml, normalizeSiteUrl, renderSeoDocument } from './seo.js';
 
 const PORT = Number(process.env.PORT) || 4000;
 const ADMIN_TOKEN = process.env.ADMIN_TOKEN || '';
 const SCAN_INTERVAL_HOURS = Number(process.env.SCAN_INTERVAL_HOURS) || 0;
 const TREND_INTERVAL_HOURS = Number(process.env.TREND_INTERVAL_HOURS) || 0;
+const SITE_URL = normalizeSiteUrl(process.env.PUBLIC_SITE_URL);
 const STATIC_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'frontend', 'dist');
 
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon', '.json': 'application/json' };
@@ -233,9 +235,19 @@ async function serveStatic(req, res, pathname) {
   try {
     let file = path.join(STATIC_DIR, path.normalize(pathname).replace(/^(\.\.[/\\])+/, ''));
     if (!file.startsWith(STATIC_DIR) || !(await stat(file).catch(() => null))?.isFile()) file = path.join(STATIC_DIR, 'index.html'); // SPA fallback
-    const data = await readFile(file);
+    let data = await readFile(file, 'utf8');
+    let status = 200;
+    if (path.basename(file) === 'index.html') {
+      const productMatch = pathname.match(/^\/product\/([\w-]+)$/);
+      const product = productMatch
+        ? catalog.products.find((item) => item.id === decodeURIComponent(productMatch[1]))
+        : null;
+      const result = renderSeoDocument(data, pathname, product, SITE_URL);
+      data = result.document;
+      status = result.status;
+    }
     const cache = file.includes(`${path.sep}assets${path.sep}`) ? 'public, max-age=31536000, immutable' : 'no-cache';
-    res.writeHead(200, { 'Content-Type': MIME[path.extname(file)] || 'application/octet-stream', 'Cache-Control': cache });
+    res.writeHead(status, { 'Content-Type': MIME[path.extname(file)] || 'application/octet-stream', 'Cache-Control': cache });
     res.end(data);
   } catch {
     res.writeHead(404, { 'Content-Type': 'text/plain' });
@@ -246,6 +258,14 @@ async function serveStatic(req, res, pathname) {
 async function handle(req, res) {
   const { pathname, searchParams } = new URL(req.url, `http://${req.headers.host}`);
   if (req.method === 'OPTIONS') return send(res, 204, {});
+  if (req.method === 'GET' && pathname === '/robots.txt') {
+    res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'public, max-age=3600' });
+    return res.end(buildRobotsTxt(SITE_URL));
+  }
+  if (req.method === 'GET' && pathname === '/sitemap.xml') {
+    res.writeHead(200, { 'Content-Type': 'application/xml; charset=utf-8', 'Cache-Control': 'public, max-age=3600' });
+    return res.end(buildSitemapXml(catalog.products, SITE_URL));
+  }
   if (!pathname.startsWith('/api/')) return serveStatic(req, res, pathname);
 
   const route = `${req.method} ${pathname}`;

@@ -1,0 +1,13 @@
+# Mason Rouge
+
+> Mason Rouge is an independent curation service for premium leather bags for women and men.
+
+The catalogue brings together products from independent brands and retailers. Curated products are ordered from the brand's or retailer's official website after a customer places an order with Mason Rouge. Mason Rouge is not affiliated with or endorsed by those brands unless a page expressly says otherwise.
+
+## Public pages
+
+- [Shop the catalogue](https://masonrouge.com/)
+- [Terms and curation disclosure](https://masonrouge.com/terms)
+- [XML sitemap](https://masonrouge.com/sitemap.xml)
+
+Product details, prices, variants, and availability can change. Refer to the product page for current information and its curation disclosure.

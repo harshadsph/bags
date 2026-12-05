@@ -1,9 +1,16 @@
 import { Link, useLocation, useParams } from 'react-router-dom';
 import { money } from '../api.js';
 import { useSettings } from '../context/SettingsContext.jsx';
+import { useSeo } from '../seo.js';
 
 export default function OrderSuccess() {
   const { id } = useParams();
+  useSeo({
+    title: 'Order Confirmation | Mason Rouge',
+    description: 'Your Mason Rouge order confirmation.',
+    canonicalPath: `/order/${encodeURIComponent(id)}`,
+    robots: 'noindex,nofollow',
+  });
   const order = useLocation().state;
   const { curatedLeadTime } = useSettings();
   return (

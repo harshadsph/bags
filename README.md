@@ -31,6 +31,16 @@ npm run dev:web          # SPA on http://localhost:5173 (proxies /api to :4000)
 
 Production: `npm run build && ADMIN_TOKEN=... npm start` — the backend serves `frontend/dist` and the API on one port. Without `ADMIN_TOKEN` the admin page and scan endpoint are disabled.
 
+## Search and AI discovery
+
+- The backend serves `robots.txt` and a sitemap generated from the current product catalogue. The sitemap includes the shop, terms, and product pages; checkout, order, and admin routes are marked `noindex`.
+- Product requests receive server-generated titles, descriptions, canonical URLs, Open Graph metadata, Product structured data, and a no-JavaScript product summary. The React app updates the page metadata when navigating without a full reload.
+- `frontend/public/llms.txt` is an optional plain-text guide for AI crawlers; it is supplementary and does not replace public crawlable pages or the sitemap.
+- Set `PUBLIC_SITE_URL=https://masonrouge.com` in the production service environment. It controls canonical URLs and the sitemap/robots host. The site must be publicly reachable over HTTPS for crawlers to use these resources.
+- After deployment, verify `https://masonrouge.com/`, `/robots.txt`, `/sitemap.xml`, and a live `/product/<id>` URL return the expected content. Submit the sitemap in Google Search Console and Bing Webmaster Tools, then monitor indexing and crawl errors.
+
+The product schema intentionally does not mark up ratings collected from other retailers as Mason Rouge customer reviews. Keep product prices, availability, descriptions, and any future business/contact details accurate and current.
+
 ## Deploy updates to AWS Lightsail
 
 The Node backend serves the built React frontend, so both deploy together on the Lightsail instance. These steps assume the app is installed at `/opt/maison-rouge/app`, runs as the `maison-rouge` systemd service, and stores runtime JSON data outside the Git checkout using `DATA_DIR`.
@@ -73,6 +83,8 @@ The backend has no npm dependencies to install. Do not restart the service if th
 
 ### 3. Restart and verify
 
+Before using the domain for customers or search indexing, point the domain's DNS records to the Lightsail instance, configure the web proxy to redirect HTTP to HTTPS and proxy the canonical hostname to `127.0.0.1:4000`, and install a valid TLS certificate. Set `PUBLIC_SITE_URL=https://masonrouge.com` in `/etc/maison-rouge.env`, and allow inbound ports 80 and 443 in the Lightsail firewall. Keep port 4000 closed to public traffic.
+
 ```bash
 sudo systemctl restart maison-rouge
 sudo systemctl status maison-rouge --no-pager
@@ -85,7 +97,7 @@ The health check should return `{"ok":true}`. If the service is not healthy, ins
 sudo journalctl -u maison-rouge -n 100 --no-pager
 ```
 
-With Nginx configured to proxy port 80 to `127.0.0.1:4000`, and inbound HTTP enabled in the Lightsail firewall, access an IP-only deployment at `http://<LIGHTSAIL_IP>`. Keep port 4000 closed to public traffic. IP-only access uses unencrypted HTTP: use it for testing, not for admin sign-in or sensitive customer data. Configure a domain and HTTPS before handling real orders.
+For initial testing, an IP-only deployment can be accessed at `http://<LIGHTSAIL_IP>` with the proxy and inbound HTTP configured. IP-only access uses unencrypted HTTP: use it for testing, not for admin sign-in or sensitive customer data. Do not submit the site to search engines until the canonical HTTPS domain and certificate are working.
 
 ### Rotate the admin token on Lightsail
 

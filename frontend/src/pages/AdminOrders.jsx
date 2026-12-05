@@ -1,6 +1,7 @@
 import { Fragment, useCallback, useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, money } from '../api.js';
+import { useSeo } from '../seo.js';
 
 const TOKEN_KEY = 'maison-rouge-admin';
 const STATUSES = [
@@ -88,6 +89,12 @@ function OrderDetails({ order }) {
 }
 
 export default function AdminOrders() {
+  useSeo({
+    title: 'Admin Orders | Mason Rouge',
+    description: 'Mason Rouge order administration.',
+    canonicalPath: '/admin/orders',
+    robots: 'noindex,nofollow',
+  });
   const [token, setToken] = useState(() => sessionStorage.getItem(TOKEN_KEY) || '');
   const [input, setInput] = useState('');
   const [orders, setOrders] = useState(null);

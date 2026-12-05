@@ -3,8 +3,15 @@ import { Link, useNavigate } from 'react-router-dom';
 import { api, money } from '../api.js';
 import { useCart } from '../context/CartContext.jsx';
 import { useSettings } from '../context/SettingsContext.jsx';
+import { useSeo } from '../seo.js';
 
 export default function Checkout() {
+  useSeo({
+    title: 'Checkout | Mason Rouge',
+    description: 'Complete your Mason Rouge order.',
+    canonicalPath: '/checkout',
+    robots: 'noindex,nofollow',
+  });
   const { items, subtotal, clear } = useCart();
   const navigate = useNavigate();
   const [form, setForm] = useState({ name: '', email: '', address: '' });

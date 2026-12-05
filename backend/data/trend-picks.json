@@ -1,31 +1,48 @@
 {
-  "generatedAt": "2026-11-29T09:21:15.480Z",
+  "generatedAt": "2026-12-05T11:58:24.528Z",
   "activeTrends": [
+    "Crossbody & sling bags",
     "Mini & micro bags",
     "Suede",
-    "Clutches and Under-the-Arm Pouches"
+    "Clutches & pouches",
+    "Oversized totes"
   ],
   "tags": {
     "mansur-gavriel-15558839402569": [
+      "Crossbody & sling bags",
       "Suede"
     ],
     "polene-9884876112205": [
       "Mini & micro bags"
     ],
+    "portland-leather-6980629790802": [
+      "Crossbody & sling bags"
+    ],
     "mansur-gavriel-15558772293705": [
+      "Crossbody & sling bags",
       "Suede"
     ],
     "polene-9884884336973": [
       "Mini & micro bags"
     ],
+    "cuyana-15219772588398": [
+      "Mini & micro bags"
+    ],
     "portland-leather-4473414844498": [
+      "Crossbody & sling bags",
       "Mini & micro bags"
     ],
     "polene-9884927820109": [
       "Mini & micro bags"
     ],
+    "portland-leather-7415880220754": [
+      "Crossbody & sling bags"
+    ],
     "mansur-gavriel-15347398344777": [
       "Suede"
+    ],
+    "demellier-14885408735609": [
+      "Crossbody & sling bags"
     ],
     "polene-9884917236045": [
       "Mini & micro bags"
@@ -38,10 +55,16 @@
     ],
     "mansur-gavriel-4438607331401": [
       "Mini & micro bags",
-      "Clutches and Under-the-Arm Pouches"
+      "Clutches & pouches"
+    ],
+    "demellier-15312098460025": [
+      "Crossbody & sling bags"
     ],
     "polene-6944316489839": [
       "Mini & micro bags"
+    ],
+    "portland-leather-4810011443282": [
+      "Crossbody & sling bags"
     ],
     "bennett-winch-8103699120379": [
       "Suede"
@@ -49,37 +72,62 @@
     "polene-9709646610765": [
       "Mini & micro bags"
     ],
-    "cuyana-15219772588398": [
-      "Mini & micro bags"
+    "demellier-14885408866681": [
+      "Crossbody & sling bags"
     ],
     "polene-6944316555375": [
       "Mini & micro bags"
     ],
+    "portland-leather-7513344671826": [
+      "Crossbody & sling bags"
+    ],
     "polene-6944316457071": [
       "Mini & micro bags"
     ],
+    "portland-leather-7700138917970": [
+      "Crossbody & sling bags"
+    ],
+    "portland-leather-7700589346898": [
+      "Crossbody & sling bags"
+    ],
     "mansur-gavriel-6703408087113": [
-      "Clutches and Under-the-Arm Pouches"
+      "Clutches & pouches",
+      "Oversized totes"
     ],
     "cuyana-14739910394222": [
       "Mini & micro bags"
+    ],
+    "portland-leather-7111036010578": [
+      "Crossbody & sling bags"
     ],
     "bennett-winch-15843369124214": [
       "Suede"
     ],
     "mansur-gavriel-15398003572809": [
-      "Clutches and Under-the-Arm Pouches"
+      "Clutches & pouches"
     ],
-    "portland-leather-6937831669842": [
-      "Clutches and Under-the-Arm Pouches"
+    "portland-leather-7518300930130": [
+      "Crossbody & sling bags"
     ],
-    "portland-leather-7700189118546": [
-      "Clutches and Under-the-Arm Pouches"
+    "saddleback-15897029968158": [
+      "Crossbody & sling bags"
     ],
-    "portland-leather-4697461227602": [
-      "Mini & micro bags"
+    "portland-leather-7494157795410": [
+      "Crossbody & sling bags"
     ],
-    "cuyana-15219773276526": [
+    "demellier-15944571158905": [
+      "Crossbody & sling bags"
+    ],
+    "demellier-15944571093369": [
+      "Crossbody & sling bags"
+    ],
+    "demellier-15944571027833": [
+      "Crossbody & sling bags"
+    ],
+    "demellier-15944570831225": [
+      "Crossbody & sling bags"
+    ],
+    "polene-10351003599181": [
       "Mini & micro bags"
     ],
     "bennett-winch-15843380658550": [
@@ -95,120 +143,689 @@
       "Suede"
     ],
     "cuyana-15219772621166": [
-      "Suede"
+      "Suede",
+      "Oversized totes"
     ],
     "mansur-gavriel-15469713326153": [
       "Suede"
     ],
-    "saddleback-15932590227742": [
-      "Clutches and Under-the-Arm Pouches"
+    "saddleback-15932602745118": [
+      "Clutches & pouches"
     ],
     "cuyana-15219775013230": [
       "Mini & micro bags",
-      "Clutches and Under-the-Arm Pouches"
+      "Clutches & pouches"
     ],
     "cuyana-15219774947694": [
-      "Clutches and Under-the-Arm Pouches"
+      "Clutches & pouches"
+    ],
+    "cuyana-14981930975598": [
+      "Oversized totes"
     ]
   },
   "items": [
     {
-      "id": "portland-leather-6937831669842",
-      "name": "Utility Bag",
+      "id": "portland-leather-7462945652818",
+      "name": "'Almost Perfect' August Tote",
       "brand": "Portland Leather",
-      "category": "clutches",
-      "gender": "women",
+      "category": "totes",
+      "gender": "men",
       "color": null,
       "material": "Leather",
-      "description": "Beat that bottom-of-the-tote clutter with our versatile Utility Bag Modeled after our traditional Makeup Bags, adjusted for a more all-purpose shape Top-zip closure Spacious interior makes staying organized a breeze",
-      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-nutmeg-PLG-WO-1.jpg?v=1774632247&width=480",
+      "description": "Your perfect companion for bustling workdays, farmers' market trips, and spontaneous getaways Large interior pocket Convenient interior snap key loop Available in 2 sizes Organize your belongings by adding a Canvas Purse Organizer",
+      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/august-tote-medium-nutmeg-2022-Edit_9354df85-23b6-4028-ae71-f6ff6a124fb2.jpg?v=1775504074&width=480",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-nutmeg-PLG-WO-1.jpg?v=1774632247&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-chili-red-UTL-CRD-BAG-wo-1-PDP_Product__Image.jpg?v=1790097761&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-taupe-portland-leather-wo-1.jpg?v=1778873336&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/utility-bag-deep-water-PLG-WO-1.jpg?v=1774632247&width=900"
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/august-tote-medium-nutmeg-2022-Edit_9354df85-23b6-4028-ae71-f6ff6a124fb2.jpg?v=1775504074&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/august-tote-nutmeg-medium-wo-PLG-1.jpg?v=1776709799&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/august-tote-madrone-medium-wo-PLG-1.jpg?v=1776379665&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/august-tote-meadow-medium-wo-PLG-1.jpg?v=1776379665&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/august-tote-coldbrew-medium-wo-PLG-1.jpg?v=1776717127&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/august-tote-bacalar-medium-wo-PLG-1.jpg?v=1776379665&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/august-tote-cobalt-medium-wo-PLG-1.jpg?v=1776717127&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/august-tote-medium-chocolate-brown-wo-PLG-1.jpg?v=1776379665&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/august-tote-plum-medium-wo-PLG-1.jpg?v=1776379665&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/august-tote-black-medium-wo-PLG-1.jpg?v=1776379665&width=900"
       ],
       "retailer": "Portland Leather Goods",
-      "sourceUrl": "https://www.portlandleathergoods.com/products/utility-bag",
-      "sourcePrice": 40,
+      "sourceUrl": "https://www.portlandleathergoods.com/products/almost-perfect-august-tote",
+      "sourcePrice": 110,
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Mini & micro bags",
-        "Clutches and Under-the-Arm Pouches"
+        "Crossbody & sling bags",
+        "Oversized totes"
       ]
     },
     {
-      "id": "portland-leather-7700189118546",
-      "name": "Clover Pouch",
+      "id": "portland-leather-7518300930130",
+      "name": "'Almost Perfect' Sally Sling Bag",
       "brand": "Portland Leather",
-      "category": "clutches",
+      "category": "crossbody",
       "gender": "women",
-      "color": null,
+      "color": "Coldbrew",
       "material": "Leather",
-      "description": "Your lucky little catch-all Full zipper closure with a leather pull tab Finished with a fire branded tree logo tab Available in 2 sizes",
-      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-coldbrew-PCH-CDB-CVS-wo-1-PDP_Product__Image.jpg?v=1795217979&width=480",
+      "description": "The perfect bag that keeps essentials close and your hands free Zipper flap opening designed for easy access Inner pocket for clutter-free storage Designed to be worn on the front or back Adjustable strap: 36.5\"-56.5\"",
+      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-coldbrew-plg-wo-1.jpg?v=1775504705&width=900",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-coldbrew-PCH-CDB-CVS-wo-1-PDP_Product__Image.jpg?v=1795217979&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-moon-rock-PCH-MRK-CVS-wo-1-PDP_Product__Image.jpg?v=1795217365&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-nutmeg-PCH-NUT-CVS-wo-1-PDP_Product__Image.jpg?v=1795217799&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/clover-pouch-small-safira-PCH-SAF-CVS-wo-1-PDP_Product__Image.jpg?v=1795217379&width=900"
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-coldbrew-plg-wo-1.jpg?v=1775504705&width=900"
+      ],
+      "variants": [
+        {
+          "id": "42263508058194",
+          "color": "Coldbrew",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-coldbrew-plg-wo-1.jpg?v=1775504705&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-coldbrew-plg-wo-1.jpg?v=1775504705&width=900"
+          ]
+        },
+        {
+          "id": "42263508156498",
+          "color": "Black",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-black-plg-wo-1.jpg?v=1775504705&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-black-plg-wo-1.jpg?v=1775504705&width=900"
+          ]
+        },
+        {
+          "id": "42892037161042",
+          "color": "Planetary",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-planetary-SLNG-PNT-SAL-wo-1-PDP_Product__Image.jpg?v=1794446351&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-planetary-SLNG-PNT-SAL-wo-1-PDP_Product__Image.jpg?v=1794446351&width=900"
+          ]
+        },
+        {
+          "id": "42892037193810",
+          "color": "Pebbled Olive",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-pebbled-olive-SLNG-POLV-SAL-wo-1-PDP_Product__Image.jpg?v=1794446472&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-pebbled-olive-SLNG-POLV-SAL-wo-1-PDP_Product__Image.jpg?v=1794446472&width=900"
+          ]
+        },
+        {
+          "id": "42263508123730",
+          "color": "Asheville",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-asheville-plg-wo-1.jpg?v=1775504705&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-asheville-plg-wo-1.jpg?v=1775504705&width=900"
+          ]
+        },
+        {
+          "id": "42263508090962",
+          "color": "Cognac",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-cognac-wo-1.jpg?v=1775504705&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-cognac-wo-1.jpg?v=1775504705&width=900"
+          ]
+        },
+        {
+          "id": "42263508189266",
+          "color": "Chili Red",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-chili-red-plg-wo-1.jpg?v=1776716002&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-chili-red-plg-wo-1.jpg?v=1776716002&width=900"
+          ]
+        },
+        {
+          "id": "42399188058194",
+          "color": "Cactus",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-cactus-plg-wo-1.jpg?v=1785358587&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-cactus-plg-wo-1.jpg?v=1785358587&width=900"
+          ]
+        },
+        {
+          "id": "42263508320338",
+          "color": "Molino Blue",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-molino-blue-plg-wo-1.jpg?v=1775504705&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-molino-blue-plg-wo-1.jpg?v=1775504705&width=900"
+          ]
+        },
+        {
+          "id": "42263508222034",
+          "color": "Sea Glass",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-sea-glass-plg-wo-1.jpg?v=1775504705&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-sea-glass-plg-wo-1.jpg?v=1775504705&width=900"
+          ]
+        },
+        {
+          "id": "42263508287570",
+          "color": "Pebbled Bone",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-pebbled-bone-plg-wo-1.jpg?v=1775504705&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-pebbled-bone-plg-wo-1.jpg?v=1775504705&width=900"
+          ]
+        },
+        {
+          "id": "42263508254802",
+          "color": "Plum",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-plum-plg-wo-1_1.jpg?v=1776716002&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-plum-plg-wo-1_1.jpg?v=1776716002&width=900"
+          ]
+        },
+        {
+          "id": "42399188090962",
+          "color": "Oatmilk",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-oatmilk-plg-wo-1.jpg?v=1778606773&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-oatmilk-plg-wo-1.jpg?v=1778606773&width=900"
+          ]
+        },
+        {
+          "id": "42399188123730",
+          "color": "Wild Rose",
+          "sourcePrice": 88,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-wild-rose-plg-wo-1.jpg?v=1778606815&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/sally-sling-bag-wild-rose-plg-wo-1.jpg?v=1778606815&width=900"
+          ]
+        }
       ],
       "retailer": "Portland Leather Goods",
-      "sourceUrl": "https://www.portlandleathergoods.com/products/clover-pouch",
-      "sourcePrice": 42,
+      "sourceUrl": "https://www.portlandleathergoods.com/products/almost-perfect-sally-sling-bag",
+      "sourcePrice": 88,
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Mini & micro bags",
-        "Clutches and Under-the-Arm Pouches"
+        "Crossbody & sling bags"
       ]
     },
     {
-      "id": "portland-leather-7476407763026",
-      "name": "Small Leather Crossbody Strap",
+      "id": "saddleback-15897029968158",
+      "name": "10\" Convertible Crossbody",
+      "brand": "Saddleback",
+      "category": "backpacks",
+      "gender": "women",
+      "color": "Black",
+      "material": "Leather",
+      "description": "Convertible Crossbody Design This compact crossbody / backpack might be small, but it’s packed with features. The original prototype was just a crossbody, but someone said, \"hey, it'd be cool if you could also wear it as a backpack if you wanted\"... hence, the backpack mode. The interior compartment has space for a tablet, small book, or all your daily essentials. Adjustable leather shoulder straps. The tumbled leather gets softer and develops a really nice patina over time, becoming uniquely yours with every use. --- Full-Grain Leather The 10” Convertible Crossbody is made from full-grain…",
+      "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/29949_source_1731533966.jpg?v=1790393114&width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/29949_source_1731533966.jpg?v=1790393114&width=900"
+      ],
+      "variants": [
+        {
+          "id": "59967900123422",
+          "color": "Black",
+          "sourcePrice": 249,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/29949_source_1731533966.jpg?v=1790393114&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/29949_source_1731533966.jpg?v=1790393114&width=900"
+          ]
+        },
+        {
+          "id": "59967900156190",
+          "color": "Chestnut",
+          "sourcePrice": 249,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/29950_source_1732638102.jpg?v=1790393114&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/29950_source_1732638102.jpg?v=1790393114&width=900"
+          ]
+        },
+        {
+          "id": "59967900188958",
+          "color": "Dark Coffee Brown",
+          "sourcePrice": 249,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/29951_source_1731533966.jpg?v=1790393114&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/29951_source_1731533966.jpg?v=1790393114&width=900"
+          ]
+        },
+        {
+          "id": "59967900221726",
+          "color": "Tobacco",
+          "sourcePrice": 249,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/29952_source_1731533966.jpg?v=1790393114&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/29952_source_1731533966.jpg?v=1790393114&width=900"
+          ]
+        }
+      ],
+      "retailer": "Saddleback Leather",
+      "sourceUrl": "https://www.saddlebackleather.com/products/10-convertible-crossbody",
+      "sourcePrice": 249,
+      "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Crossbody & sling bags"
+      ]
+    },
+    {
+      "id": "saddleback-15897140592926",
+      "name": "Concealed Carry Leather Tote",
+      "brand": "Love 41",
+      "category": "totes",
+      "gender": "women",
+      "color": "Black",
+      "material": "Leather",
+      "description": "Introductory price-Hurry get yours before the price goes up. Manufactured to the highest quality standards The Love 41 Crossbody Concealed Leather Tote is made from full-grain (i.e. super tough!) leather. This bag is both beautiful and durable because it has been crafted to the highest quality standards in Old Mexico. --- Materials Unlike our hair, cows are waterproof, right? That’s because the top part of their hide has tightly woven fibers. Our leather is produced keeping all of the natural grain intact (the reason it is called full-grain leather). No scars are shaven or sanded off because…",
+      "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/Conceal-Tote-02__10130.jpg?v=1790393941&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/Conceal-Tote-02__10130.jpg?v=1790393941&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/ConcealCarryToteCH2_1__73028.jpg?v=1790393940&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/ConcealCarryToteCH1_1__31320.jpg?v=1790393940&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/ConcealCarryToteCH3_1__39857.jpg?v=1790393939&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/ConcealCarryToteCH4_1__91160.jpg?v=1790393940&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/ConcealCarryToteTB1_1__71205.jpg?v=1790393940&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/ConcealCarryToteTB2_1__81507.jpg?v=1790393940&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/ConcealCarryToteTB3_1__54328.jpg?v=1790393939&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/ConcealCarryToteTB4__11600.jpg?v=1790393940&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/Conceal-Tote-04__22124.jpg?v=1790393940&width=900"
+      ],
+      "variants": [
+        {
+          "id": "59968522289438",
+          "color": "Black",
+          "sourcePrice": 199,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": null,
+          "images": []
+        },
+        {
+          "id": "59968522354974",
+          "color": "Dark Coffee",
+          "sourcePrice": 199,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": null,
+          "images": []
+        },
+        {
+          "id": "59968522322206",
+          "color": "Chestnut",
+          "sourcePrice": 199,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/30037_source_1744131719.jpg?v=1790393939&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/30037_source_1744131719.jpg?v=1790393939&width=900"
+          ]
+        },
+        {
+          "id": "59968522387742",
+          "color": "Tobacco",
+          "sourcePrice": 199,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/30039_source_1744131719.jpg?v=1790393939&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/30039_source_1744131719.jpg?v=1790393939&width=900"
+          ]
+        }
+      ],
+      "retailer": "Saddleback Leather",
+      "sourceUrl": "https://www.saddlebackleather.com/products/concealed-carry-leather-tote",
+      "sourcePrice": 199,
+      "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Crossbody & sling bags"
+      ]
+    },
+    {
+      "id": "portland-leather-7705492717650",
+      "name": "Teeny Tiny Koala Keychain",
+      "brand": "Portland Leather",
+      "category": "handbags",
+      "gender": "women",
+      "color": "Chestnut",
+      "material": "Leather",
+      "description": "A mini take on your favorite handbag! Magnetic snap closure and PLG logo add the perfect finishing touches Petite swivel lobster clasp to clip wherever you need a little extra charm Fits must-haves like keys, lip balm, jewelry, and other small trinkets Looking for something bigger? Explore our Best Sellers Collection !",
+      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-chestnut-KEY-CHS-KOA-1-PDP_Product__Image.jpg?v=1796023752&width=900",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-chestnut-KEY-CHS-KOA-1-PDP_Product__Image.jpg?v=1796023752&width=900"
+      ],
+      "variants": [
+        {
+          "id": "42932869660754",
+          "color": "Chestnut",
+          "sourcePrice": 38,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-chestnut-KEY-CHS-KOA-1-PDP_Product__Image.jpg?v=1796023752&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-chestnut-KEY-CHS-KOA-1-PDP_Product__Image.jpg?v=1796023752&width=900"
+          ]
+        },
+        {
+          "id": "42932869791826",
+          "color": "Plum",
+          "sourcePrice": 38,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-plum-KEY-PLM-KOA-1-PDP_Product__Image.jpg?v=1796023794&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-plum-KEY-PLM-KOA-1-PDP_Product__Image.jpg?v=1796023794&width=900"
+          ]
+        },
+        {
+          "id": "42932869824594",
+          "color": "Bacalar",
+          "sourcePrice": 38,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-bacalar-KEY-BAC-KOA-1-PDP_Product__Image.jpg?v=1796023839&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-bacalar-KEY-BAC-KOA-1-PDP_Product__Image.jpg?v=1796023839&width=900"
+          ]
+        },
+        {
+          "id": "42932869857362",
+          "color": "Cobalt",
+          "sourcePrice": 38,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-cobalt-KEY-CBT-KOA-1-PDP_Product__Image.jpg?v=1796024032&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-cobalt-KEY-CBT-KOA-1-PDP_Product__Image.jpg?v=1796024032&width=900"
+          ]
+        },
+        {
+          "id": "42932869627986",
+          "color": "Nutmeg",
+          "sourcePrice": 38,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-nutmeg-KEY-NUT-KOA-1-PDP_Product__Image.jpg?v=1796023960&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-nutmeg-KEY-NUT-KOA-1-PDP_Product__Image.jpg?v=1796023960&width=900"
+          ]
+        },
+        {
+          "id": "42932869759058",
+          "color": "Orchid",
+          "sourcePrice": 38,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-orchid-KEY-ORC-KOA-1-PDP_Product__Image.jpg?v=1796024153&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-orchid-KEY-ORC-KOA-1-PDP_Product__Image.jpg?v=1796024153&width=900"
+          ]
+        },
+        {
+          "id": "42932869726290",
+          "color": "Pebbled--black",
+          "sourcePrice": 38,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-pebbled-black-KEY-PBK-KOA-1-PDP_Product__Image.jpg?v=1796023732&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-pebbled-black-KEY-PBK-KOA-1-PDP_Product__Image.jpg?v=1796023732&width=900"
+          ]
+        },
+        {
+          "id": "42932993589330",
+          "color": "Ruby",
+          "sourcePrice": 38,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-ruby-KEY-RUB-KOA-1-PDP_Product__Image.jpg?v=1796023765&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-ruby-KEY-RUB-KOA-1-PDP_Product__Image.jpg?v=1796023765&width=900"
+          ]
+        },
+        {
+          "id": "42932869922898",
+          "color": "Iris",
+          "sourcePrice": 38,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-iris-KEY-IRI-KOA-1-PDP_Product__Image.jpg?v=1796023824&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-iris-KEY-IRI-KOA-1-PDP_Product__Image.jpg?v=1796023824&width=900"
+          ]
+        },
+        {
+          "id": "42932869693522",
+          "color": "Coldbrew",
+          "sourcePrice": 38,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-coldbrew-KEY-CDB-KOA-1-PDP_Product__Image.jpg?v=1796023810&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-coldbrew-KEY-CDB-KOA-1-PDP_Product__Image.jpg?v=1796023810&width=900"
+          ]
+        },
+        {
+          "id": "42932869890130",
+          "color": "Lagoon",
+          "sourcePrice": 38,
+          "sourceCurrency": "USD",
+          "available": false,
+          "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-lagoon-KEY-LGN-KOA-1-PDP_Product__Image.jpg?v=1796024187&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/0712/1227/files/teeny-tiny-koala-keychain-lagoon-KEY-LGN-KOA-1-PDP_Product__Image.jpg?v=1796024187&width=900"
+          ]
+        }
+      ],
+      "retailer": "Portland Leather Goods",
+      "sourceUrl": "https://www.portlandleathergoods.com/products/teeny-tiny-koala-keychain",
+      "sourcePrice": 38,
+      "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Crossbody & sling bags",
+        "Mini & micro bags",
+        "Clutches & pouches"
+      ]
+    },
+    {
+      "id": "portland-leather-7494157795410",
+      "name": "Bucket Bag",
       "brand": "Portland Leather",
       "category": "crossbody",
       "gender": "women",
       "color": null,
       "material": "Leather",
-      "description": "Take your bag to the next level by adding a Crossbody strap Adjustable length Secure buckle fastener Petite swivel lobster clasps Compatible replacement for most crossbody bags *Discount codes cannot be applied to this product.",
-      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/crossbody-strap-16mm-nutmeg-PLG-WO-02.jpg?v=1776267828&width=480",
+      "description": "Our classic Bucket Bag is an effortless, everyday option! Relaxed leather drawstring opening with brass-toned grommets Ample carrying capacity plus interior pocket Choose your fit with the adjustable crossbody strap Available in two sizes",
+      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/bucket-bag-small-coldbrew-portland-leather-wo-1_grom.jpg?v=1775863223&width=480",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/crossbody-strap-16mm-nutmeg-PLG-WO-02.jpg?v=1776267828&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/crossbody-strap-16mm-plum-PLG-WO-02.jpg?v=1776267828&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/crossbody-strap-16mm-coldbrew-PLG-WO-02.jpg?v=1776267828&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/crossbody-strap-16mm-night-owl-PLG-WO-02.jpg?v=1776267828&width=900"
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/bucket-bag-small-coldbrew-portland-leather-wo-1_grom.jpg?v=1775863223&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/bucket-bag-small-boreal-portland-leather-wo-1_grom.jpg?v=1775863223&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/bucket-bag-small-sienna-portland-leather-wo-1_grom.jpg?v=1775863223&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/bucket-bag-small-plum-portland-leather-wo-1_grom.jpg?v=1775757187&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/small-bucket-bag-asheville-WO-1.jpg?v=1778880401&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/bucket-bag-small-nutmeg-portland-leather-wo-1_grom.jpg?v=1775863223&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/bucket-bag-small-bacalar-portland-leather-wo-1_grom.jpg?v=1775863223&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/bucket-bag-small-orchid-portland-leather-wo-1_grom.jpg?v=1775863223&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/bucket-bag-small-pebbled-black-portland-leather-wo-1_grom.jpg?v=1775863223&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/1227/files/small-bucket-bag-cobalt-WO-1.jpg?v=1778880087&width=900"
       ],
       "retailer": "Portland Leather Goods",
-      "sourceUrl": "https://www.portlandleathergoods.com/products/small-leather-crossbody-strap",
-      "sourcePrice": 34,
+      "sourceUrl": "https://www.portlandleathergoods.com/products/bucket-bag",
+      "sourcePrice": 132,
       "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Crossbody & sling bags"
+      ]
+    },
+    {
+      "id": "demellier-15944571158905",
+      "name": "The Small Stockholm",
+      "brand": "DeMellier",
+      "category": "crossbody",
+      "gender": "women",
+      "color": null,
+      "material": "Leather",
+      "description": "The intricate snake-effect pattern in warm tobacco tones brings distinctive character to this compact leather shoulder bag. The Small Stockholm's softly curved, bowling-inspired silhouette creates an elegant contrast between expressive texture and refined proportions. Elongated tubular shoulder handles and a secure zip closure offer everyday practicality. Ethically handcrafted in Europe from luxurious Italian leather, this designer handbag adds a sophisticated statement to both daytime and evening looks. • Luxurious Italian leather in tobacco snake effect • Distinctive snake-effect textured…",
+      "image": "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_SnakeEffect_1.jpg?v=1795183543&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_SnakeEffect_1.jpg?v=1795183543&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_SnakeEffect_4.jpg?v=1795183543&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_SnakeEffect_3.jpg?v=1795183543&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_SnakeEffect_5.jpg?v=1795183543&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_SnakeEffect_2.jpg?v=1795183543&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/250930_AD_DeMillier_E-Comm_S31_1231_6bb988e8-a37d-4027-94a1-fd1e0f496fd4.jpg?v=1795776554&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/250930_AD_DeMillier_E-Comm_S31_0481_ef6c48b1-8609-4a0c-8070-f88d68c05e17.jpg?v=1795776528&width=900"
+      ],
+      "retailer": "DeMellier London",
+      "sourceUrl": "https://www.demellierlondon.com/products/the-small-stockholm-tobacco-snake-effect",
+      "sourcePrice": 837,
+      "sourceCurrency": "GBP",
       "trendPick": true,
       "trends": [
         "Mini & micro bags"
       ]
     },
     {
-      "id": "portland-leather-4697461227602",
-      "name": "Mini Crossbody Mystery Box",
-      "brand": "Portland Leather",
+      "id": "demellier-15944571093369",
+      "name": "The Small Stockholm",
+      "brand": "DeMellier",
       "category": "crossbody",
       "gender": "women",
       "color": null,
       "material": "Leather",
-      "description": "Whether you are buying your first Mini or adding to your stash, this is by far the funnest way to buy leather goods. MINI CROSSBODY TOTES COULD BE ANY COLOR (PICTURED OR NOT) CLASSIC OR ZIPPERED – look inside to find out! You may very well get hooked on the thrill – you’ve been warned… This just in: Mini Mystery Box multiples! You asked and we found a solution - no more repeat colors. When you order a 2 Tote + 6 Item or 3 Tote + 8 Item bundle, we will ensure that each tote is distinct. The best part? While a 2-tote Mystery Box increases your chances of receiving a “Unicorn” bag, the purchase…",
-      "image": "https://cdn.shopify.com/s/files/1/0712/1227/files/ListingGraphics_MysteryBoxCovers-August2026-Mini_MZ.jpg?v=1788456258&width=480",
+      "description": "The vibrant rouge hue brings a striking accent to the softly curved silhouette of this compact leather shoulder bag. The Small Stockholm's signature bowling-inspired shape and subtle sheen create a refined balance of bold colour and understated design. Elongated tubular shoulder handles and a secure zip closure offer everyday practicality without compromising its elegant proportions. Ethically handcrafted in Europe from buttery-soft Italian leather, this luxury handbag elevates both daytime and evening dressing. • Luxurious Italian fine grain leather in rouge • Compact, bowling-inspired…",
+      "image": "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_RougeFineGrain_1.jpg?v=1795183521&width=480",
       "images": [
-        "https://cdn.shopify.com/s/files/1/0712/1227/files/ListingGraphics_MysteryBoxCovers-August2026-Mini_MZ.jpg?v=1788456258&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/products/mini-crossbody-mystery-box-portland-leather-2.jpg?v=1773939479&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/products/mystery-box-3-mini-crossbody-tote-_8-5.jpg?v=1773939479&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/1227/products/mystery-box-1-mini-crossbody-tote-_4-portland-leather-2.jpg?v=1773939479&width=900"
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_RougeFineGrain_1.jpg?v=1795183521&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/2500x2500-1-16.png?v=1795776672&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_RougeFineGrain_4.jpg?v=1795183520&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_RougeFineGrain_3.jpg?v=1795183520&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_RougeFineGrain_5.jpg?v=1795183520&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_RougeFineGrain_2.jpg?v=1795183520&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/250930_AD_DeMillier_E-Comm_S31_1231_6bb988e8-a37d-4027-94a1-fd1e0f496fd4.jpg?v=1795776554&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/250930_AD_DeMillier_E-Comm_S31_0481_ef6c48b1-8609-4a0c-8070-f88d68c05e17.jpg?v=1795776528&width=900"
       ],
-      "retailer": "Portland Leather Goods",
-      "sourceUrl": "https://www.portlandleathergoods.com/products/mini-crossbody-tote-mystery-box",
-      "sourcePrice": 154,
-      "sourceCurrency": "USD",
+      "retailer": "DeMellier London",
+      "sourceUrl": "https://www.demellierlondon.com/products/the-small-stockholm-rouge-fine-grain",
+      "sourcePrice": 743,
+      "sourceCurrency": "GBP",
+      "trendPick": true,
+      "trends": [
+        "Mini & micro bags"
+      ]
+    },
+    {
+      "id": "demellier-15944571027833",
+      "name": "The Small Stockholm",
+      "brand": "DeMellier",
+      "category": "crossbody",
+      "gender": "women",
+      "color": null,
+      "material": "Leather",
+      "description": "The warm brown tones and soft sheen of fine grain leather enhance the gently curved silhouette of this compact shoulder bag. The Small Stockholm reimagines the collection's signature bowling-inspired shape with refined, elegant proportions. Elongated tubular shoulder handles and a secure zip closure combine distinctive design with everyday practicality. Ethically handcrafted in Europe from buttery-soft Italian leather, this luxury handbag transitions effortlessly from daytime to evening. • Luxurious Italian fine grain leather in warm brown • Compact, bowling-inspired silhouette • Soft,…",
+      "image": "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_WarmTanFineGrain_1.jpg?v=1795183492&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_WarmTanFineGrain_1.jpg?v=1795183492&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_WarmTanFineGrain_4.jpg?v=1795183492&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_WarmTanFineGrain_3.jpg?v=1795183492&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_WarmTanFineGrain_5.jpg?v=1795183492&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallStockholm_WarmTanFineGrain_2.jpg?v=1795183493&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/250930_AD_DeMillier_E-Comm_S31_1231_6bb988e8-a37d-4027-94a1-fd1e0f496fd4.jpg?v=1795776554&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/250930_AD_DeMillier_E-Comm_S31_0481_ef6c48b1-8609-4a0c-8070-f88d68c05e17.jpg?v=1795776528&width=900"
+      ],
+      "retailer": "DeMellier London",
+      "sourceUrl": "https://www.demellierlondon.com/products/the-small-stockholm-warm-brown-fine-grain",
+      "sourcePrice": 743,
+      "sourceCurrency": "GBP",
+      "trendPick": true,
+      "trends": [
+        "Mini & micro bags"
+      ]
+    },
+    {
+      "id": "demellier-15944570831225",
+      "name": "The Small Hudson",
+      "brand": "DeMellier",
+      "category": "crossbody",
+      "gender": "women",
+      "color": null,
+      "material": "Leather",
+      "description": "The distinctive black croc-effect finish lends a refined character to this compact leather handbag. The Small Hudson's sculptural proportions and signature belted detailing combine expressive texture with timeless elegance. An adjustable leather strap offers versatile shoulder and crossbody styling, while gold-plated hardware complements the embossed leather. Ethically handcrafted in Europe, this luxury crossbody bag brings understated glamour to both everyday and occasion dressing. • Luxurious Italian leather in black croc effect • Distinctive croc-effect embossed finish • Compact silhouette…",
+      "image": "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallHudson_BlackCrocEffect_1.jpg?v=1795441795&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallHudson_BlackCrocEffect_1.jpg?v=1795441795&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallHudson_BlackCrocEffect_4.jpg?v=1795441795&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallHudson_BlackCrocEffect_3.jpg?v=1795441795&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallHudson_BlackCrocEffect_5.jpg?v=1795441795&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/TheSmallHudson_BlackCrocEffect_2.jpg?v=1795441795&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/The-Small-Hudson-crossbody-bag-black-small-grain-7_92927014-73fd-43d9-a009-37299d59f9e1.jpg?v=1795778097&width=900",
+        "https://cdn.shopify.com/s/files/1/0591/4535/5438/files/The-Small-Hudson-crossbody-bag-black-small-grain-8_a9611497-be11-4ca6-8f84-f5f28e65a3bc.jpg?v=1795778097&width=900"
+      ],
+      "retailer": "DeMellier London",
+      "sourceUrl": "https://www.demellierlondon.com/products/the-small-hudson-black-croc-effect",
+      "sourcePrice": 865,
+      "sourceCurrency": "GBP",
+      "trendPick": true,
+      "trends": [
+        "Mini & micro bags"
+      ]
+    },
+    {
+      "id": "polene-10351003599181",
+      "name": "Mokki Mini - Cerise Noire Grainé",
+      "brand": "Polène",
+      "category": "handbags",
+      "gender": "women",
+      "color": "Cerise Noire Grainé",
+      "material": "Leather",
+      "description": "Au travers d'un assemblage ingénieux de trente-six pans de cuir, le modèle \"Mokki Mini\" valorise l'art du pliage avec son jeu subtil de cuirs grainé et lisse. Sous son rabat souligné d’un fermoir gravé, l’intérieur est compartimenté. Grâce à sa bandoulière adaptable maintenue par des mousquetons, le modèle suit avec fluidité le mouvement. Le nom « Mokki», emprunté à la langue finnoise, signifie « cabane ». Il traduit l’aspect réconfortant apporté par les volumes de cuir.",
+      "image": "https://cdn.shopify.com/s/files/1/1481/1628/files/packshot-front_mini-mokki-cerise-noire.png?v=1762183997&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/1481/1628/files/packshot-front_mini-mokki-cerise-noire.png?v=1762183997&width=900",
+        "https://cdn.shopify.com/s/files/1/1481/1628/files/RECO_0eb6d356-93be-4095-9343-2504132926ef.jpg?v=1792591000&width=900",
+        "https://cdn.shopify.com/s/files/1/1481/1628/files/POLENE_WINTER26_MINI-MOKKI_CERISE-NOIRE_02_2000x2800px.jpg?v=1792589500&width=900",
+        "https://cdn.shopify.com/s/files/1/1481/1628/files/POLENE_WINTER26_MINI-MOKKI_CERISE-NOIRE_03_2000x2800px_31422c77-6ca0-4c6a-9ef3-dd8e8d1e3b1d.jpg?v=1792589500&width=900"
+      ],
+      "retailer": "Polène Paris",
+      "sourceUrl": "https://www.polene-paris.com/products/mokki-mini-textured-black-cherry",
+      "sourcePrice": 480,
+      "sourceCurrency": "EUR",
       "trendPick": true,
       "trends": [
         "Mini & micro bags"
@@ -240,31 +857,6 @@
       ]
     },
     {
-      "id": "cuyana-15219773276526",
-      "name": "Pom-Pom Mini Charm",
-      "brand": "Cuyana",
-      "category": "handbags",
-      "gender": "women",
-      "color": null,
-      "material": "Leather",
-      "description": "A playful accessory for your accessories so you can personalize your favorite pieces. Designed with smaller bags in mind.",
-      "image": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_PomPomMiniCharm_Black_10733.jpg?v=1793403893&width=480",
-      "images": [
-        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_PomPomMiniCharm_Black_10733.jpg?v=1793403893&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_PomPomMiniCharm_Black_10733.jpg?v=1793403894&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_PomPomMiniCharm_Black_10736.jpg?v=1793403894&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_PomPomMiniCharm_Black_10768.jpg?v=1793403894&width=900"
-      ],
-      "retailer": "Cuyana",
-      "sourceUrl": "https://www.cuyana.com/products/pom-pom-mini-charm",
-      "sourcePrice": 105,
-      "sourceCurrency": "USD",
-      "trendPick": true,
-      "trends": [
-        "Mini & micro bags"
-      ]
-    },
-    {
       "id": "bennett-winch-15843380658550",
       "name": "Suede S.C Holdall - Marine Blue",
       "brand": "Bennett Winch",
@@ -278,11 +870,17 @@
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_SC-Holdall_Navy-Suede_Front.jpg?v=1793984079&width=900",
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_SC-Holdall_Navy-Suede_Open-Angle.jpg?v=1793984079&width=900",
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_SC-Holdall_Navy-Suede_Angle.jpg?v=1793984078&width=900",
-        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_SC-Holdall_Navy-Suede_Suit.jpg?v=1793984078&width=900"
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_SC-Holdall_Navy-Suede_Suit.jpg?v=1793984078&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_SC-Holdall_Navy-Suede_Back.jpg?v=1793984078&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_SC-Holdall_Navy-Suede_Zip.jpg?v=1793984079&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_SC-Holdall_Navy-Suede_Top-Zip.jpg?v=1793984079&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_SC-Holdall_Navy-Suede_Popper.jpg?v=1793984079&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_SC-Holdall_Navy-Suede_Fastening.jpg?v=1793984079&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_SC-Holdall_Navy-Suede_Strap.jpg?v=1793984079&width=900"
       ],
       "retailer": "Bennett Winch",
       "sourceUrl": "https://www.bennettwinch.com/products/suede-s-c-holdall-marine-blue",
-      "sourcePrice": 2900,
+      "sourcePrice": 2850,
       "sourceCurrency": "GBP",
       "trendPick": true,
       "trends": [
@@ -303,7 +901,13 @@
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Backpack_Navy-Suede_Front.jpg?v=1793984032&width=900",
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Backpack_Navy-Suede_Back.jpg?v=1793984032&width=900",
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Backpack_Navy-Suede_Side.jpg?v=1793984032&width=900",
-        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Backpack_Navy-Suede_Inner.jpg?v=1793984032&width=900"
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Backpack_Navy-Suede_Inner.jpg?v=1793984032&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Backpack_Navy-Suede_Straps.jpg?v=1793984033&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Backpack_Navy-Suede_Zip.jpg?v=1793984032&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Backpack_Navy-Suede_FrontZip.jpg?v=1794243834&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Backpack_Navy-Suede_Suitcase.jpg?v=1794243833&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/products/newboxall_final_b79c6335-f9d1-40c7-8b40-546f286729bc.jpg?v=1776250307&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/bennett_winch_marine_blue_backpack_09.jpg?v=1794225018&width=900"
       ],
       "retailer": "Bennett Winch",
       "sourceUrl": "https://www.bennettwinch.com/products/suede-backpack-marine-blue",
@@ -328,11 +932,17 @@
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Tote_Navy-Suede_Front.jpg?v=1793983969&width=900",
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Tote_Navy-Suede_Angle.jpg?v=1793983968&width=900",
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Tote_Navy-Suede_Inner.jpg?v=1793983969&width=900",
-        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Tote_Navy-Suede_Zip.jpg?v=1793983969&width=900"
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Tote_Navy-Suede_Zip.jpg?v=1793983969&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/products/newboxall_final_b79c6335-f9d1-40c7-8b40-546f286729bc.jpg?v=1776250307&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/bennett_winch_marine_blue_tote_08.jpg?v=1794225340&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/bennett_winch_marine_blue_tote_06.jpg?v=1794225340&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/bennett_winch_marine_blue_tote_09.jpg?v=1794225340&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/bennett_winch_marine_blue_tote_02.jpg?v=1794225340&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/bennett_winch_marine_blue_tote_10.jpg?v=1794225340&width=900"
       ],
       "retailer": "Bennett Winch",
       "sourceUrl": "https://www.bennettwinch.com/products/suede-tote-marine-blue",
-      "sourcePrice": 1650,
+      "sourcePrice": 1600,
       "sourceCurrency": "GBP",
       "trendPick": true,
       "trends": [
@@ -353,7 +963,13 @@
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Trifold_Navy-Suede_Front.jpg?v=1793983939&width=900",
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Trifold_Storm-Grey-Suede_3-Suits.jpg?v=1794565238&width=900",
         "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Trifold_Storm-Grey-Suede_Suitcase_77311b0e-7d32-4567-81f8-3cde9175ac0d.jpg?v=1793983940&width=900",
-        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Trifold_Storm-Grey-Suede_Open_0b8e84a5-9322-486f-b510-ee54b2a1b463.jpg?v=1793983939&width=900"
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Trifold_Storm-Grey-Suede_Open_0b8e84a5-9322-486f-b510-ee54b2a1b463.jpg?v=1793983939&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Trifold_Navy-Suede_Angle.jpg?v=1793983939&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Trifold_Navy-Suede_Back.jpg?v=1793983941&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Trifold_Storm-Grey-Suede_Pocket_1c0b68e6-61c8-478f-ba66-281ff564f5fc.jpg?v=1793983939&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/Bennett-Winch_Trifold_Storm-Grey-Suede_Hanger_acb13045-feeb-4902-9fd1-4fc6c867093a.jpg?v=1793983940&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/products/newboxall_final_b79c6335-f9d1-40c7-8b40-546f286729bc.jpg?v=1776250307&width=900",
+        "https://cdn.shopify.com/s/files/1/0881/4754/files/bennett_winch_marine_blue_trifold_06.jpg?v=1794225680&width=900"
       ],
       "retailer": "Bennett Winch",
       "sourceUrl": "https://www.bennettwinch.com/products/suede-trifold-marine-blue",
@@ -378,15 +994,20 @@
         "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_OversizedBowBag_ChocolateSuede_7277.jpg?v=1791297880&width=900",
         "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_OversizedBowBag_ChocolateSuede_7279.jpg?v=1791297880&width=900",
         "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_OversizedBowBag_ChocolateSuede_7280.jpg?v=1791297880&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_OversizedBowBag_ChocolateSuede_7285.jpg?v=1791297880&width=900"
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_OversizedBowBag_ChocolateSuede_7285.jpg?v=1791297880&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_2000x2500_HO26_OversizedBowBag_ChocolateSuede_7276_jpg.jpg?v=1791297880&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_Hero_2000x2500_HO26_OversizedBowBag_ChocolateSuede_7276.jpg?v=1791297880&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_POF9461.jpg?v=1793644154&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_POF9485.jpg?v=1793644153&width=900"
       ],
       "retailer": "Cuyana",
       "sourceUrl": "https://www.cuyana.com/products/oversized-bow-bag-suede",
-      "sourcePrice": 746,
+      "sourcePrice": 749,
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Suede"
+        "Suede",
+        "Oversized totes"
       ]
     },
     {
@@ -403,7 +1024,8 @@
         "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_CarryallTote__Anise_WF26H180US_Detail1.jpg?v=1794864484&width=900",
         "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_CarryallTote__Anise_WF26H180US_Detail2.jpg?v=1794864484&width=900",
         "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_CarryallTote__Anise_WF26H180US_Detail3.jpg?v=1794864485&width=900",
-        "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_CarryallTote__Anise_WF26H180US_Detail4.jpg?v=1794864200&width=900"
+        "https://cdn.shopify.com/s/files/1/0352/7949/files/FW26_CarryallTote__Anise_WF26H180US_Detail4.jpg?v=1794864200&width=900",
+        "https://cdn.shopify.com/s/files/1/0352/7949/files/AW25_CarryallTote_Black_WF25H180PS_DetailX_008.jpg?v=1756930918&width=900"
       ],
       "retailer": "Mansur Gavriel",
       "sourceUrl": "https://www.mansurgavriel.com/products/carryall-tote-anise",
@@ -415,53 +1037,146 @@
       ]
     },
     {
-      "id": "saddleback-15933180313886",
-      "name": "Limited Edition London Leather Sling Large",
+      "id": "saddleback-15932602745118",
+      "name": "Medium Wristlet  Leather  Wallet",
       "brand": "Love 41",
-      "category": "crossbody",
+      "category": "wallets",
       "gender": "women",
-      "color": null,
+      "color": "Green",
       "material": "Leather",
-      "description": "Manufactured to the highest quality standards The Love 41 London Leather Sling has been crafted to the highest quality standards in Old Mexico. --- Materials Unlike our hair, cows are waterproof, right? That's because the top part of their hide has tightly woven fibers. Our leather is produced keeping all of the natural grain intact (the reason it is called full-grain leather). No scars are shaven or sanded off because that process leaves only a small portion of the grain intact (which is known as top-grain leather). Because full-grain leather is the strongest cow leather on the planet (and…",
-      "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/GCMLondon1_1__49615.jpg?v=1790933509&width=480",
+      "description": "Manufactured to the highest quality standards The Love 41 Medium Leather Wallet is made from full-grain (i.e. super tough!) leather. This wallet is made from the highest quality material and will prove to be extremely durable over time because it has been crafted to the highest quality standards in Old Mexico. --- Materials Unlike our hair, cows are waterproof, right? That’s because the top part of their hide has tightly woven fibers. Our leather is produced keeping all of the natural grain intact (the reason it is called full-grain leather). No scars are shaven or sanded off because that…",
+      "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/8747__33036.jpg?v=1790932767&width=480",
       "images": [
-        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/GCMLondon1_1__49615.jpg?v=1790933509&width=900",
-        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/GCMLondon2_1__53772.jpg?v=1790933509&width=900",
-        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/GCMLondon3_1__63245.jpg?v=1790933509&width=900",
-        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/LondonSlingBagOlive1__28089.jpg?v=1790933509&width=900"
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/8747__33036.jpg?v=1790932767&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/8736__76049.jpg?v=1790932767&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/8735__45307.jpg?v=1790932767&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/8738__33402.jpg?v=1790932767&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/8737__50209.jpg?v=1790932767&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/8741__80088.jpg?v=1790932767&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/8739__40845.jpg?v=1790932767&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/8743__09321.jpg?v=1790932767&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/8755__78954.jpg?v=1790932767&width=900",
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/8744__01420.jpg?v=1790932767&width=900"
+      ],
+      "variants": [
+        {
+          "id": "60100508025118",
+          "color": "Green",
+          "sourcePrice": 139,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": null,
+          "images": []
+        },
+        {
+          "id": "60100507926814",
+          "color": "Black",
+          "sourcePrice": 139,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/26373_source_1667672550.jpg?v=1790932767&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/26373_source_1667672550.jpg?v=1790932767&width=900"
+          ]
+        },
+        {
+          "id": "60100507992350",
+          "color": "Dark Coffee",
+          "sourcePrice": 139,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/26424_source_1667672553.jpg?v=1790932767&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/26424_source_1667672553.jpg?v=1790932767&width=900"
+          ]
+        },
+        {
+          "id": "60100507959582",
+          "color": "Chestnut",
+          "sourcePrice": 139,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/26397_source_1667672551.jpg?v=1790932767&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/26397_source_1667672551.jpg?v=1790932767&width=900"
+          ]
+        },
+        {
+          "id": "60100508057886",
+          "color": "Tobacco",
+          "sourcePrice": 139,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/26461_source_1667672554.jpg?v=1790932767&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/26461_source_1667672554.jpg?v=1790932767&width=900"
+          ]
+        }
       ],
       "retailer": "Saddleback Leather",
-      "sourceUrl": "https://www.saddlebackleather.com/products/limited-edition-london-leather-sling-large",
-      "sourcePrice": 199,
+      "sourceUrl": "https://www.saddlebackleather.com/products/medium-wristlet-leather-wallet",
+      "sourcePrice": 139,
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Clutches and Under-the-Arm Pouches"
+        "Clutches & pouches"
       ]
     },
     {
-      "id": "saddleback-15932590227742",
-      "name": "Leather Organizer Clutch",
-      "brand": "Love 41",
-      "category": "clutches",
-      "gender": "men",
-      "color": null,
+      "id": "saddleback-15897029542174",
+      "name": "Everyday Purse",
+      "brand": "Saddleback",
+      "category": "handbags",
+      "gender": "women",
+      "color": "Chestnut",
       "material": "Leather",
-      "description": "Manufactured to the highest quality standards The Leather Organizer Clutch is made from full-grain (i.e. super tough!) leather. This clutch is both beautiful and durable because it has been crafted to the highest quality standards in Old Mexico. --- Materials Our leather is produced keeping all of the natural grain intact (the reason it is called full-grain leather). No scars are shaven or sanded off because that process leaves only a small portion of the grain intact (which is known as top-grain leather). Because full-grain leather is the strongest cow leather on the planet (and the most…",
-      "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/L41-Reshoot-14__28415.jpg?v=1790932621&width=480",
+      "description": "Materials in this Leather Purse We only use the toughest leather we can find (full-grain leather). This leather purse is made from tumbled leather so it's soft, supple and lightweight, but still super durable. We basically broke this bag in for you already. The inside is completely lined with the suede side of pigskin so it has a velvety finish. The hardware is custom stainless steel that you never have to worry about breaking. Everything is sewn together with a thick UV-resistant polyester thread so it never deteriorates in the sun. All stress points are reinforced with copper rivets. We…",
+      "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/leather-purse-saddleback-womens-handbag-brown-tumbled__42335_32157afc-48fc-4374-8b64-4ac9a57f7e1a.jpg?v=1796411423&width=900",
       "images": [
-        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/L41-Reshoot-14__28415.jpg?v=1790932621&width=900",
-        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/Leather_Organizer_Clutch_dark_coffee_front__88362.jpg?v=1790932621&width=900",
-        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/Leather_Organizer_Clutch_dark_coffee_back__02315.jpg?v=1790932621&width=900",
-        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/leather_organizer_clutch_dark_coffee_inside__01373.jpg?v=1790932621&width=900"
+        "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/leather-purse-saddleback-womens-handbag-brown-tumbled__42335_32157afc-48fc-4374-8b64-4ac9a57f7e1a.jpg?v=1796411423&width=900"
+      ],
+      "variants": [
+        {
+          "id": "59967894389022",
+          "color": "Chestnut",
+          "sourcePrice": 249,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/leather-purse-saddleback-womens-handbag-brown-tumbled__42335_32157afc-48fc-4374-8b64-4ac9a57f7e1a.jpg?v=1796411423&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/leather-purse-saddleback-womens-handbag-brown-tumbled__42335_32157afc-48fc-4374-8b64-4ac9a57f7e1a.jpg?v=1796411423&width=900"
+          ]
+        },
+        {
+          "id": "59967894421790",
+          "color": "Dark Coffee Brown",
+          "sourcePrice": 249,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/leather-purse-saddleback-womens-handbag-brown-tumbled__42335.jpg?v=1790393110&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/leather-purse-saddleback-womens-handbag-brown-tumbled__42335.jpg?v=1790393110&width=900"
+          ]
+        },
+        {
+          "id": "59967894454558",
+          "color": "Tobacco",
+          "sourcePrice": 249,
+          "sourceCurrency": "USD",
+          "available": true,
+          "image": "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/leather-purse-saddleback-womens-tan-tumbled__56644.jpg?v=1790393109&width=900",
+          "images": [
+            "https://cdn.shopify.com/s/files/1/1081/3371/2158/files/leather-purse-saddleback-womens-tan-tumbled__56644.jpg?v=1790393109&width=900"
+          ]
+        }
       ],
       "retailer": "Saddleback Leather",
-      "sourceUrl": "https://www.saddlebackleather.com/products/leather-organizer-clutch",
-      "sourcePrice": 149,
+      "sourceUrl": "https://www.saddlebackleather.com/products/everyday-purse",
+      "sourcePrice": 249,
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Clutches and Under-the-Arm Pouches"
+        "Clutches & pouches"
       ]
     },
     {
@@ -484,7 +1199,7 @@
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Clutches and Under-the-Arm Pouches"
+        "Clutches & pouches"
       ]
     },
     {
@@ -507,7 +1222,7 @@
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Clutches and Under-the-Arm Pouches"
+        "Clutches & pouches"
       ]
     },
     {
@@ -524,15 +1239,16 @@
         "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_2000x2500_HO26_MiniZipperPouch_CanvasTartan_10602.jpg?v=1792602146&width=900",
         "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_MiniZipperPouch_CanvasTartan_10511.jpg?v=1792602147&width=900",
         "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_MiniZipperPouch_CanvasTartan_10517.jpg?v=1792602147&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_MiniZipperPouch_CanvasTartan_10602.jpg?v=1792602147&width=900"
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_MiniZipperPouch_CanvasTartan_10602.jpg?v=1792602147&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_POF9899.jpg?v=1792602269&width=900"
       ],
       "retailer": "Cuyana",
       "sourceUrl": "https://www.cuyana.com/products/mini-zipper-pouch-canvas",
-      "sourcePrice": 131,
+      "sourcePrice": 132,
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Clutches and Under-the-Arm Pouches"
+        "Clutches & pouches"
       ]
     },
     {
@@ -549,15 +1265,44 @@
         "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_SmallZipperPouch_ShearlingNatural_11303.jpg?v=1792422513&width=900",
         "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_SmallZipperPouch_ShearlingNatural_11304.jpg?v=1792422513&width=900",
         "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_Hero_2000x2500_HO26_SmallZipperPouch_ShearlingNatural_11300.jpg?v=1792422513&width=900",
-        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_2000x2500_HO26_SmallZipperPouch_ShearlingNatural_11300.jpg?v=1792422512&width=900"
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_2000x2500_HO26_SmallZipperPouch_ShearlingNatural_11300.jpg?v=1792422512&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_HO26_POF8607.jpg?v=1793025465&width=900"
       ],
       "retailer": "Cuyana",
       "sourceUrl": "https://www.cuyana.com/products/small-zipper-pouch-shearling",
-      "sourcePrice": 265,
+      "sourcePrice": 266,
       "sourceCurrency": "USD",
       "trendPick": true,
       "trends": [
-        "Clutches and Under-the-Arm Pouches"
+        "Clutches & pouches"
+      ]
+    },
+    {
+      "id": "cuyana-14981930975598",
+      "name": "Oversized Linea Bag",
+      "brand": "Cuyana",
+      "category": "handbags",
+      "gender": "women",
+      "color": null,
+      "material": "Leather",
+      "description": "An elevated take on the workbag, meticulously crafted from our signature luxurious Italian suede leather. Featuring integrated organizational compartments to neatly store your laptop (up to 16”), notebooks, cardigan, and make-up bag. With the Oversized Linea, you’re guaranteed to stand out in a sea of workbags on your morning commutes.",
+      "image": "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_2000x2500_SU26_OversizedLinea_SuedeCognac_8033.jpg?v=1781635691&width=480",
+      "images": [
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PLP_Hero_2000x2500_SU26_OversizedLinea_SuedeCognac_8033.jpg?v=1781635691&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_SU26_OversizedLineaBag_SuedeCognac_8144.jpg?v=1781635690&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_SU26_OversizedLineaBag_SuedeCognac_8141.jpg?v=1781635691&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_Hero_2000x2500_SU26_OversizedLinea_SuedeCognac_8033.jpg?v=1781635691&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_SU26_OversizedLineaBag_SuedeCognac_8132_6aab2c8a-7db1-49e1-8f5a-0bc2338ee83d.jpg?v=1781636023&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_SU26_POF1514.jpg?v=1781774858&width=900",
+        "https://cdn.shopify.com/s/files/1/0712/5054/2907/files/PDP_2000x2500_SU26_POF1501.jpg?v=1781774858&width=900"
+      ],
+      "retailer": "Cuyana",
+      "sourceUrl": "https://www.cuyana.com/products/oversized-linea-bag-suede-leather",
+      "sourcePrice": 803,
+      "sourceCurrency": "USD",
+      "trendPick": true,
+      "trends": [
+        "Oversized totes"
       ]
     }
   ]

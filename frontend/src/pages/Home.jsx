@@ -3,6 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { api } from '../api.js';
 import ProductCard from '../components/ProductCard.jsx';
 import BrandLogo from '../components/BrandLogo.jsx';
+import { SITE_URL, useSeo } from '../seo.js';
 
 const GENDERS = [
   { id: 'all', name: 'All' },
@@ -12,6 +13,15 @@ const GENDERS = [
 const PAGE_SIZE = 24;
 
 export default function Home() {
+  useSeo({
+    title: 'Mason Rouge | Curated Premium Leather Bags',
+    description: 'Discover curated premium leather bags for women and men from independent brands and official stores. Shop the Mason Rouge edit.',
+    canonicalPath: '/',
+    structuredData: [
+      { '@context': 'https://schema.org', '@type': 'Organization', name: 'Mason Rouge', url: `${SITE_URL}/` },
+      { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Mason Rouge', url: `${SITE_URL}/` },
+    ],
+  });
   const [params, setParams] = useSearchParams();
   const [categories, setCategories] = useState([]);
   const [brands, setBrands] = useState([]);

@@ -2,10 +2,17 @@ import { useCallback, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, money } from '../api.js';
 import TrendsPanel from '../components/TrendsPanel.jsx';
+import { useSeo } from '../seo.js';
 
 const TOKEN_KEY = 'maison-rouge-admin';
 
 export default function Admin() {
+  useSeo({
+    title: 'Admin | Mason Rouge',
+    description: 'Mason Rouge administration.',
+    canonicalPath: '/admin',
+    robots: 'noindex,nofollow',
+  });
   const [token, setToken] = useState(() => sessionStorage.getItem(TOKEN_KEY) || '');
   const [input, setInput] = useState('');
   const [scan, setScan] = useState(null);

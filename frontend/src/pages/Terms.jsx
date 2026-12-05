@@ -1,6 +1,13 @@
 import { Link } from 'react-router-dom';
+import { useSeo } from '../seo.js';
 
 export default function Terms() {
+  useSeo({
+    title: 'Terms & Curation Disclosure | Mason Rouge',
+    description: 'Read how Mason Rouge curates products, sources orders, and explains pricing, brand relationships, delivery estimates, and seller policies.',
+    canonicalPath: '/terms',
+  });
+
   return (
     <div className="legal">
       <Link to="/" className="back">

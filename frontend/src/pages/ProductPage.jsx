@@ -5,6 +5,7 @@ import { useCart } from '../context/CartContext.jsx';
 import { useSettings } from '../context/SettingsContext.jsx';
 import ProductImage from '../components/ProductImage.jsx';
 import Reviews from '../components/Reviews.jsx';
+import { SITE_URL, useSeo } from '../seo.js';
 
 const COLOR_SWATCHES = [
   [/\b(black|noir)\b/i, '#252525'],
@@ -34,6 +35,40 @@ export default function ProductPage() {
   const [active, setActive] = useState(0);
   const [qty, setQty] = useState(1);
   const [error, setError] = useState('');
+
+  const selectedProductVariant = product?.variants?.find((variant) => variant.id === selectedVariantId);
+  const seoPrice = selectedProductVariant?.price ?? product?.price;
+  const seoAvailable = selectedProductVariant
+    ? selectedProductVariant.available
+    : (product?.stock ?? 0) > 0;
+  const seoDescription = product
+    ? product.description || `${product.name}${product.brand ? ` by ${product.brand}` : ''}. ${product.category} bag curated by Mason Rouge.`
+    : 'Explore this curated leather bag from Mason Rouge.';
+  const seoImage = selectedProductVariant?.image || product?.image || product?.images?.[0];
+  useSeo({
+    title: product ? `${product.name}${product.brand ? ` by ${product.brand}` : ''} | Mason Rouge` : 'Curated Leather Bag | Mason Rouge',
+    description: seoDescription,
+    canonicalPath: `/product/${encodeURIComponent(id)}`,
+    robots: error ? 'noindex,follow' : 'index,follow',
+    image: seoImage,
+    structuredData: product ? {
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: product.name,
+      description: seoDescription,
+      sku: product.id,
+      ...(product.brand ? { brand: { '@type': 'Brand', name: product.brand } } : {}),
+      image: [...new Set([...(product.images || []), product.image, seoImage].filter(Boolean))],
+      offers: {
+        '@type': 'Offer',
+        url: new URL(`/product/${encodeURIComponent(id)}`, `${SITE_URL}/`).href,
+        priceCurrency: selectedProductVariant?.currency || product.currency,
+        price: Number(seoPrice).toFixed(2),
+        availability: seoAvailable ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
+        itemCondition: 'https://schema.org/NewCondition',
+      },
+    } : undefined,
+  });
 
   useEffect(() => {
     setProduct(null);
