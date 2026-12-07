@@ -19,6 +19,7 @@ export const api = {
   createCheckoutSession: (body) => request('/checkout/session', { method: 'POST', body: JSON.stringify(body) }),
   paymentStatus: (id, sessionId) => request(`/orders/${encodeURIComponent(id)}/payment-status?${new URLSearchParams({ session_id: sessionId })}`),
   adminOrders: (token) => admin(token, '/orders'),
+  adminDeleteOrders: (token, ids) => admin(token, '/orders', { method: 'DELETE', body: JSON.stringify({ ids }) }),
   adminSetStatus: (token, id, status) => admin(token, `/orders/${id}`, { method: 'PATCH', body: JSON.stringify({ status }) }),
   adminPayments: (token) => admin(token, '/payments'),
   adminSetPayments: (token, stripeEnabled) => admin(token, '/payments', { method: 'PUT', body: JSON.stringify({ stripeEnabled }) }),

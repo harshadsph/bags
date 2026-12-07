@@ -22,7 +22,7 @@ function OrderDetails({ order }) {
   const externalCount = order.lines.filter((line) => line.curated).length;
   return (
     <tr className="order-detail-row">
-      <td colSpan="7">
+      <td colSpan="8">
         <div className="order-details">
           <div>
             <h3>Customer & delivery</h3>
@@ -103,6 +103,7 @@ export default function AdminOrders() {
   const [savingOrder, setSavingOrder] = useState(null);
   const [error, setError] = useState('');
   const [alerts, setAlerts] = useState([]);
+  const [selected, setSelected] = useState(() => new Set());
   const knownPaid = useRef(null);
 
   const refresh = useCallback(async () => {
@@ -166,6 +167,26 @@ export default function AdminOrders() {
     }
   };
 
+  const toggleSelected = (id) =>
+    setSelected((prev) => {
+      const next = new Set(prev);
+      if (!next.delete(id)) next.add(id);
+      return next;
+    });
+
+  const deleteSelected = async () => {
+    const ids = [...selected];
+    if (!window.confirm(`Permanently delete ${ids.length} order${ids.length === 1 ? '' : 's'}? This cannot be undone.`)) return;
+    try {
+      await api.adminDeleteOrders(token, ids);
+      setSelected(new Set());
+      setExpandedOrder(null);
+      await refresh();
+    } catch (e) {
+      setError(e.message);
+    }
+  };
+
   if (!token) {
     return (
       <form
@@ -196,6 +217,9 @@ export default function AdminOrders() {
           <p className="muted">Track orders by fulfilment status and update their progress.</p>
         </div>
         <div className="admin-actions">
+          {selected.size > 0 && (
+            <button className="btn btn-sm btn-danger" onClick={deleteSelected}>Delete selected ({selected.size})</button>
+          )}
           <button className="btn btn-sm btn-outline" onClick={refresh}>Refresh</button>
           <button
             className="link-btn"
@@ -246,6 +270,14 @@ export default function AdminOrders() {
           <table className="admin-orders-table">
             <thead>
               <tr>
+                <th>
+                  <input
+                    type="checkbox"
+                    aria-label="Select all visible orders"
+                    checked={visibleOrders.length > 0 && visibleOrders.every((order) => selected.has(order.id))}
+                    onChange={(e) => setSelected(e.target.checked ? new Set(visibleOrders.map((order) => order.id)) : new Set())}
+                  />
+                </th>
                 <th>Order</th>
                 <th>Date</th>
                 <th>Customer</th>
@@ -259,6 +291,9 @@ export default function AdminOrders() {
               {visibleOrders.map((order) => (
                 <Fragment key={order.id}>
                   <tr>
+                    <td>
+                      <input type="checkbox" aria-label={`Select order ${order.id}`} checked={selected.has(order.id)} onChange={() => toggleSelected(order.id)} />
+                    </td>
                     <td><strong>#{order.id}</strong></td>
                     <td>{new Date(order.createdAt).toLocaleDateString()}</td>
                     <td>

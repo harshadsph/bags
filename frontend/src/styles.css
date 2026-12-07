@@ -283,3 +283,5 @@ img { max-width: 100%; }
 .toggle.on .toggle-knob::after { transform: translateX(20px); }
 .toggle-label { font-weight: 600; min-width: 2ch; }
 .toggle:focus-visible .toggle-knob { outline: 2px solid var(--red); outline-offset: 2px; }
+
+.btn-danger { background: var(--red); border-color: var(--red); color: #fff; }

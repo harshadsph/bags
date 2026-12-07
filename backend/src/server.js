@@ -431,6 +431,16 @@ async function handle(req, res) {
     return send(res, 200, (await load('orders', [])).reverse());
   }
 
+  if (route === 'DELETE /api/admin/orders') {
+    requireAdmin(req);
+    const { ids } = await readJson(req);
+    if (!Array.isArray(ids) || !ids.length || !ids.every((id) => typeof id === 'string')) throw new HttpError(400, 'ids must be a non-empty list of order IDs');
+    const orders = await load('orders', []);
+    const doomed = orders.filter((order) => ids.includes(order.id));
+    await save('orders', orders.filter((order) => !ids.includes(order.id)));
+    return send(res, 200, { deleted: doomed.map((order) => order.id) });
+  }
+
   const statusMatch = pathname.match(/^\/api\/admin\/orders\/([\w-]+)$/);
   if (req.method === 'PATCH' && statusMatch) {
     requireAdmin(req);

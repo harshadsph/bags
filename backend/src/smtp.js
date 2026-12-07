@@ -85,8 +85,8 @@ export async function sendMail({ host, port = 587, user, pass, from, to, subject
     ];
     const body = Buffer.from(text, 'utf8').toString('base64').match(/.{1,76}/g).join('\r\n');
     await command(`${headers.join('\r\n')}\r\n\r\n${body}\r\n.`, 250);
-    send('QUIT');
+    await command('QUIT', 221).catch(() => {});
   } finally {
-    io.socket.destroy();
+    io.socket.end();
   }
 }
