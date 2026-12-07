@@ -61,6 +61,14 @@ Set the variables below in `backend/.env` locally, or `/etc/maison-rouge.env` on
 
 Works with any SMTP provider (Gmail, SES, SendGrid, …). Credentials are never sent unencrypted.
 
+#### Troubleshooting email
+
+1. Send a test email with the same settings the server uses: `npm run email:test` (locally, from the repo root). On Lightsail, run it with the service's environment: `cd /opt/maison-rouge/app && sudo bash -c 'set -a; . /etc/maison-rouge.env; set +a; npm run email:test'`. It prints the settings it found (password masked) and a hint for the error.
+2. Check the server log for `Order email failed for #…`: `sudo journalctl -u maison-rouge -n 200 --no-pager | grep -i "email\|notification"`.
+3. If you see `SMTP timeout`, test the port: `nc -v smtp.gmail.com 587` should print a line starting with `220`. AWS Lightsail and EC2 block outbound port 25 by default; ports 587/465 normally work, but some networks, VPNs and providers block them too. Try `SMTP_PORT=465`.
+4. If you see `535` (login rejected) with Gmail, `SMTP_PASS` must be an app password (Google Account → Security → 2-Step Verification → App passwords).
+5. After editing `/etc/maison-rouge.env`, restart the service: `sudo systemctl restart maison-rouge`.
+
 ### Admin page alerts
 
 No configuration needed. While `/admin/orders` is open it checks every 30 seconds, shows a banner and updates the tab title. Click **Enable desktop notifications** to also get browser pop-ups.
