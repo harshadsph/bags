@@ -1,7 +1,7 @@
 import { createContext, useContext, useEffect, useState } from 'react';
 import { api } from '../api.js';
 
-const DEFAULTS = { currency: 'SGD', shipping: { flat: 25, freeOver: 500 }, curatedLeadTime: '7–14 business days' };
+const DEFAULTS = { currency: 'SGD', shipping: { flat: 25, freeOver: 500 }, curatedLeadTime: '7–14 business days', paymentsEnabled: true };
 const SettingsContext = createContext(DEFAULTS);
 
 export function SettingsProvider({ children }) {

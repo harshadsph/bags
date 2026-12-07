@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, useParams, useSearchParams } from 'react-router-dom';
+import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom';
 import { api, money } from '../api.js';
 import { useCart } from '../context/CartContext.jsx';
 import { useSettings } from '../context/SettingsContext.jsx';
@@ -9,6 +9,7 @@ export default function OrderSuccess() {
   const { id } = useParams();
   const [searchParams] = useSearchParams();
   const sessionId = searchParams.get('session_id');
+  const manual = useLocation().state?.manual;
   const { clear } = useCart();
   const cleared = useRef(false);
   const [payment, setPayment] = useState(null);
@@ -25,6 +26,7 @@ export default function OrderSuccess() {
     let active = true;
     let timer;
     let attempts = 0;
+    if (manual) return undefined;
     const check = async () => {
       if (!sessionId) {
         setError('We could not verify this checkout session. Please contact support before placing another order.');
@@ -60,11 +62,19 @@ export default function OrderSuccess() {
       active = false;
       clearTimeout(timer);
     };
-  }, [id, sessionId, clear]);
+  }, [id, sessionId, clear, manual]);
 
   return (
     <div className="success">
-      {payment?.paymentStatus === 'paid' ? (
+      {manual ? (
+        <>
+          <div className="check">✓</div>
+          <h1>Order received — thank you!</h1>
+          <p>Order <strong>#{id}</strong> has been placed.</p>
+          <p className="muted">Order total: {money(manual.total, manual.currency)}. We will email you shortly with payment instructions.</p>
+          {manual.hasCurated && <p className="muted small">Curated pieces are ordered from the brand on your behalf and are dispatched within {curatedLeadTime}.</p>}
+        </>
+      ) : payment?.paymentStatus === 'paid' ? (
         <>
           <div className="check">✓</div>
           <h1>Payment confirmed — thank you!</h1>
@@ -84,9 +94,9 @@ export default function OrderSuccess() {
           {payment && <p className="muted">Order total: {money(payment.total, payment.currency)}.</p>}
         </>
       )}
-      {error && <p className="error">{error}</p>}
+      {!manual && error && <p className="error">{error}</p>}
       <Link to="/" className="btn">
-        {payment?.paymentStatus === 'paid' ? 'Continue shopping' : 'Return to shop'}
+        {manual || payment?.paymentStatus === 'paid' ? 'Continue shopping' : 'Return to shop'}
       </Link>
     </div>
   );

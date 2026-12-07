@@ -388,5 +388,80 @@
     "shipping": 25,
     "total": 506.85,
     "stripeSessionId": "cs_test_b0A9z1setSMQXTyV7Ll1lERsKcc230ZEKEdqdxOTGQmtvcL6dDW1oMHwsf"
+  },
+  {
+    "id": "12F1D1B4",
+    "createdAt": "2026-12-07T10:23:56.965Z",
+    "status": "new",
+    "paymentStatus": "manual",
+    "currency": "SGD",
+    "customer": {
+      "name": "Harshad Gillurkar",
+      "email": "harshadsph@gmail.com",
+      "address": "01-08, 50 Lakeside Drive\nCaspian"
+    },
+    "lines": [
+      {
+        "id": "mansur-gavriel-15558839402569",
+        "name": "Moon Sling - Chocolate Suede",
+        "brand": "Mansur Gavriel",
+        "price": 598.58,
+        "qty": 1,
+        "subtotal": 598.58,
+        "curated": true,
+        "retailer": "Mansur Gavriel",
+        "sourceUrl": "https://www.mansurgavriel.com/products/moon-sling-chocolate",
+        "sourcePrice": 385,
+        "sourceCurrency": "USD"
+      },
+      {
+        "id": "von-baer-women-5545240035493",
+        "name": "Isabella",
+        "brand": "Von Baer",
+        "price": 925.08,
+        "qty": 1,
+        "subtotal": 925.08,
+        "curated": true,
+        "variantId": "40930034319525",
+        "color": "Cognac Tan",
+        "retailer": "Von Baer",
+        "sourceUrl": "https://www.vonbaer.com/products/isabella-shoulder-bag",
+        "sourcePrice": 595,
+        "sourceCurrency": "USD"
+      }
+    ],
+    "subtotal": 1523.66,
+    "shipping": 0,
+    "total": 1523.66
+  },
+  {
+    "id": "5BD5C689",
+    "createdAt": "2026-12-07T10:29:07.789Z",
+    "status": "new",
+    "paymentStatus": "manual",
+    "currency": "SGD",
+    "customer": {
+      "name": "Harshad Gillurkar",
+      "email": "harshadsph@gmail.com",
+      "address": "01-08, 50 Lakeside Drive\nCaspian"
+    },
+    "lines": [
+      {
+        "id": "leatherology-8713546957048",
+        "name": "Kessler Large Duffle Cognac",
+        "brand": "Leatherology",
+        "price": 769.6,
+        "qty": 1,
+        "subtotal": 769.6,
+        "curated": true,
+        "retailer": "Leatherology",
+        "sourceUrl": "https://www.leatherology.com/products/kessler-large-duffle-cognac",
+        "sourcePrice": 495,
+        "sourceCurrency": "USD"
+      }
+    ],
+    "subtotal": 769.6,
+    "shipping": 0,
+    "total": 769.6
   }
 ]

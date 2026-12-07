@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T11:58:24.528Z",
-  "mode": "llm:gemini-3.6-flash",
+  "generatedAt": "2026-12-07T08:09:47.174Z",
+  "mode": "lexicon",
   "llmError": null,
-  "articles": 109,
-  "newArticles": 0,
-  "storeProducts": 2984,
+  "articles": 115,
+  "newArticles": 6,
+  "storeProducts": 2968,
   "market": {
     "searchBaseline": -0.3581375571383012,
     "articles": [
@@ -82,20 +82,20 @@
         "lexicon"
       ],
       "wiki": null,
-      "demandScore": 74,
-      "change": 1,
+      "demandScore": 73,
+      "change": -1,
       "components": {
         "buzz": 100,
         "momentum": 100,
         "search": null,
-        "launches": 84,
+        "launches": 83,
         "customers": 0
       },
       "confidence": "high",
       "priceBand": {
-        "min": 44.91,
-        "median": 199.79500000000002,
-        "max": 9291.36,
+        "min": 45.07,
+        "median": 200.51,
+        "max": 9324.73,
         "currency": "SGD"
       },
       "recommendation": "Run campaign",
@@ -104,9 +104,9 @@
       "recentMentions": 25,
       "momentumRatio": 19.93,
       "searchGrowth": null,
-      "launches": 35,
+      "launches": 33,
       "launchBrands": 2,
-      "storeMatches": 36,
+      "storeMatches": 34,
       "coverage": 0,
       "reviewCount": 0,
       "avgRating": null,
@@ -159,7 +159,7 @@
       ],
       "wiki": null,
       "demandScore": 71,
-      "change": 1,
+      "change": 0,
       "components": {
         "buzz": 25,
         "momentum": 90,
@@ -169,9 +169,9 @@
       },
       "confidence": "low",
       "priceBand": {
-        "min": 37.17,
-        "median": 611.78,
-        "max": 2315.48,
+        "min": 37.3,
+        "median": 769.41,
+        "max": 2323.8,
         "currency": "SGD"
       },
       "recommendation": "Promote",
@@ -180,13 +180,13 @@
       "recentMentions": 2,
       "momentumRatio": 3,
       "searchGrowth": null,
-      "launches": 72,
-      "launchBrands": 6,
-      "storeMatches": 191,
+      "launches": 69,
+      "launchBrands": 5,
+      "storeMatches": 188,
       "coverage": 13,
-      "reviewCount": 80297,
+      "reviewCount": 91990,
       "avgRating": 4.89,
-      "orderUnits": 3,
+      "orderUnits": 4,
       "evidence": [
         {
           "title": "Kate Spade Duo Bag Review: Why This Convertible Crossbody Is Totally Worth It",
@@ -227,9 +227,9 @@
       },
       "confidence": "medium",
       "priceBand": {
-        "min": 37.17,
-        "median": 661.11,
-        "max": 1858.58,
+        "min": 37.3,
+        "median": 656.2,
+        "max": 1865.25,
         "currency": "SGD"
       },
       "recommendation": "Promote",
@@ -238,12 +238,12 @@
       "recentMentions": 2,
       "momentumRatio": 2.3,
       "searchGrowth": null,
-      "launches": 63,
+      "launches": 60,
       "launchBrands": 5,
-      "storeMatches": 197,
-      "coverage": 13,
-      "reviewCount": 22976,
-      "avgRating": 4.73,
+      "storeMatches": 196,
+      "coverage": 12,
+      "reviewCount": 23109,
+      "avgRating": 4.8,
       "orderUnits": 0,
       "evidence": [
         {
@@ -279,36 +279,42 @@
         "lexicon"
       ],
       "wiki": "Suede",
-      "demandScore": 64,
-      "change": 0,
+      "demandScore": 65,
+      "change": 1,
       "components": {
-        "buzz": 52,
+        "buzz": 56,
         "momentum": 100,
         "search": 66,
-        "launches": 74,
-        "customers": 36
+        "launches": 73,
+        "customers": 38
       },
       "confidence": "medium",
       "priceBand": {
-        "min": 92.92,
-        "median": 890.57,
-        "max": 6596.49,
+        "min": 93.26,
+        "median": 976.145,
+        "max": 6555.59,
         "currency": "SGD"
       },
-      "recommendation": "Test & watch",
-      "mentions": 5,
+      "recommendation": "Promote",
+      "mentions": 6,
       "sources": 4,
-      "recentMentions": 5,
-      "momentumRatio": 6,
+      "recentMentions": 6,
+      "momentumRatio": 7,
       "searchGrowth": 0.158,
-      "launches": 23,
+      "launches": 21,
       "launchBrands": 4,
-      "storeMatches": 93,
+      "storeMatches": 92,
       "coverage": 6,
       "reviewCount": 0,
       "avgRating": null,
-      "orderUnits": 3,
+      "orderUnits": 4,
       "evidence": [
+        {
+          "title": "Justin Bieber Teases Cozy SKYLRK Slo Pro Slip-On Sneaker",
+          "url": "https://hypebeast.com/2026/12/justin-bieber-teases-cozy-skylrk-slo-pro-slip-on-sneaker",
+          "source": "Hypebeast",
+          "publishedAt": "2026-12-07T03:38:22.000Z"
+        },
         {
           "title": "Timberland x Aimé Leon Dore Remaster the 6-Inch Boot in Twill-Embossed C.F. Stead Leather",
           "url": "https://hypebeast.com/2026/11/timberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info",
@@ -332,12 +338,6 @@
           "url": "https://www.elle.com/fashion/shopping/a74472871/how-to-style-shorts-with-tights-outfits/",
           "source": "ELLE",
           "publishedAt": "2026-11-25T15:00:00.000Z"
-        },
-        {
-          "title": "’70s Brown Suede Ankle Boots Are the New Cowboy Boots This Winter",
-          "url": "https://www.glamour.com/story/70s-brown-suede-ankle-boots-are-the-new-cowboy-boots",
-          "source": "Glamour",
-          "publishedAt": "2026-11-23T14:30:00.000Z"
         }
       ]
     },
@@ -355,20 +355,20 @@
         "lexicon"
       ],
       "wiki": "Clutch (handbag)",
-      "demandScore": 60,
-      "change": null,
+      "demandScore": 61,
+      "change": 1,
       "components": {
         "buzz": 65,
         "momentum": 100,
         "search": 47,
-        "launches": 92,
+        "launches": 94,
         "customers": 0
       },
       "confidence": "high",
       "priceBand": {
-        "min": 37.17,
-        "median": 204.44,
-        "max": 1858.58,
+        "min": 37.3,
+        "median": 202.06,
+        "max": 1865.25,
         "currency": "SGD"
       },
       "recommendation": "Test & watch",
@@ -377,9 +377,9 @@
       "recentMentions": 7,
       "momentumRatio": 6.13,
       "searchGrowth": -0.028,
-      "launches": 51,
+      "launches": 53,
       "launchBrands": 6,
-      "storeMatches": 119,
+      "storeMatches": 117,
       "coverage": 3,
       "reviewCount": 0,
       "avgRating": null,
@@ -418,121 +418,95 @@
       ]
     },
     {
-      "key": "demellier",
-      "name": "DeMellier",
-      "type": "brand",
+      "key": "cognac & caramel",
+      "name": "Cognac & caramel",
+      "type": "colour",
       "keywords": [
-        "demellier",
-        "barcelona",
-        "tokyo",
-        "siena",
-        "contemporary luxury",
-        "polène",
-        "parisian design",
-        "everyday luxury",
-        "DeMellier"
+        "cognac",
+        "caramel",
+        "camel",
+        "tan"
       ],
-      "summary": "DeMellier is capturing significant market share in the contemporary luxury segment with practical everyday silhouettes and strong celebrity endorsement.",
+      "summary": null,
       "origins": [
-        "llm",
         "lexicon"
       ],
       "wiki": null,
-      "demandScore": 52,
-      "change": 4,
+      "demandScore": 54,
+      "change": null,
       "components": {
-        "buzz": 56,
-        "momentum": 100,
+        "buzz": 25,
+        "momentum": 90,
         "search": null,
-        "launches": 48,
-        "customers": 0
+        "launches": 64,
+        "customers": 56
       },
-      "confidence": "medium",
+      "confidence": "low",
       "priceBand": {
-        "min": 1603.45,
-        "median": 1621.72,
-        "max": 1812.51,
+        "min": 37.3,
+        "median": 331.08,
+        "max": 1857.48,
         "currency": "SGD"
       },
-      "recommendation": "Monitor",
-      "mentions": 6,
-      "sources": 4,
-      "recentMentions": 6,
-      "momentumRatio": 7,
+      "recommendation": "Test & watch",
+      "mentions": 2,
+      "sources": 1,
+      "recentMentions": 2,
+      "momentumRatio": 3,
       "searchGrowth": null,
-      "launches": 7,
-      "launchBrands": 1,
-      "storeMatches": 24,
-      "coverage": 3,
-      "reviewCount": 0,
-      "avgRating": null,
+      "launches": 14,
+      "launchBrands": 4,
+      "storeMatches": 101,
+      "coverage": 15,
+      "reviewCount": 645,
+      "avgRating": 4.94,
       "orderUnits": 0,
       "evidence": [
         {
-          "title": "19 Contemporary Bag Brands To Know And Invest In",
-          "url": "https://www.vogue.co.uk/article/contemporary-bag-brands",
-          "source": "British Vogue",
-          "publishedAt": "2026-12-04T16:57:02.000Z"
+          "title": "Justin Bieber Teases Cozy SKYLRK Slo Pro Slip-On Sneaker",
+          "url": "https://hypebeast.com/2026/12/justin-bieber-teases-cozy-skylrk-slo-pro-slip-on-sneaker",
+          "source": "Hypebeast",
+          "publishedAt": "2026-12-07T03:38:22.000Z"
         },
         {
-          "title": "DeMellier Has Just Launched The Perfect New Work Bag",
-          "url": "https://www.vogue.co.uk/article/demellier-barcelona-bag",
-          "source": "British Vogue",
-          "publishedAt": "2026-12-03T10:23:15.000Z"
-        },
-        {
-          "title": "Shop The DeMellier Black Friday Sale 2026",
-          "url": "https://www.vogue.co.uk/article/demellier-black-friday-sale",
-          "source": "British Vogue",
-          "publishedAt": "2026-11-28T08:03:00.000Z"
-        },
-        {
-          "title": "Everything to Know About DeMellier’s Black Friday Sale",
-          "url": "https://www.harpersbazaar.com/fashion/trends/a74455502/demellier-black-friday-sale-2026/",
-          "source": "Harper's Bazaar",
-          "publishedAt": "2026-11-27T19:13:16.000Z"
-        },
-        {
-          "title": "DeMellier’s Black Friday Sale Includes Celebrity-Worn Handbags",
-          "url": "https://www.elle.com/fashion/shopping/a74440752/demellier-black-friday-sale-2026/",
-          "source": "ELLE",
-          "publishedAt": "2026-11-27T15:04:00.000Z"
+          "title": "JW Anderson Debuts Its First-Ever Sneaker With the Vintage-Inspired Anchor",
+          "url": "https://hypebeast.com/2026/11/jw-anderson-the-anchor-sneaker-se0036la0431600-release-info",
+          "source": "Hypebeast",
+          "publishedAt": "2026-11-27T06:17:17.000Z"
         }
       ]
     },
     {
-      "key": "quiet luxury",
-      "name": "Quiet Luxury",
+      "key": "quiet luxury / logo-less",
+      "name": "Quiet luxury / logo-less",
       "type": "theme",
       "keywords": [
         "quiet luxury",
-        "minimalist",
-        "understated",
-        "clean lines",
         "logo-less",
         "logoless",
-        "stealth wealth"
+        "stealth wealth",
+        "understated",
+        "minimalist"
       ],
-      "summary": "Understated, minimalist quiet luxury styles continue to drive high consumer demand for versatile, investment-worthy leather accessories.",
+      "summary": null,
       "origins": [
-        "llm",
         "lexicon"
       ],
-      "wiki": "Quiet luxury",
+      "wiki": null,
       "demandScore": 49,
       "change": null,
       "components": {
         "buzz": 29,
-        "momentum": 100,
-        "search": 40,
-        "launches": 56,
+        "momentum": 90,
+        "search": null,
+        "launches": 58,
         "customers": 31
       },
       "confidence": "low",
       "priceBand": {
-        "min": 46.46,
-        "median": 74.34,
-        "max": 611.78,
+        "min": 46.63,
+        "median": 76.16,
+        "max": 613.98,
         "currency": "SGD"
       },
       "recommendation": "Monitor",
@@ -540,10 +514,10 @@
       "sources": 2,
       "recentMentions": 2,
       "momentumRatio": 3,
-      "searchGrowth": -0.095,
-      "launches": 10,
+      "searchGrowth": null,
+      "launches": 11,
       "launchBrands": 1,
-      "storeMatches": 31,
+      "storeMatches": 32,
       "coverage": 1,
       "reviewCount": 34,
       "avgRating": 5,
@@ -580,7 +554,7 @@
       ],
       "wiki": null,
       "demandScore": 45,
-      "change": 1,
+      "change": 0,
       "components": {
         "buzz": 39,
         "momentum": 100,
@@ -590,9 +564,9 @@
       },
       "confidence": "medium",
       "priceBand": {
-        "min": 37.17,
-        "median": 227.67000000000002,
-        "max": 1587.53,
+        "min": 37.3,
+        "median": 228.49,
+        "max": 1593.24,
         "currency": "SGD"
       },
       "recommendation": "Low priority",
@@ -700,68 +674,142 @@
       ]
     },
     {
-      "key": "animal print",
-      "name": "Animal Print",
-      "type": "detail",
+      "key": "demellier",
+      "name": "DeMellier",
+      "type": "brand",
       "keywords": [
-        "leopard print",
-        "cow print",
-        "zebra print",
-        "tiger print",
-        "exotic pattern"
+        "DeMellier",
+        "DeMellier"
       ],
-      "summary": "Animal prints are expanding beyond classic leopard into cow, zebra, and tiger patterns to offer striking accent styles.",
+      "summary": null,
       "origins": [
-        "llm"
+        "lexicon"
       ],
-      "wiki": "Animal print",
+      "wiki": null,
       "demandScore": 41,
-      "change": null,
+      "change": -11,
       "components": {
-        "buzz": 39,
+        "buzz": 49,
         "momentum": 100,
-        "search": 60,
+        "search": null,
         "launches": 0,
         "customers": 0
       },
       "confidence": "medium",
-      "priceBand": {
-        "min": 317.5,
-        "median": 317.5,
-        "max": 317.5,
-        "currency": "SGD"
-      },
-      "recommendation": "Low priority",
-      "mentions": 3,
+      "priceBand": null,
+      "recommendation": "Monitor",
+      "mentions": 5,
       "sources": 3,
-      "recentMentions": 3,
-      "momentumRatio": 4,
-      "searchGrowth": 0.098,
+      "recentMentions": 5,
+      "momentumRatio": 6,
+      "searchGrowth": null,
       "launches": 0,
       "launchBrands": 0,
-      "storeMatches": 1,
+      "storeMatches": 0,
       "coverage": 0,
       "reviewCount": 0,
       "avgRating": null,
       "orderUnits": 0,
       "evidence": [
         {
-          "title": "Not Leopard Print—Emma Watson Found the Shoe Trend That Looks Even Chicer With Leather Skirts",
-          "url": "https://www.whowhatwear.com/fashion/celebrity-style/striped-heels-leather-skirt-outfit-emma-watson-2026",
-          "source": "Who What Wear",
-          "publishedAt": "2026-12-04T11:59:40.000Z"
-        },
-        {
-          "title": "It’s Official: An Animal Print Bag Is a Wardrobe Must, and This Season It’s About More Than Just Leopard",
-          "url": "https://www.purseblog.com/trends/its-official-an-animal-print-bag-is-a-wardrobe-must/",
-          "source": "PurseBlog",
-          "publishedAt": "2026-12-01T15:00:00.000Z"
-        },
-        {
-          "title": "The Rixo Black Friday Sale Is Here – These Are The Pieces To Secure",
-          "url": "https://www.vogue.co.uk/article/rixo-black-friday-sale-2026",
+          "title": "19 Contemporary Bag Brands To Know And Invest In",
+          "url": "https://www.vogue.co.uk/article/contemporary-bag-brands",
           "source": "British Vogue",
-          "publishedAt": "2026-11-25T15:29:55.000Z"
+          "publishedAt": "2026-12-04T16:57:02.000Z"
+        },
+        {
+          "title": "DeMellier Has Just Launched The Perfect New Work Bag",
+          "url": "https://www.vogue.co.uk/article/demellier-barcelona-bag",
+          "source": "British Vogue",
+          "publishedAt": "2026-12-03T10:23:15.000Z"
+        },
+        {
+          "title": "Shop The DeMellier Black Friday Sale 2026",
+          "url": "https://www.vogue.co.uk/article/demellier-black-friday-sale",
+          "source": "British Vogue",
+          "publishedAt": "2026-11-28T08:03:00.000Z"
+        },
+        {
+          "title": "Everything to Know About DeMellier’s Black Friday Sale",
+          "url": "https://www.harpersbazaar.com/fashion/trends/a74455502/demellier-black-friday-sale-2026/",
+          "source": "Harper's Bazaar",
+          "publishedAt": "2026-11-27T19:13:16.000Z"
+        },
+        {
+          "title": "DeMellier’s Black Friday Sale Includes Celebrity-Worn Handbags",
+          "url": "https://www.elle.com/fashion/shopping/a74440752/demellier-black-friday-sale-2026/",
+          "source": "ELLE",
+          "publishedAt": "2026-11-27T15:04:00.000Z"
+        }
+      ]
+    },
+    {
+      "key": "the row",
+      "name": "The Row",
+      "type": "brand",
+      "keywords": [
+        "The Row",
+        "The Row"
+      ],
+      "summary": null,
+      "origins": [
+        "lexicon"
+      ],
+      "wiki": null,
+      "demandScore": 40,
+      "change": 2,
+      "components": {
+        "buzz": 45,
+        "momentum": 100,
+        "search": null,
+        "launches": 0,
+        "customers": 0
+      },
+      "confidence": "medium",
+      "priceBand": null,
+      "recommendation": "Monitor",
+      "mentions": 5,
+      "sources": 2,
+      "recentMentions": 5,
+      "momentumRatio": 6,
+      "searchGrowth": null,
+      "launches": 0,
+      "launchBrands": 0,
+      "storeMatches": 0,
+      "coverage": 0,
+      "reviewCount": 0,
+      "avgRating": null,
+      "orderUnits": 0,
+      "evidence": [
+        {
+          "title": "27 Last-Minute Luxury Gifts to Spoil Your Loved Ones With—From Chanel Lipsticks to The Row Bags",
+          "url": "https://www.whowhatwear.com/fashion/luxury/last-minute-luxury-gift-ideas",
+          "source": "Who What Wear",
+          "publishedAt": "2026-12-06T12:00:00.000Z"
+        },
+        {
+          "title": "The Best Quiet Luxury Handbags Are Minimalist and Chic",
+          "url": "https://www.vogue.com/article/minimalist-bags",
+          "source": "Vogue",
+          "publishedAt": "2026-12-05T11:00:00.000Z"
+        },
+        {
+          "title": "From Bags to Shoes to Outerwear—Excellent Finds From a Rare Sale at The Row",
+          "url": "https://www.whowhatwear.com/fashion/the-row-sale-shopping",
+          "source": "Who What Wear",
+          "publishedAt": "2026-12-04T21:00:00.000Z"
+        },
+        {
+          "title": "The Row’s Latest Quiet-Luxury Bag Has Just Landed, And It’s Already a Cult Favourite",
+          "url": "https://www.whowhatwear.com/fashion/handbags/the-row-kit-tote-bag",
+          "source": "Who What Wear",
+          "publishedAt": "2026-12-04T07:00:00.000Z"
+        },
+        {
+          "title": "I Never Thought I’d Find The Row Bags On Sale—9 Elegant Styles That’ll Be Gone by Next Week",
+          "url": "https://www.whowhatwear.com/fashion/shopping/the-row-bag-black-friday-sale-2026",
+          "source": "Who What Wear",
+          "publishedAt": "2026-11-28T07:00:00.000Z"
         }
       ]
     },
@@ -852,9 +900,9 @@
       },
       "confidence": "low",
       "priceBand": {
-        "min": 665.99,
-        "median": 786.02,
-        "max": 906.05,
+        "min": 831.59,
+        "median": 983.1400000000001,
+        "max": 1134.69,
         "currency": "SGD"
       },
       "recommendation": "Low priority",
@@ -892,12 +940,12 @@
       ]
     },
     {
-      "key": "the row",
-      "name": "The Row",
+      "key": "chanel",
+      "name": "Chanel",
       "type": "brand",
       "keywords": [
-        "The Row",
-        "The Row"
+        "Chanel",
+        "Chanel"
       ],
       "summary": null,
       "origins": [
@@ -905,7 +953,7 @@
       ],
       "wiki": null,
       "demandScore": 38,
-      "change": 0,
+      "change": 3,
       "components": {
         "buzz": 41,
         "momentum": 100,
@@ -930,28 +978,28 @@
       "orderUnits": 0,
       "evidence": [
         {
-          "title": "The Best Quiet Luxury Handbags Are Minimalist and Chic",
-          "url": "https://www.vogue.com/article/minimalist-bags",
-          "source": "Vogue",
-          "publishedAt": "2026-12-05T11:00:00.000Z"
+          "title": "27 Last-Minute Luxury Gifts to Spoil Your Loved Ones With—From Chanel Lipsticks to The Row Bags",
+          "url": "https://www.whowhatwear.com/fashion/luxury/last-minute-luxury-gift-ideas",
+          "source": "Who What Wear",
+          "publishedAt": "2026-12-06T12:00:00.000Z"
         },
         {
-          "title": "From Bags to Shoes to Outerwear—Excellent Finds From a Rare Sale at The Row",
-          "url": "https://www.whowhatwear.com/fashion/the-row-sale-shopping",
-          "source": "Who What Wear",
-          "publishedAt": "2026-12-04T21:00:00.000Z"
+          "title": "Bravissimo! Matthieu Blazy Presents a Colorfully Coco-Coded Collection with a Roman Twist for Chanel Métiers d’Art 2027",
+          "url": "https://www.purseblog.com/chanel/chanel-metiers-d-art-2027-review/",
+          "source": "PurseBlog",
+          "publishedAt": "2026-12-03T15:00:00.000Z"
         },
         {
-          "title": "The Row’s Latest Quiet-Luxury Bag Has Just Landed, And It’s Already a Cult Favourite",
-          "url": "https://www.whowhatwear.com/fashion/handbags/the-row-kit-tote-bag",
-          "source": "Who What Wear",
-          "publishedAt": "2026-12-04T07:00:00.000Z"
+          "title": "The 3 Chanel Beauty Items Perfect for Holiday Gifting",
+          "url": "https://www.purseblog.com/chanel/the-3-chanel-beauty-items-perfect-for-holiday-gifting/",
+          "source": "PurseBlog",
+          "publishedAt": "2026-12-02T21:00:00.000Z"
         },
         {
-          "title": "I Never Thought I’d Find The Row Bags On Sale—9 Elegant Styles That’ll Be Gone by Next Week",
-          "url": "https://www.whowhatwear.com/fashion/shopping/the-row-bag-black-friday-sale-2026",
-          "source": "Who What Wear",
-          "publishedAt": "2026-11-28T07:00:00.000Z"
+          "title": "Upper East Siders Carried Their Best Bags During the Pre-Thanksgiving Rush",
+          "url": "https://www.purseblog.com/bags-in-the-wild/ues-best-bags-during-novembers-pre-thanksgiving-rush/",
+          "source": "PurseBlog",
+          "publishedAt": "2026-12-01T18:00:00.000Z"
         }
       ]
     },
@@ -1072,64 +1120,6 @@
       ]
     },
     {
-      "key": "chanel",
-      "name": "Chanel",
-      "type": "brand",
-      "keywords": [
-        "Chanel",
-        "Chanel"
-      ],
-      "summary": null,
-      "origins": [
-        "lexicon"
-      ],
-      "wiki": null,
-      "demandScore": 35,
-      "change": 0,
-      "components": {
-        "buzz": 32,
-        "momentum": 100,
-        "search": null,
-        "launches": 0,
-        "customers": 0
-      },
-      "confidence": "low",
-      "priceBand": null,
-      "recommendation": "Monitor",
-      "mentions": 3,
-      "sources": 1,
-      "recentMentions": 3,
-      "momentumRatio": 4,
-      "searchGrowth": null,
-      "launches": 0,
-      "launchBrands": 0,
-      "storeMatches": 0,
-      "coverage": 0,
-      "reviewCount": 0,
-      "avgRating": null,
-      "orderUnits": 0,
-      "evidence": [
-        {
-          "title": "Bravissimo! Matthieu Blazy Presents a Colorfully Coco-Coded Collection with a Roman Twist for Chanel Métiers d’Art 2027",
-          "url": "https://www.purseblog.com/chanel/chanel-metiers-d-art-2027-review/",
-          "source": "PurseBlog",
-          "publishedAt": "2026-12-03T15:00:00.000Z"
-        },
-        {
-          "title": "The 3 Chanel Beauty Items Perfect for Holiday Gifting",
-          "url": "https://www.purseblog.com/chanel/the-3-chanel-beauty-items-perfect-for-holiday-gifting/",
-          "source": "PurseBlog",
-          "publishedAt": "2026-12-02T21:00:00.000Z"
-        },
-        {
-          "title": "Upper East Siders Carried Their Best Bags During the Pre-Thanksgiving Rush",
-          "url": "https://www.purseblog.com/bags-in-the-wild/ues-best-bags-during-novembers-pre-thanksgiving-rush/",
-          "source": "PurseBlog",
-          "publishedAt": "2026-12-01T18:00:00.000Z"
-        }
-      ]
-    },
-    {
       "key": "metallics",
       "name": "Metallics",
       "type": "colour",
@@ -1144,8 +1134,8 @@
         "lexicon"
       ],
       "wiki": null,
-      "demandScore": 34,
-      "change": 0,
+      "demandScore": 35,
+      "change": 1,
       "components": {
         "buzz": 25,
         "momentum": 90,
@@ -1155,9 +1145,9 @@
       },
       "confidence": "low",
       "priceBand": {
-        "min": 139.39,
-        "median": 751.17,
-        "max": 998.98,
+        "min": 139.89,
+        "median": 753.87,
+        "max": 1002.57,
         "currency": "SGD"
       },
       "recommendation": "Low priority",
@@ -1185,175 +1175,6 @@
           "url": "https://hypebeast.com/2026/11/infinix-zclip-2-pro-earbuds-snack-bag",
           "source": "Hypebeast",
           "publishedAt": "2026-11-25T16:00:47.000Z"
-        }
-      ]
-    },
-    {
-      "key": "soft flap silhouettes",
-      "name": "Soft Flap Silhouettes",
-      "type": "silhouette",
-      "keywords": [
-        "flamenco",
-        "drawstring",
-        "soft flap",
-        "convertible shoulder"
-      ],
-      "summary": "Relaxed, soft flap shapes like the Loewe Flamenco Flap combine slouchy tactile aesthetics with multi-wear functionality.",
-      "origins": [
-        "llm"
-      ],
-      "wiki": null,
-      "demandScore": 33,
-      "change": null,
-      "components": {
-        "buzz": 16,
-        "momentum": 85,
-        "search": null,
-        "launches": 42,
-        "customers": 0
-      },
-      "confidence": "low",
-      "priceBand": {
-        "min": 61.95,
-        "median": 793.765,
-        "max": 1386.19,
-        "currency": "SGD"
-      },
-      "recommendation": "Low priority",
-      "mentions": 1,
-      "sources": 1,
-      "recentMentions": 1,
-      "momentumRatio": 2,
-      "searchGrowth": null,
-      "launches": 5,
-      "launchBrands": 3,
-      "storeMatches": 8,
-      "coverage": 1,
-      "reviewCount": 0,
-      "avgRating": null,
-      "orderUnits": 0,
-      "evidence": [
-        {
-          "title": "Spotted: The New Loewe Flamenco Flap Bag",
-          "url": "https://www.purseblog.com/loewe/spotted-the-new-loewe-flamenco-flap-bag/",
-          "source": "PurseBlog",
-          "publishedAt": "2026-11-30T21:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "key": "intrecciato weave",
-      "name": "Intrecciato Weave",
-      "type": "material",
-      "keywords": [
-        "intrecciato",
-        "woven",
-        "braided",
-        "interwoven texture",
-        "basket weave",
-        "raffia"
-      ],
-      "summary": "Intrecciato woven leather craftsmanship is gaining strong momentum, driving interest in rich, tactile interwoven textures.",
-      "origins": [
-        "llm",
-        "lexicon"
-      ],
-      "wiki": null,
-      "demandScore": 32,
-      "change": null,
-      "components": {
-        "buzz": 25,
-        "momentum": 100,
-        "search": null,
-        "launches": 0,
-        "customers": 0
-      },
-      "confidence": "low",
-      "priceBand": {
-        "min": 495.62,
-        "median": 762.79,
-        "max": 1029.96,
-        "currency": "SGD"
-      },
-      "recommendation": "Low priority",
-      "mentions": 2,
-      "sources": 1,
-      "recentMentions": 2,
-      "momentumRatio": 3,
-      "searchGrowth": null,
-      "launches": 0,
-      "launchBrands": 0,
-      "storeMatches": 2,
-      "coverage": 0,
-      "reviewCount": 0,
-      "avgRating": null,
-      "orderUnits": 0,
-      "evidence": [
-        {
-          "title": "Nike Weaves Together Pretty Pink “Bottega” Jordans",
-          "url": "https://www.highsnobiety.com/p/jordan-1-low-mm-neo-pink/",
-          "source": "Highsnobiety",
-          "publishedAt": "2026-11-28T21:20:19.000Z"
-        },
-        {
-          "title": "adidas Made a Beautiful Intrecciato Slip-on on Its Own",
-          "url": "https://www.highsnobiety.com/p/adidas-handball-slip-on-freizeit/",
-          "source": "Highsnobiety",
-          "publishedAt": "2026-11-28T21:16:58.000Z"
-        }
-      ]
-    },
-    {
-      "key": "evening clutches & jewelry bags",
-      "name": "Evening Clutches & Jewelry Bags",
-      "type": "silhouette",
-      "keywords": [
-        "crystal clutch",
-        "bangle handle",
-        "under-the-arm pouch",
-        "evening clutch"
-      ],
-      "summary": "Embellished party clutches and metallic bangle-handle minis are driving seasonal sales as functional alternatives to traditional jewelry.",
-      "origins": [
-        "llm"
-      ],
-      "wiki": "Clutch (handbag)",
-      "demandScore": 31,
-      "change": null,
-      "components": {
-        "buzz": 29,
-        "momentum": 75,
-        "search": 47,
-        "launches": 0,
-        "customers": 0
-      },
-      "confidence": "low",
-      "priceBand": null,
-      "recommendation": "Low priority",
-      "mentions": 2,
-      "sources": 2,
-      "recentMentions": 1,
-      "momentumRatio": 1.53,
-      "searchGrowth": -0.028,
-      "launches": 0,
-      "launchBrands": 0,
-      "storeMatches": 0,
-      "coverage": 0,
-      "reviewCount": 0,
-      "avgRating": null,
-      "orderUnits": 0,
-      "evidence": [
-        {
-          "title": "The Best New Party Bags Are Basically Jewelry for Your Outfit",
-          "url": "https://www.elle.com/fashion/shopping/a73762164/best-party-bags/",
-          "source": "ELLE",
-          "publishedAt": "2026-11-24T21:12:45.000Z"
-        },
-        {
-          "title": "Clutch Season Is Here, and the Options Are Endless—We’re Narrowing Down the Best!",
-          "url": "https://www.purseblog.com/best-of/clutch-season-is-here-were-narrowing-down-the-best/",
-          "source": "PurseBlog",
-          "publishedAt": "2026-11-20T15:00:00.000Z"
         }
       ]
     },
@@ -1524,6 +1345,66 @@
       ]
     },
     {
+      "key": "woven leather",
+      "name": "Woven leather",
+      "type": "material",
+      "keywords": [
+        "woven",
+        "intrecciato",
+        "basket weave",
+        "braided",
+        "raffia"
+      ],
+      "summary": null,
+      "origins": [
+        "lexicon"
+      ],
+      "wiki": null,
+      "demandScore": 30,
+      "change": null,
+      "components": {
+        "buzz": 25,
+        "momentum": 90,
+        "search": null,
+        "launches": 0,
+        "customers": 0
+      },
+      "confidence": "low",
+      "priceBand": {
+        "min": 621.75,
+        "median": 827.705,
+        "max": 1033.66,
+        "currency": "SGD"
+      },
+      "recommendation": "Low priority",
+      "mentions": 2,
+      "sources": 1,
+      "recentMentions": 2,
+      "momentumRatio": 3,
+      "searchGrowth": null,
+      "launches": 0,
+      "launchBrands": 0,
+      "storeMatches": 2,
+      "coverage": 0,
+      "reviewCount": 0,
+      "avgRating": null,
+      "orderUnits": 0,
+      "evidence": [
+        {
+          "title": "Nike Weaves Together Pretty Pink “Bottega” Jordans",
+          "url": "https://www.highsnobiety.com/p/jordan-1-low-mm-neo-pink/",
+          "source": "Highsnobiety",
+          "publishedAt": "2026-11-28T21:20:19.000Z"
+        },
+        {
+          "title": "adidas Made a Beautiful Intrecciato Slip-on on Its Own",
+          "url": "https://www.highsnobiety.com/p/adidas-handball-slip-on-freizeit/",
+          "source": "Highsnobiety",
+          "publishedAt": "2026-11-28T21:16:58.000Z"
+        }
+      ]
+    },
+    {
       "key": "gucci",
       "name": "Gucci",
       "type": "brand",
@@ -1626,113 +1507,6 @@
           "publishedAt": "2026-11-25T18:00:00.000Z"
         }
       ]
-    },
-    {
-      "key": "archival revival",
-      "name": "Archival Revival",
-      "type": "theme",
-      "keywords": [
-        "archival revival",
-        "heritage reissue",
-        "vintage inspired",
-        "brand archive"
-      ],
-      "summary": "Luxury houses are leveraging nostalgia by re-releasing iconic heritage designs from their archives to captivate premium handbag buyers.",
-      "origins": [
-        "llm"
-      ],
-      "wiki": null,
-      "demandScore": 28,
-      "change": null,
-      "components": {
-        "buzz": 29,
-        "momentum": 74,
-        "search": null,
-        "launches": 0,
-        "customers": 0
-      },
-      "confidence": "low",
-      "priceBand": null,
-      "recommendation": "Monitor",
-      "mentions": 2,
-      "sources": 2,
-      "recentMentions": 1,
-      "momentumRatio": 1.53,
-      "searchGrowth": null,
-      "launches": 0,
-      "launchBrands": 0,
-      "storeMatches": 0,
-      "coverage": 0,
-      "reviewCount": 0,
-      "avgRating": null,
-      "orderUnits": 0,
-      "evidence": [
-        {
-          "title": "JW Anderson Debuts Its First-Ever Sneaker With the Vintage-Inspired Anchor",
-          "url": "https://hypebeast.com/2026/11/jw-anderson-the-anchor-sneaker-se0036la0431600-release-info",
-          "source": "Hypebeast",
-          "publishedAt": "2026-11-27T06:17:17.000Z"
-        },
-        {
-          "title": "The Business of Nostalgia: Why Luxury Brands Are Revisiting Their Archives",
-          "url": "https://www.purseblog.com/report/the-business-of-nostalgia/",
-          "source": "PurseBlog",
-          "publishedAt": "2026-11-20T18:00:00.000Z"
-        }
-      ]
-    },
-    {
-      "key": "bag charms & personalization",
-      "name": "Bag Charms & Personalization",
-      "type": "detail",
-      "keywords": [
-        "charm accessory",
-        "plush charm",
-        "clip charm",
-        "keychain charm"
-      ],
-      "summary": "Viral charm accessories are emerging as high-margin add-ons that allow consumers to personalize classic handbags.",
-      "origins": [
-        "llm"
-      ],
-      "wiki": null,
-      "demandScore": 25,
-      "change": null,
-      "components": {
-        "buzz": 16,
-        "momentum": 83,
-        "search": null,
-        "launches": 0,
-        "customers": 0
-      },
-      "confidence": "low",
-      "priceBand": {
-        "min": 37.17,
-        "median": 37.17,
-        "max": 37.17,
-        "currency": "SGD"
-      },
-      "recommendation": "Low priority",
-      "mentions": 1,
-      "sources": 1,
-      "recentMentions": 1,
-      "momentumRatio": 2,
-      "searchGrowth": null,
-      "launches": 0,
-      "launchBrands": 0,
-      "storeMatches": 1,
-      "coverage": 0,
-      "reviewCount": 0,
-      "avgRating": null,
-      "orderUnits": 0,
-      "evidence": [
-        {
-          "title": "The Best Gifts For Teenage Girls, According To Team Vogue's Daughters",
-          "url": "https://www.vogue.co.uk/gallery/best-gifts-for-teenage-girls",
-          "source": "British Vogue",
-          "publishedAt": "2026-11-27T07:06:00.000Z"
-        }
-      ]
     }
   ],
   "automation": {
@@ -1742,6 +1516,7 @@
       "Mini & micro bags",
       "Suede",
       "Clutches & pouches",
+      "Cognac & caramel",
       "Oversized totes"
     ],
     "actions": [
@@ -1767,12 +1542,12 @@
           "mini"
         ],
         "added": 6,
-        "alreadyStocked": 13
+        "alreadyStocked": 12
       },
       {
         "trend": "Suede",
-        "demandScore": 64,
-        "recommendation": "Test & watch",
+        "demandScore": 65,
+        "recommendation": "Promote",
         "keywords": [
           "suede",
           "nubuck"
@@ -1782,7 +1557,7 @@
       },
       {
         "trend": "Clutches & pouches",
-        "demandScore": 60,
+        "demandScore": 61,
         "recommendation": "Test & watch",
         "keywords": [
           "clutch",
@@ -1791,6 +1566,19 @@
         ],
         "added": 6,
         "alreadyStocked": 3
+      },
+      {
+        "trend": "Cognac & caramel",
+        "demandScore": 54,
+        "recommendation": "Test & watch",
+        "keywords": [
+          "cognac",
+          "caramel",
+          "camel",
+          "tan"
+        ],
+        "added": 6,
+        "alreadyStocked": 15
       },
       {
         "trend": "Oversized totes",
@@ -1803,24 +1591,30 @@
           "large tote",
           "xl tote"
         ],
-        "added": 1,
+        "added": 0,
         "alreadyStocked": 1
       }
     ],
-    "added": 25,
-    "tagged": 49
+    "added": 30,
+    "tagged": 68
   },
   "sourceSuggestions": [
-    {
-      "brand": "DeMellier",
-      "mentions": 6,
-      "demandScore": 52,
-      "note": "Not a configured source — check for a Shopify store and an affiliate/wholesale programme before adding."
-    },
     {
       "brand": "Coach",
       "mentions": 6,
       "demandScore": 42,
+      "note": "Not a configured source — check for a Shopify store and an affiliate/wholesale programme before adding."
+    },
+    {
+      "brand": "DeMellier",
+      "mentions": 5,
+      "demandScore": 41,
+      "note": "Not a configured source — check for a Shopify store and an affiliate/wholesale programme before adding."
+    },
+    {
+      "brand": "The Row",
+      "mentions": 5,
+      "demandScore": 40,
       "note": "Not a configured source — check for a Shopify store and an affiliate/wholesale programme before adding."
     },
     {
@@ -1830,7 +1624,7 @@
       "note": "Not a configured source — check for a Shopify store and an affiliate/wholesale programme before adding."
     },
     {
-      "brand": "The Row",
+      "brand": "Chanel",
       "mentions": 4,
       "demandScore": 38,
       "note": "Not a configured source — check for a Shopify store and an affiliate/wholesale programme before adding."
@@ -1845,12 +1639,6 @@
       "brand": "Loewe",
       "mentions": 3,
       "demandScore": 36,
-      "note": "Not a configured source — check for a Shopify store and an affiliate/wholesale programme before adding."
-    },
-    {
-      "brand": "Chanel",
-      "mentions": 3,
-      "demandScore": 35,
       "note": "Not a configured source — check for a Shopify store and an affiliate/wholesale programme before adding."
     },
     {
@@ -1879,7 +1667,7 @@
       "type": "feed",
       "source": "Vogue",
       "url": "https://www.vogue.com/feed/rss",
-      "items": 29,
+      "items": 30,
       "relevant": 1
     },
     {
@@ -1894,7 +1682,7 @@
       "source": "Harper's Bazaar",
       "url": "https://www.harpersbazaar.com/rss/all.xml/",
       "items": 50,
-      "relevant": 1
+      "relevant": 2
     },
     {
       "type": "feed",
@@ -1915,7 +1703,7 @@
       "source": "WWD",
       "url": "https://wwd.com/feed/",
       "items": 10,
-      "relevant": 0
+      "relevant": 1
     },
     {
       "type": "feed",
@@ -1929,7 +1717,7 @@
       "source": "Who What Wear",
       "url": "https://www.whowhatwear.com/rss",
       "items": 50,
-      "relevant": 8
+      "relevant": 4
     },
     {
       "type": "feed",
@@ -1942,7 +1730,7 @@
       "type": "feed",
       "source": "Hypebeast",
       "url": "https://hypebeast.com/feed",
-      "items": 18,
+      "items": 20,
       "relevant": 2
     },
     {
@@ -1986,7 +1774,7 @@
       "type": "store",
       "source": "Portland Leather Goods",
       "url": "https://www.portlandleathergoods.com",
-      "items": 250
+      "items": 234
     },
     {
       "type": "store",

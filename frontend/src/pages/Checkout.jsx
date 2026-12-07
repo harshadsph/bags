@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { api, money } from '../api.js';
 import { useCart } from '../context/CartContext.jsx';
 import { useSettings } from '../context/SettingsContext.jsx';
@@ -14,12 +14,13 @@ export default function Checkout() {
   });
   const { items, subtotal, clear } = useCart();
   const [searchParams] = useSearchParams();
+  const navigate = useNavigate();
   const [form, setForm] = useState({ name: '', email: '', address: '' });
   const [termsAccepted, setTermsAccepted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
 
-  const { currency, shipping: rules, curatedLeadTime } = useSettings();
+  const { currency, shipping: rules, curatedLeadTime, paymentsEnabled } = useSettings();
   const shipping = subtotal >= rules.freeOver || subtotal === 0 ? 0 : rules.flat;
   const hasCurated = items.some((i) => i.curated);
 
@@ -37,7 +38,12 @@ export default function Checkout() {
     setError('');
     try {
       const session = await api.createCheckoutSession({ items: items.map(({ id, variantId, qty }) => ({ id, variantId, qty })), customer: form });
-      window.location.assign(session.url);
+      if (session.url) {
+        window.location.assign(session.url);
+      } else {
+        clear();
+        navigate(`/order/${encodeURIComponent(session.id)}`, { state: { manual: session } });
+      }
     } catch (err) {
       setError(err.message);
     } finally {
@@ -75,9 +81,10 @@ export default function Checkout() {
           <span>I have read and accept the <Link to="/terms">Terms &amp; curation disclosure</Link>.</span>
         </label>
         {searchParams.get('payment') === 'cancelled' && <p className="note">Payment was cancelled. Your cart is unchanged; you can try again when ready.</p>}
+        {!paymentsEnabled && <p className="note">Card payment is not available right now. Place your order and we will contact you by email with payment instructions.</p>}
         {error && <p className="error">{error}</p>}
         <button className="btn btn-block" disabled={submitting}>
-          {submitting ? 'Connecting to secure checkout…' : `Pay securely with Stripe · ${money(subtotal + shipping, currency)}`}
+          {submitting ? (paymentsEnabled ? 'Connecting to secure checkout…' : 'Placing order…') : `${paymentsEnabled ? 'Pay securely with Stripe' : 'Place order'} · ${money(subtotal + shipping, currency)}`}
         </button>
       </form>
       <aside className="summary">

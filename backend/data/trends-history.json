@@ -686,5 +686,102 @@
         "mentions": 1
       }
     }
+  },
+  {
+    "runAt": "2026-12-07T08:09:47.174Z",
+    "trends": {
+      "gifting season": {
+        "demandScore": 73,
+        "mentions": 26
+      },
+      "crossbody & sling bags": {
+        "demandScore": 71,
+        "mentions": 2
+      },
+      "mini & micro bags": {
+        "demandScore": 68,
+        "mentions": 3
+      },
+      "suede": {
+        "demandScore": 65,
+        "mentions": 6
+      },
+      "clutches & pouches": {
+        "demandScore": 61,
+        "mentions": 8
+      },
+      "cognac & caramel": {
+        "demandScore": 54,
+        "mentions": 2
+      },
+      "quiet luxury / logo-less": {
+        "demandScore": 49,
+        "mentions": 2
+      },
+      "oversized totes": {
+        "demandScore": 45,
+        "mentions": 3
+      },
+      "coach": {
+        "demandScore": 42,
+        "mentions": 6
+      },
+      "demellier": {
+        "demandScore": 41,
+        "mentions": 5
+      },
+      "the row": {
+        "demandScore": 40,
+        "mentions": 5
+      },
+      "tory burch": {
+        "demandScore": 39,
+        "mentions": 4
+      },
+      "patent leather": {
+        "demandScore": 39,
+        "mentions": 3
+      },
+      "chanel": {
+        "demandScore": 38,
+        "mentions": 4
+      },
+      "celine": {
+        "demandScore": 37,
+        "mentions": 3
+      },
+      "loewe": {
+        "demandScore": 36,
+        "mentions": 3
+      },
+      "metallics": {
+        "demandScore": 35,
+        "mentions": 2
+      },
+      "investment pieces": {
+        "demandScore": 31,
+        "mentions": 2
+      },
+      "hermès": {
+        "demandScore": 31,
+        "mentions": 2
+      },
+      "dior": {
+        "demandScore": 30,
+        "mentions": 3
+      },
+      "woven leather": {
+        "demandScore": 30,
+        "mentions": 2
+      },
+      "gucci": {
+        "demandScore": 30,
+        "mentions": 2
+      },
+      "louis vuitton": {
+        "demandScore": 30,
+        "mentions": 2
+      }
+    }
   }
 ]

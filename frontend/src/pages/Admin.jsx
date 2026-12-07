@@ -17,12 +17,14 @@ export default function Admin() {
   const [input, setInput] = useState('');
   const [scan, setScan] = useState(null);
   const [error, setError] = useState('');
+  const [payments, setPayments] = useState(null);
 
   const refresh = useCallback(async () => {
     if (!token) return;
     try {
       const s = await api.adminScan(token);
       setScan(s);
+      setPayments(await api.adminPayments(token));
       setError('');
     } catch (e) {
       setError(e.message);
@@ -71,6 +73,15 @@ export default function Admin() {
     }
   };
 
+  const togglePayments = async () => {
+    try {
+      setPayments(await api.adminSetPayments(token, !payments.stripeEnabled));
+      setError('');
+    } catch (e) {
+      setError(e.message);
+    }
+  };
+
   return (
     <div className="admin">
       <header className="section-head">
@@ -89,6 +100,31 @@ export default function Admin() {
         </nav>
       </header>
       {error && <p className="error">{error}</p>}
+
+      {payments && (
+        <section className="admin-card">
+          <header>
+            <h2>Stripe payments</h2>
+            <button
+              type="button"
+              role="switch"
+              aria-checked={payments.stripeEnabled}
+              aria-label="Stripe payments"
+              className={`toggle${payments.stripeEnabled ? ' on' : ''}`}
+              onClick={togglePayments}
+            >
+              <span className="toggle-knob" />
+              <span className="toggle-label">{payments.stripeEnabled ? 'On' : 'Off'}</span>
+            </button>
+          </header>
+          <p className="muted small">
+            {payments.stripeEnabled
+              ? 'Shoppers can pay by card at checkout.'
+              : 'Stripe is off: checkout still works and orders are placed without card payment. Collect payment from the customer yourself; these orders show as "manual" payment. Card payments already in progress still complete.'}
+            {!payments.configured && ' Stripe keys are not configured on the server, so checkout will fail until they are set.'}
+          </p>
+        </section>
+      )}
 
       <section className="admin-card">
         <header>

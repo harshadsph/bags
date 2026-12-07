@@ -1,4 +1,4 @@
-import { Fragment, useCallback, useEffect, useMemo, useState } from 'react';
+import { Fragment, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, money } from '../api.js';
 import { useSeo } from '../seo.js';
@@ -102,11 +102,27 @@ export default function AdminOrders() {
   const [expandedOrder, setExpandedOrder] = useState(null);
   const [savingOrder, setSavingOrder] = useState(null);
   const [error, setError] = useState('');
+  const [alerts, setAlerts] = useState([]);
+  const knownPaid = useRef(null);
 
   const refresh = useCallback(async () => {
     if (!token) return;
     try {
-      setOrders(await api.adminOrders(token));
+      const list = await api.adminOrders(token);
+      const paid = list.filter((order) => !order.paymentStatus || ['paid', 'manual'].includes(order.paymentStatus));
+      if (knownPaid.current) {
+        const fresh = paid.filter((order) => !knownPaid.current.has(order.id));
+        if (fresh.length) {
+          setAlerts((prev) => [...fresh, ...prev]);
+          if (typeof Notification !== 'undefined' && Notification.permission === 'granted') {
+            for (const order of fresh) {
+              new Notification(`New order #${order.id}`, { body: `${order.customer.name} · ${money(order.total, order.currency || 'USD')}` });
+            }
+          }
+        }
+      }
+      knownPaid.current = new Set(paid.map((order) => order.id));
+      setOrders(list);
       setError('');
     } catch (e) {
       setError(e.message);
@@ -120,6 +136,16 @@ export default function AdminOrders() {
   useEffect(() => {
     refresh();
   }, [refresh]);
+
+  useEffect(() => {
+    if (!token) return undefined;
+    const timer = setInterval(refresh, 30_000);
+    return () => clearInterval(timer);
+  }, [token, refresh]);
+
+  useEffect(() => {
+    document.title = alerts.length ? `(${alerts.length}) New orders | Mason Rouge` : 'Admin Orders | Mason Rouge';
+  }, [alerts.length]);
 
   const counts = useMemo(() => {
     const result = Object.fromEntries(ORDER_STATUSES.map(({ value }) => [value, 0]));
@@ -183,6 +209,17 @@ export default function AdminOrders() {
         </div>
       </header>
       {error && <p className="error">{error}</p>}
+      {alerts.length > 0 && (
+        <p className="notice" role="status">
+          🔔 {alerts.length} new order{alerts.length === 1 ? '' : 's'}: {alerts.map((order) => `#${order.id}`).join(', ')}{' '}
+          <button className="link-btn" onClick={() => setAlerts([])}>Dismiss</button>
+        </p>
+      )}
+      {typeof Notification !== 'undefined' && Notification.permission === 'default' && (
+        <button className="btn btn-sm btn-outline" onClick={() => Notification.requestPermission().then(() => setError(''))}>
+          Enable desktop notifications
+        </button>
+      )}
 
       <nav className="order-status-tabs" aria-label="Filter orders by status">
         {STATUSES.map(({ value, label }) => {
@@ -235,12 +272,12 @@ export default function AdminOrders() {
                         className={`order-status-select status-${order.status || 'new'}`}
                         value={order.status || 'new'}
                         onChange={(e) => setStatus(order.id, e.target.value)}
-                        disabled={savingOrder === order.id || Boolean(order.paymentStatus && order.paymentStatus !== 'paid')}
+                        disabled={savingOrder === order.id || Boolean(order.paymentStatus && !['paid', 'manual'].includes(order.paymentStatus))}
                         aria-label={`Status of order ${order.id}`}
                       >
                         {ORDER_STATUSES.map(({ value, label }) => <option key={value} value={value}>{label}</option>)}
                       </select>
-                      {order.paymentStatus && <span className="muted admin-product-brand">Payment: {order.paymentStatus}</span>}
+                      {order.paymentStatus && <span className="muted admin-product-brand">Payment: {order.paymentStatus === 'manual' ? 'manual — collect from customer' : order.paymentStatus}</span>}
                     </td>
                     <td>
                       <button

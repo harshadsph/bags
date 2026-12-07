@@ -10,6 +10,7 @@ import { scanReviews } from './reviews.js';
 import { runTrendAgent } from './trends/agent.js';
 import { loadSettings, retailPrice, shippingFor } from './pricing.js';
 import { createOrderLine, OrderLineError } from './order-lines.js';
+import { notifyNewOrder } from './notify.js';
 import { publicProduct } from './public-product.js';
 import { buildRobotsTxt, buildSitemapXml, normalizeSiteUrl, renderSeoDocument } from './seo.js';
 import { createCheckoutSession, retrieveCheckoutSession, StripeError, toStripeAmount, verifyStripeSignature } from './stripe.js';
@@ -19,6 +20,15 @@ const ADMIN_TOKEN = process.env.ADMIN_TOKEN || '';
 const SCAN_INTERVAL_HOURS = Number(process.env.SCAN_INTERVAL_HOURS) || 0;
 const TREND_INTERVAL_HOURS = Number(process.env.TREND_INTERVAL_HOURS) || 0;
 const SITE_URL = normalizeSiteUrl(process.env.PUBLIC_SITE_URL);
+const NOTIFY_WEBHOOK_URL = process.env.NOTIFY_WEBHOOK_URL || '';
+const NOTIFY_EMAIL = {
+  to: process.env.NOTIFY_EMAIL_TO || '',
+  from: process.env.NOTIFY_EMAIL_FROM || '',
+  host: process.env.SMTP_HOST || '',
+  port: Number(process.env.SMTP_PORT) || 587,
+  user: process.env.SMTP_USER || '',
+  pass: process.env.SMTP_PASS || '',
+};
 const STRIPE_SECRET_KEY = process.env.STRIPE_SECRET_KEY || '';
 const STRIPE_WEBHOOK_SECRET = process.env.STRIPE_WEBHOOK_SECRET || '';
 const STATIC_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'frontend', 'dist');
@@ -29,6 +39,7 @@ let own = { categories: [], products: [] };
 let catalog = { categories: [], products: [], brands: [] };
 let reviews = { products: {}, stores: {} };
 let settings;
+let stripeEnabled = true;
 let scanning = null;
 let trending = null;
 
@@ -42,6 +53,7 @@ class HttpError extends Error {
 // Merges our own stock with the latest scan of curated retailer products, priced in the store currency.
 async function buildCatalog() {
   settings = await loadSettings();
+  stripeEnabled = (await load('payments', {})).stripeEnabled !== false;
   own = await load('products', { categories: [], products: [] });
   const external = await load('external', { items: [], rates: null });
   reviews = await load('reviews', { products: {}, stores: {} });
@@ -211,7 +223,20 @@ function buildOrder(body) {
   return order;
 }
 
+// Stripe switched off: the order is still placed and fulfilled; payment is arranged with the customer manually.
+async function placeManualOrder(body) {
+  const order = buildOrder(body);
+  order.paymentStatus = 'manual';
+  await applyStockChanges(order);
+  const orders = await load('orders', []);
+  orders.push(order);
+  await save('orders', orders);
+  notifyNewOrder(order, { webhookUrl: NOTIFY_WEBHOOK_URL, siteUrl: SITE_URL, email: NOTIFY_EMAIL });
+  return { id: order.id, url: null, total: order.total, currency: order.currency, hasCurated: order.lines.some((line) => line.curated) };
+}
+
 async function createCheckout(body) {
+  if (!stripeEnabled) return placeManualOrder(body);
   if (!STRIPE_SECRET_KEY) throw new HttpError(503, 'Online payments are not configured yet');
   const order = buildOrder(body);
   let session;
@@ -229,6 +254,24 @@ async function createCheckout(body) {
   return { id: order.id, url: session.url };
 }
 
+// In-house stock is decremented only once an order is confirmed (paid, or placed manually); curated items are sourced per order.
+async function applyStockChanges(order) {
+  const updatedOwn = structuredClone(own);
+  for (const line of order.lines.filter((item) => !item.curated)) {
+    const product = updatedOwn.products.find((item) => item.id === line.id);
+    if (!product || product.stock < line.qty) throw new HttpError(409, `Insufficient stock to fulfil ${line.name}`);
+    product.stock -= line.qty;
+  }
+  if (order.lines.some((item) => !item.curated)) {
+    await save('products', updatedOwn);
+    own = updatedOwn;
+    for (const line of order.lines.filter((item) => !item.curated)) {
+      const product = catalog.products.find((item) => item.id === line.id);
+      if (product) product.stock = own.products.find((item) => item.id === line.id).stock;
+    }
+  }
+}
+
 async function updatePaymentFromStripeSession(session, eventType) {
   const orderId = session.metadata?.order_id;
   if (!orderId) throw new HttpError(400, 'Stripe checkout session is missing its order reference');
@@ -243,23 +286,12 @@ async function updatePaymentFromStripeSession(session, eventType) {
     throw new HttpError(400, 'Stripe checkout session does not match the order');
   }
 
+  let justPaid = false;
   if (session.payment_status === 'paid' && order.paymentStatus !== 'paid') {
-    // Apply in-house stock changes only after Stripe confirms payment; curated items are sourced per order.
-    const updatedOwn = structuredClone(own);
-    for (const line of order.lines.filter((item) => !item.curated)) {
-      const product = updatedOwn.products.find((item) => item.id === line.id);
-      if (!product || product.stock < line.qty) throw new HttpError(409, `Insufficient stock to fulfil ${line.name}`);
-      product.stock -= line.qty;
-    }
-    if (order.lines.some((item) => !item.curated)) {
-      await save('products', updatedOwn);
-      own = updatedOwn;
-      for (const line of order.lines.filter((item) => !item.curated)) {
-        const product = catalog.products.find((item) => item.id === line.id);
-        if (product) product.stock = own.products.find((item) => item.id === line.id).stock;
-      }
-    }
+    await applyStockChanges(order);
     order.paymentStatus = 'paid';
+    order.paidAt = new Date().toISOString();
+    justPaid = true;
   } else if (order.paymentStatus === 'pending' && eventType === 'checkout.session.expired') {
     order.paymentStatus = 'expired';
   } else if (order.paymentStatus === 'pending' && eventType === 'checkout.session.async_payment_failed') {
@@ -267,6 +299,7 @@ async function updatePaymentFromStripeSession(session, eventType) {
   }
 
   await save('orders', orders);
+  if (justPaid) notifyNewOrder(order, { webhookUrl: NOTIFY_WEBHOOK_URL, siteUrl: SITE_URL, email: NOTIFY_EMAIL });
   return order;
 }
 
@@ -371,7 +404,7 @@ async function handle(req, res) {
   const route = `${req.method} ${pathname}`;
   if (route === 'GET /api/health') return send(res, 200, { ok: true });
   if (route === 'GET /api/settings') {
-    return send(res, 200, { currency: settings.currency, shipping: settings.shipping, curatedLeadTime: settings.curated.leadTime });
+    return send(res, 200, { currency: settings.currency, shipping: settings.shipping, curatedLeadTime: settings.curated.leadTime, paymentsEnabled: stripeEnabled });
   }
   if (route === 'GET /api/categories') return send(res, 200, catalog.categories);
   if (route === 'GET /api/brands') return send(res, 200, catalog.brands);
@@ -406,12 +439,25 @@ async function handle(req, res) {
     const orders = await load('orders', []);
     const order = orders.find((o) => o.id === statusMatch[1]);
     if (!order) throw new HttpError(404, 'Order not found');
-    if (order.paymentStatus && order.paymentStatus !== 'paid') {
+    if (order.paymentStatus && !['paid', 'manual'].includes(order.paymentStatus)) {
       throw new HttpError(409, 'Order fulfilment can only be updated after payment is confirmed');
     }
     order.status = status;
     await save('orders', orders);
     return send(res, 200, order);
+  }
+
+  if (route === 'GET /api/admin/payments') {
+    requireAdmin(req);
+    return send(res, 200, { stripeEnabled, configured: Boolean(STRIPE_SECRET_KEY) });
+  }
+  if (route === 'PUT /api/admin/payments') {
+    requireAdmin(req);
+    const { stripeEnabled: next } = await readJson(req);
+    if (typeof next !== 'boolean') throw new HttpError(400, 'stripeEnabled must be true or false');
+    await save('payments', { stripeEnabled: next });
+    stripeEnabled = next;
+    return send(res, 200, { stripeEnabled, configured: Boolean(STRIPE_SECRET_KEY) });
   }
 
   if (route === 'GET /api/admin/scan') {

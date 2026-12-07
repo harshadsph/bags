@@ -14,7 +14,7 @@ A lightweight e-commerce SPA for premium leather bags (white / red / black theme
 - Slide-in **shopping cart** (persisted in `localStorage`), checkout and order confirmation.
 - Stripe-hosted card checkout: prices and selected colour variants are validated on the server, orders are marked paid only after a verified Stripe webhook or session check, and in-house stock is decremented only after payment succeeds.
 - Retailer, source URL and source cost are **never sent to shoppers** — they are stored only on the order for fulfilment.
-- **`/admin`** (token-protected): scan report and a "Rescan retailers" button.
+- **`/admin`** (token-protected): scan report, a "Rescan retailers" button and a **Stripe on/off toggle**. With Stripe off, checkout still works: orders are placed with payment status `manual`, stock is reserved, you are notified, and you collect payment from the customer yourself.
 - **`/admin/orders`** (token-protected): a dedicated order table with status filters, order counts, editable progress status, and expandable customer and fulfilment details.
 
 ## Run locally
@@ -30,6 +30,40 @@ npm run dev:web          # SPA on http://localhost:5173 (proxies /api to :4000)
 ```
 
 Production: `npm run build && ADMIN_TOKEN=... STRIPE_SECRET_KEY=... STRIPE_WEBHOOK_SECRET=... npm start` — the backend serves `frontend/dist` and the API on one port. Without `ADMIN_TOKEN` the admin page and scan endpoint are disabled; without the Stripe keys, online checkout is disabled.
+
+## New-order notifications
+
+You are alerted as soon as an order is confirmed **paid** (not when checkout is merely started), or placed while Stripe is switched off in `/admin`. Each channel is optional and independent; notification failures are logged and never block checkout.
+
+| Channel | Where | What you get |
+| --- | --- | --- |
+| Chat webhook | Slack, Discord or Teams | Order ID, customer, total, what to fulfil, link to `/admin/orders` |
+| Email | Any SMTP provider | Same details plus the shipping address |
+| Admin page | `/admin/orders` (browser) | Banner, tab-title count and optional desktop notification |
+
+Set the variables below in `backend/.env` locally, or `/etc/maison-rouge.env` on Lightsail, then restart the service.
+
+### Chat webhook
+
+| Variable | Description |
+| --- | --- |
+| `NOTIFY_WEBHOOK_URL` | Incoming-webhook URL (Slack, Discord or Teams) |
+
+### Email (SMTP)
+
+| Variable | Required | Description |
+| --- | --- | --- |
+| `NOTIFY_EMAIL_TO` | Yes | Recipient; comma-separate for several |
+| `SMTP_HOST` | Yes | e.g. `smtp.gmail.com` |
+| `SMTP_PORT` | No | `465` = TLS, anything else uses STARTTLS (default `587`) |
+| `SMTP_USER` / `SMTP_PASS` | Usually | SMTP login (Gmail needs an app password) |
+| `NOTIFY_EMAIL_FROM` | No | Sender, e.g. `Mason Rouge <shop@example.com>`; defaults to `SMTP_USER` |
+
+Works with any SMTP provider (Gmail, SES, SendGrid, …). Credentials are never sent unencrypted.
+
+### Admin page alerts
+
+No configuration needed. While `/admin/orders` is open it checks every 30 seconds, shows a banner and updates the tab title. Click **Enable desktop notifications** to also get browser pop-ups.
 
 ## Stripe payments
 
